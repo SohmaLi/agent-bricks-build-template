@@ -18,6 +18,7 @@
 | Shape JSON Bricks 1.12.3 + phase-based build + scripts | `todo/rules/bricks_rules.md` |
 | Ánh xạ Figma Auto Layout → CSS/Bricks | `todo/rules/figma_rules.md` |
 | **Chế độ `prompt`** (không có Figma): mốc nghiệm thu, gate thay G4 | `todo/rules/prompt_mode_rules.md` |
+| **Section có bảng giá / gói / chu kỳ** (mọi chế độ): dữ liệu từ tool Service Price Manager (vietnix-center) qua Query Loop + tag `{vnx_sp_*}`, gate G1.5 | `todo/rules/pricing_flow.md` |
 | Đọc Figma qua MCP (scan→zoom→build) | `skills/figma-skills/SKILL.md` |
 | Element/control keys Bricks (chống hallucination) | `skills/bricks-skills/SKILL.md` + `references/` |
 | Chấm điểm review G4 (rubric ≥98đ) | `skills/bricks-skills/review-skill/rubric.md` |
@@ -54,7 +55,7 @@ PLAN ──⏸️user xác nhận──▶ DO (từng section, 4 phase) ──�
   2. `/compact` sau khi user duyệt plan. **Điều kiện trước khi xin duyệt**: plan phải có bảng token theo từng breakpoint (kích thước, padding/gap, font, màu), cấu trúc element, node ID Figma của từng phần. Khi xin xác nhận, nhắc user: "kiểm tra plan → gõ `/compact` → trả lời `Tiếp tục`". Vào DO thì **đọc lại file plan trước**; cần nhìn ảnh Figma thì gọi lại `get_screenshot` cho đúng node cần dùng.
   - **Không làm**: không đề nghị `/compact` giữa vòng sửa lỗi G4; không bỏ bước đọc rules/skill để tiết kiệm context. Phát hiện mới giữa phiên ghi ngay vào delta log của plan, phòng khi Claude Code tự compact.
 - **DO** (mỗi section): trước khi build, đọc sâu Figma section bằng `get_design_context` + `get_variable_defs` (ghi số liệu thẳng vào plan/JSON — **không** qua bước `spec.json` trung gian, xem mục 5); build theo 4 phase **Skeleton → Content → Styling → Responsive**, qua các gate:
-  - **G1** `validate_template_json.py` → **Upload** `set_template_content` (sync_css) → **G2** `validate_css_compiled.py`
+  - **G1** `validate_template_json.py` → (**G1.5** `service_price.py check` — chỉ section bảng giá, `pricing_flow.md`) → **Upload** `set_template_content` (sync_css) → **G2** `validate_css_compiled.py`
   - **G2.5** `validate_section_structure.py` → **G3** `screenshot_templates.py` → **G4** so Figma theo `rubric.md` (≥98%)
   - **G4 PREFLIGHT** `validate_g4_preflight.py` (schema trap + evidence D+M) **PASS trước** khi tuyên bố ≥98% — full-page gestalt **không đủ**; bắt buộc zoom-checklist trong `rubric.md` (HARD GATE). Khuyến nghị chạy `diff_screenshots.py` trước và truyền `--diff-report-*` vào preflight (§5b) — tín hiệu khách quan bổ trợ, không thay rubric.
   - Diff bắt buộc ở Phase 3 (desktop) và Phase 4 (mobile).
@@ -98,6 +99,7 @@ PLAN ──⏸️user xác nhận──▶ DO (từng section, 4 phase) ──�
 `validate_mobile_overflow.py` (2026-07-22, đo `scrollWidth` thật trên page đã assemble — hard gate trước DONE, xem mục 3 + `bricks_rules.md` §21/§23)
 `validate_line_clamp.py` (check cắt chữ/line-clamp trên page thật — dùng nhiều ở chế độ `prompt`)
 `rehost_assets.py` (2026-07-23, chuyển ảnh Figma cache → WP Media qua bridge `upload_media` — bước bắt buộc trước khi công bố, xem mục 2/3)
+`service_price.py` (2026-11-26, `list`/`get` đọc bảng giá từ API tool Service Price Manager của vietnix-center — cần `VNX_API_KEY` + IP whitelist; `check` = gate G1.5 kiểm loop/tag `{vnx_sp_*}`, chặn giá ghi cứng — xem `todo/rules/pricing_flow.md`)
 `inspect_figma_nodes.py` · `inspect_figma_children.py` · `dump_figma_spacings.py` (cả 3 nhận `--file-key`/`--node` qua CLI hoặc `FIGMA_FILE_KEY` trong `.env` — không còn hardcode phiên cũ)
 `check_docs_links.py` (quét tài liệu tìm tham chiếu file gãy — chạy sau mỗi lần dọn/đổi tên) · `smoke_test_scripts.py` (mọi script chạy được `--help` không Traceback)
 `generate_random_id.py` · `lib/bricks_mcp.py` · `lib/wp_login.py` (đăng nhập WP dùng chung cho script Playwright, hỗ trợ `WP_FIREWALL*`) · `lib/brix.py` (2026-07-22, helper Python dựng element tree cho pipeline `prompt`-mode — token/màu/font truyền vào từ build script của phiên, xem `upload_section.py` làm ví dụ upload)

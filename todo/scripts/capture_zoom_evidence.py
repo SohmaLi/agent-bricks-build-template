@@ -121,6 +121,10 @@ def capture_zoom_evidence(url, out_dir, viewport_type, elements):
 
         for brxe_id, label in elements:
             selector = f"#brxe-{brxe_id}"
+            # Element nằm trong Query Loop không có id (Bricks đổi #brxe-{id} → class .brxe-{id}, §13):
+            # fallback sang phần tử .brxe-{id} ĐANG HIỂN THỊ đầu tiên (vd card trong tab-pane đang mở).
+            if page.locator(selector).count() == 0:
+                selector = f".brxe-{brxe_id} >> visible=true"
             out_path = os.path.join(out_dir, f"{label}-{viewport_type}.png")
             entry = {"brxe_id": brxe_id, "label": label, "selector": selector, "path": out_path}
             try:
