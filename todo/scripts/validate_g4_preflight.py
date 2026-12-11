@@ -237,7 +237,18 @@ def check_zoom_evidence(zoom_dir: str | None, min_elements: int) -> None:
         )
 
 
-def check_compiled_css(template_id: int | None, site: str) -> None:
+def json_declares_radius(elements: list) -> bool:
+    """True nếu có element khai báo radius (trong _border.radius hoặc qua CSS tự viết)."""
+    for el in elements:
+        for key, val in (el.get("settings") or {}).items():
+            if key.startswith("_border") and isinstance(val, dict) and val.get("radius"):
+                return True
+            if key.startswith("_cssCustom") and "border-radius" in str(val):
+                return True
+    return False
+
+
+def check_compiled_css(template_id: int | None, site: str, expects_radius: bool = True) -> None:
     if not template_id:
         warn("Không truyền --template-id — bỏ qua check CSS compiled")
         return
@@ -249,7 +260,7 @@ def check_compiled_css(template_id: int | None, site: str) -> None:
         err(f"Không đọc được CSS compiled: {url} ({exc})")
         return
 
-    if "border-radius" not in css:
+    if "border-radius" not in css and expects_radius:
         err("CSS compiled không có border-radius — nghi schema radius sai trên mọi element")
     if "white-space:nowrap" not in css.replace(" ", "") and "white-space: nowrap" not in css:
         warn("CSS compiled không thấy white-space:nowrap — kiểm tra hàng giá nếu Figma có 'Chỉ từ'")
@@ -347,7 +358,8 @@ def main() -> int:
         check_evidence(args.desktop, args.mobile)
     if not args.skip_zoom_evidence:
         check_zoom_evidence(args.zoom_dir, args.min_zoom_elements)
-    check_compiled_css(args.template_id, site)
+    # Template không khai báo radius nào (vd wrapper trong suốt) thì thiếu border-radius là đúng thiết kế
+    check_compiled_css(args.template_id, site, json_declares_radius(elements))
     check_diff_report("desktop", args.diff_report_desktop, args.diff_warn_below)
     check_diff_report("mobile", args.diff_report_mobile, args.diff_warn_below)
 

@@ -131,6 +131,10 @@ def capture_zoom_evidence(url, out_dir, viewport_type, elements, template_id=Non
             # fallback sang phần tử .brxe-{id} ĐANG HIỂN THỊ đầu tiên (vd card trong tab-pane đang mở).
             if page.locator(selector).count() == 0:
                 selector = f".brxe-{brxe_id} >> visible=true"
+            # Block GutenBricks trong bài viết: id đổi thành #b-{id}_{block_id}, class .gbrx-{id}
+            # (mỗi instance block một id) → lấy instance đang hiển thị đầu tiên.
+            if page.locator(f".brxe-{brxe_id}").count() == 0 and page.locator(f".gbrx-{brxe_id}").count() > 0:
+                selector = f".gbrx-{brxe_id} >> visible=true"
             out_path = os.path.join(out_dir, f"{label}-{viewport_type}.png")
             entry = {"brxe_id": brxe_id, "label": label, "selector": selector, "path": out_path}
             try:

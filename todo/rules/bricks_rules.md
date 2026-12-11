@@ -764,3 +764,81 @@ Bẫy kèm theo (cùng phiên): field `type: hidden` của element `form` render
 4. **Đừng mở popup bằng `bricksOpenPopup` khi site có LiteSpeed (§26a)**: `bricks.min.js` bị hoãn tới lần tương tác đầu nên popup "tự hiện khi tải trang" không hiện. Tự mở/đóng bằng class: bỏ/thêm `hide` trên `.brx-popup[data-popup-id]`, tự toggle `body.no-scroll`, tự xử lý ESC/backdrop. Handler ESC/backdrop của Bricks chỉ gắn khi nhận sự kiện `bricks/popup/open` (tức chỉ khi mở qua `bricksOpenPopup`), nên không đá nhau với listener tự viết.
 5. **Không khoá cuộn trang mà không cần setting `popupBodyScroll`**: Bricks đọc `data-popup-body-scroll` **lúc mở** (`t.dataset.popupBodyScroll||document.body.classList.add("no-scroll")`) và lúc đóng đếm `.brx-popup:not(.hide):not([data-popup-body-scroll])` → gắn thuộc tính này bằng JS trước khi mở là đủ.
 6. Bẫy CSS gặp cùng phiên: `<button>` dựng bằng `block` + `customTag:"button"` vẫn là `.brxe-block` → `flex-direction:column`; toggle/knob cần `flex-direction:row` tường minh. Theme style stag đặt `letter-spacing:.5px` cho nút → reset `letter-spacing:0` khi Figma là 0. Stroke "inside" của Figma → dùng `box-shadow: inset 0 0 0 1px` thay `border` để không cộng thêm kích thước.
+
+---
+
+## 34. GutenBricks — cách thêm một template Bricks làm block trong nội dung bài viết (xác thực GutenBricks 1.1.31, Bricks 1.12.3, 2026-12-03)
+
+Template loại **`gutenbricks_block`** xuất hiện trong Gutenberg như một block tên **`default/gutenb-<post_name của template>`** (bundle `default`). Biên tập viên chèn block vào bài viết rồi sửa chữ, ảnh và icon ngay trong trang sửa bài. Mục này là quy trình chung, dùng được cho mọi site có GutenBricks. Layout của từng template nằm trong plan của phiên đó. ID template, theme và cache của **site đang làm** phải tự tra trên site, không ghi vào đây.
+
+**Quy trình thêm một template GutenBricks:**
+
+1. **Khảo sát site** (34a mục 0): phiên bản GutenBricks; CSS nội dung bài của theme; độ rộng cột chữ trong editor; template section nào bao nội dung bài (để đặt JS chung); site có page cache không.
+2. **Tạo template** qua wp-admin (34a mục 1), rồi `set_template_content` nội dung qua bridge như template thường.
+3. **Cấu hình**: block cha/con (34a mục 3–4), ô sửa ở sidebar (34a mục 5).
+4. **CSS**: chống CSS bài viết của theme đè (34b mục 2), độ rộng trong editor (34b mục 4–5), block cha rỗng (34b mục 7).
+5. **JS** nếu cần (block không mang được JS riêng): đặt ở template bao nội dung bài, sau khi user duyệt (34a mục 7). Mẫu script: `skills/bricks-skills/snippets/gutenbricks-scripts.md`.
+6. **Test** trên bài nháp, cả frontend lẫn editor (34d).
+
+### 34a. Tạo và cấu hình template
+
+0. **Khảo sát trước khi build** (mỗi site một khác):
+   - Phiên bản GutenBricks: accordion lồng cần ≥ 1.1.31 (34c).
+   - Selector CSS nội dung bài của theme (vd `#<id-khung-bài> p`, `… h3`), để biết có bị đè không (34b mục 2).
+   - Độ rộng cột p/h trong editor của theme (34b mục 4).
+   - Template section bao nội dung bài viết (single post), nơi đặt JS dùng chung (mục 7).
+   - Element Mục lục (`post-toc`) và `data-headings-offset` của nó, nếu block có heading (34c mục 6).
+   - Page cache (LiteSpeed…), để báo user purge sau khi sửa (34d).
+1. **Bridge không tạo được template loại này** (`create_template` từ chối `gutenbricks_block`). Tạo qua `wp-admin/post-new.php?post_type=bricks_template`: chọn `#bricks_template_type` = GutenBricks block, rồi submit `form#post` trực tiếp kèm input ẩn `publish=Publish`. Nếu heartbeat của WP báo "Connection lost" và khoá nút `#publish` thì đừng bấm nút, cứ submit form. Sau khi tạo xong, `set_template_content` qua bridge vẫn ghi nội dung bình thường.
+2. **Template settings (`_bricks_template_settings`) bridge không ghi được.** Muốn đặt setting kiểu `_gb_innerblock_parent`, mở template trong builder rồi chạy `$_state.templateSettings = {...}; $_savePost()` (Playwright `page.evaluate` trong iframe builder).
+3. **Block con chỉ được chèn trong block cha**: đặt template setting `_gb_innerblock_parent = ["default/gutenb-<cha>"]` cho template con. Thiếu setting này thì biên tập viên chèn được block con ở gốc bài, mà ở đó nó không hoạt động (ví dụ mục accordion không mở được, nội dung bị ẩn).
+4. **Vùng chứa block con** = element `gb-inner-blocks`, có các setting sau:
+   - `allowed_core_blocks` và `allowed_gb_blocks`: **để trống cả hai = cho phép mọi block**. `["__disable_core_blocks"]` chặn toàn bộ block lõi WP. `__disable_gb_blocks` chặn toàn bộ template GutenBricks, kể cả những template mà biên tập viên muốn lồng vào (hộp ghi chú…), nên chỉ dùng khi thật sự cần.
+   - `default_blocks`: markup `<!-- wp:default/gutenb-<con> /-->`, chèn sẵn khi tạo block cha (nên để 1 block con; cần thêm thì biên tập viên tự thêm). **Không có tác dụng** với `gb-inner-blocks` nằm *bên trong* một block con: ở đó editor chỉ hiện "Type / to choose a block".
+5. **Cho biên tập viên sửa ở thanh bên phải**: bấm vào ảnh trên canvas **không** mở thư viện media. Đặt `_gb_enable_native_editor: true` (kèm `_gb_native_editor_label`, `_gb_native_editor_group`) trên element ảnh, heading hoặc text để có ô nhập ở sidebar.
+6. **Thuộc tính block lưu trong bài**: `{"block_id":"<8 ký tự>","gb-<elid>":{"text":"…"}}`. Ẩn một element ở bài cụ thể: `{"gb-<elid>":{"_gb_show_element":false}}`. Ảnh: `{"gb-<elid>":{"image":{…}}}`. Block không có nội dung được lưu dạng tự đóng `<!-- wp:… {…} /-->`.
+7. **Template không mang được JS riêng**: GutenBricks **không** xuất `customScriptsBodyFooter` của template block. JS cho block (dùng chung mọi bài) đặt ở `customScriptsBodyFooter` của **template section bao nội dung bài viết** (in ra 1 lần mỗi trang, xem §26c). Template đó dùng chung cho mọi bài: **phải xin user duyệt trước khi ghi**, sao lưu `page_settings` cũ rồi mới ghi; nếu đã có script khác thì nối thêm, không thay. Mẫu script và các bước cập nhật: `skills/bricks-skills/snippets/gutenbricks-scripts.md`.
+8. Template mới nằm ở bundle `default` (tên block `default/gutenb-…`) nếu site chưa tạo bundle nào khác.
+
+### 34b. CSS — ngoài bài (frontend) và trong trang sửa bài (editor)
+
+1. **Selector bị viết lại theo từng block** (`inject_custom_css_id`): `#brxe-X` thành `#b-X_<block_id>` (element mang thêm class `.gbrx-X`). Cả selector ghép (`#brxe-A #brxe-B`, `#brxe-A:has(...)`) cũng được viết lại, nên CSS theo id **an toàn khi một bài có nhiều block cùng loại**.
+2. **CSS bài viết của theme đè CSS template**: theme thường style nội dung bài bằng ID, vd `#<id-khung-bài> h3`, `… p` (specificity 1,0,1), thắng `#brxe-x` (1,0,0). Khi đó style heading/text trong block phải viết `#brxe-ROOT #brxe-EL` (specificity 2,0,0). Ngược lại, muốn phần nội dung **dùng CSS bài viết** thì đừng set typography cho nó.
+3. **Trong editor, mọi selector của template bị thêm tiền tố `.gbrx-edit-block `**, nên template CSS **không với tới** khung `.gbrx-edit-block` bên ngoài, kể cả dùng `:has`.
+4. **Độ rộng trong editor**: theme thường giới hạn p/h ở gốc bài theo một cột căn giữa (đo trong editor của site, vd 840px), còn GutenBricks đặt `.gbrx-edit-block{max-width:100%}`, nên block GB trải hết canvas. Muốn block rộng đúng bằng cột chữ thì đặt trên element gốc `#brxe-ROOT{max-width:<cột>;margin-left:auto;margin-right:auto}` (kiểm tra frontend không đổi). Khung viền khi chọn block vẫn rộng hết canvas; không sửa được (xem mục 3).
+5. **Block con co lại và đứng giữa trong editor**: editor bọc từng block con trong `.wp-block` có `margin-inline:auto`. Trong `gb-inner-blocks` dạng flex cột, block con co theo nội dung. Sửa bằng `#brxe-LIST > *{width:100%;max-width:100%;margin-left:0;margin-right:0;align-self:stretch}`.
+6. **Nhắm riêng editor**: trong editor, `gb-inner-blocks` mang class `.block-editor-block-list__layout`; ngoài bài thì không. Dùng class này để tách CSS editor và frontend.
+7. **Block cha rỗng (bẫy câm)**: xoá block con duy nhất mà không xoá block cha thì block cha còn lại, **0px trong editor, không có nút +**, nên không nhìn thấy để xoá. Ngoài bài nó vẫn xuất HTML và chiếm margin. Mọi block cha chứa con nên có 2 rule:
+   - ẩn ngoài bài: `#brxe-ROOT:not(:has(<class con>)):not(:has(.block-editor-block-list__layout)){display:none}`;
+   - hiện khung nhắc trong editor: `#brxe-LIST.block-editor-block-list__layout:not(:has(<class con>)){min-height:56px;border:1px dashed …}` kèm `::before{content:"… bấm vào đây rồi xoá block này"}`. Bấm vào khung là chọn được block cha.
+8. **Bài có video YouTube (block `core/embed`) thì block GutenBricks mất hết CSS trong trang sửa bài** (lỗi GutenBricks 1.1.31, xác nhận 2026-12-03). Khi trang sửa bài không chạy trong iframe, `findIframe()` trong `admin/dist/editor.js` lấy fallback `.edit-post-visual-editor iframe`. Khung xem trước của embed là iframe same-origin (`.components-sandbox`), nên bị nhận nhầm là canvas. CSS của block (`style#block-style-<block_id>`) bị chèn vào iframe đó, block hiện chữ trơn và rộng hết canvas.
+   - Ngoài bài **không bị ảnh hưởng**: CSS do server render.
+   - Kiểm tra nhanh trong trang sửa bài: `gutenBricksClient.getCanvasContext().resolve().mode` trả về `"iframe"` (đúng ra phải là `"document"`).
+   - Đây là lỗi plugin, không sửa được từ template. Cách vá (đã kiểm tra): snippet JS chạy ở Admin Footer, bọc `findIframe` để bỏ qua iframe của embed/HTML. Code: `skills/bricks-skills/snippets/gutenbricks-scripts.md` mục 2. Cài lên site là sửa code toàn admin: **xin user duyệt** trước.
+   - Khi nâng cấp GutenBricks: tắt snippet rồi thử lại bài có YouTube; nếu hết lỗi thì xoá snippet.
+   - Trang sửa bài có thể có sẵn lỗi JS không liên quan (vd `registerBlockBindingsSource`, `initializeCommandPalette`, `DEFAULT_LINK_SETTINGS`). Ghi lại trước khi vá để không nhầm là do snippet.
+
+### 34c. Accordion lồng (mẫu chính thức của GutenBricks)
+
+1. **Cần GutenBricks ≥ 1.1.31** (bản 1.1.26 không có). Gồm 2 template:
+   - **Nhóm**: element `accordion-nested` > `gb-inner-blocks` (giữ wrapper).
+   - **Mục**: element có `.accordion-title-wrapper` + `.accordion-content-wrapper`; đặt `_gb_innerblock_parent` = [Nhóm] (34a mục 3).
+   
+   Script `public/accordion-frontend-compatibility.js` (ngoài bài) và `admin/dist/editor.js` (editor) xử lý mở/đóng bằng class `brx-open`.
+2. **Chỉ đóng các mục cùng Nhóm.** Muốn cả trang chỉ mở 1 mục thì cần JS dùng chung (34a mục 7; mẫu trong file snippet mục 1).
+3. **Không đặt `role="button"` lên `.accordion-title-wrapper` trong template.** Khi có role này, editor.js bắt Enter/Space trên nó (preventDefault + click), nên gõ dấu cách trong tiêu đề sẽ mở/đóng mục và **mất dấu cách**. Gắn `role`/bàn phím bằng JS frontend. Template không tự thêm thuộc tính a11y.
+4. **Trong editor, bấm vào chữ đang sửa (`.rich-text`) không mở mục.** Phải bấm icon, mũi tên hoặc khoảng trống trên đầu mục. Script test cũng phải click đúng chỗ này.
+5. **Mở một mục thì hash URL bị đổi**: compat JS `history.replaceState` hash thành id của mục (`#b-…`). Script nào dựa vào `location.hash` phải tự đặt lại hash.
+6. **Mục lục bài viết** (element Bricks `post-toc`, dùng Tocbot) **lấy cả heading nằm trong mục đang đóng**, nên heading h2/h3 trong mục accordion sẽ lên mục lục. Id heading do Bricks JS gắn lúc tải trang (chưa có trong HTML server). Offset cuộn lấy từ `data-headings-offset` của element. Bấm mục lục tới heading trong mục đang đóng thì Tocbot cuộn tới chỗ đã bị ẩn; xử lý bằng JS mở mục rồi mới cuộn (mẫu trong file snippet mục 1).
+
+### 34d. Test và vận hành
+
+- **Test trong editor bằng Playwright**: chờ `wp.data.select('core/block-editor').getBlocks().length>0`. Thêm block bằng `wp.data.dispatch('core/block-editor').insertBlocks(wp.blocks.createBlock('default/gutenb-…'))`, xoá bằng `removeBlocks`, rồi tự đóng tab **không lưu** (`page.on('dialog', d => d.accept())` để vượt hộp thoại "rời trang"). Test trên bài nháp của mình, không sửa bài của biên tập viên.
+- **Việc cần thử trong editor**: chèn block cha (ra đúng số block con mặc định); mở mục bằng chevron/icon (34c mục 4); gõ vào "Type / to choose a block" để thêm nội dung; gõ dấu cách trong tiêu đề; chèn block GB khác vào trong mục; xoá block con cuối cùng (34b mục 7); bài có video YouTube (34b mục 8).
+- **Sửa template GutenBricks thì không cần sửa lại bài**: bài chỉ lưu thuộc tính, layout/CSS lấy từ template lúc render. Vì vậy mọi thay đổi template ảnh hưởng **mọi bài** đang dùng block.
+- **Trước khi upload lại template, so bản live với bản local**: biên tập viên có thể đã sửa trong builder (vd đổi tag tiêu đề, text mặc định), upload đè sẽ mất thay đổi đó. Không có bản local thì lấy bản live bằng `get_template`, sửa rồi upload lại.
+- **Page cache** (LiteSpeed…): khách chưa đăng nhập có thể vẫn nhận HTML/script cũ cho tới khi purge. Không tự purge; báo user purge sau khi sửa template block hoặc script dùng chung.
+- Gate vẫn như mọi template: G1 → upload `sync_css=True` → G2 → `validate_mobile_overflow.py --page-id <id bài test>`.
+- **G3/G4 cho block GutenBricks**: không chụp thẳng template như section (block chỉ đúng khi nằm trong khung bài viết). Chèn block vào **một bài nháp test** (nằm trong khung bài viết thật, nhận CSS bài của theme), rồi chụp `?p=<id>&preview=true`.
+  - `capture_zoom_evidence.py` tự nhận phần tử block qua `.gbrx-<elid>`, vì id trên trang là `#b-<elid>_<block_id>` chứ không phải `#brxe-<elid>`.
+  - `validate_g4_preflight.py` chỉ báo thiếu `border-radius` khi JSON có khai báo radius, nên template wrapper trong suốt (như Nhóm accordion) không bị báo lỗi oan.
