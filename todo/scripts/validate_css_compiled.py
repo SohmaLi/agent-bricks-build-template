@@ -114,7 +114,7 @@ def load_all_template_ids() -> list[int]:
     """Đọc tất cả post IDs cần check CSS từ template_mapping.json.
 
     Schema thống nhất (giống screenshot_templates.py / lib, xem MAPPING-FIGMA-FLOW.md §3):
-      { "<section_key>": {"template_id": <int>, "url": "..."}, "page": {"page_id": <int>} }
+      { "<section_key>": {"template_id": <int>}, "page": {"page_id": <int>} }   (url: tuỳ chọn, chỉ để ghi đè)
     """
     if not os.path.exists(MAPPING_FILE):
         print(f"⚠️  Không tìm thấy {MAPPING_FILE} — dùng --template-id thủ công")

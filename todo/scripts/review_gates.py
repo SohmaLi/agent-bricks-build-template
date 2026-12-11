@@ -39,7 +39,7 @@ def resolve_template_id(section_key: str, explicit_id, mapping_path: Path):
     """Lấy template_id cho G2: ưu tiên --template-id, fallback template_mapping.json.
 
     Schema mapping (thống nhất toàn hệ thống, xem MAPPING-FIGMA-FLOW.md):
-      { "<section_key>": {"template_id": <int>, "url": "..."}, "page": {"page_id": <int>} }
+      { "<section_key>": {"template_id": <int>}, "page": {"page_id": <int>} }   (url: tuỳ chọn, chỉ để ghi đè)
     """
     if explicit_id:
         return int(explicit_id)

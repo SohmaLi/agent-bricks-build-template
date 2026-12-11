@@ -34,12 +34,12 @@ PLAN (1–6)                          ⏸️ User xác nhận     DO (7a–15)  
 > **Schema `template_mapping.json` (CHUẨN DUY NHẤT — mọi script đọc theo shape này: `screenshot_templates.py`, `review_gates.py`, `validate_css_compiled.py --all`, `lib/bricks_mcp.py`)**:
 > ```json
 > {
->   "sec100": { "template_id": 9117, "url": "<WP_URL>/?page_id=9119" },
->   "sec200": { "template_id": 9118, "url": "<WP_URL>/?page_id=9120" },
+>   "sec100": { "template_id": 9117 },
+>   "sec200": { "template_id": 9118 },
 >   "page":   { "page_id": 9130 }
 > }
 > ```
-> `url` = permalink của **page tạm** chứa section (page settings `{"headerDisabled":true,"footerDisabled":true}`) — bắt buộc để screenshot section (KHÔNG có fallback `?bricks_template_preview=`, query var đó không tồn tại — xem `bricks_rules.md` §14).
+> Section được chụp **thẳng trên template** theo `template_id` (`open_template()` trong `lib/wp_login.py`: mở `?post_type=bricks_template&p=<ID>` bằng phiên admin, kiểm đúng template, ẩn header/footer site) — **không tạo page tạm cho từng section** (sửa 2026-12-11, `bricks_rules.md` §14). Key `url` là **tuỳ chọn**, chỉ dùng khi muốn ghi đè (vd. chụp section trên trang thật). KHÔNG dùng `?bricks_template_preview=` (query var không tồn tại).
 >
 > **Nhiều trang trong 1 phiên (2026-07-22)**: mapping mặc định chỉ giả định **1 trang/phiên**. Khi build nhiều trang cùng lúc, đặt tên riêng từng file theo pattern `template_mapping.<page-slug>.json` và **luôn truyền `--mapping <path>`** tường minh cho script cần đọc mapping — không dựa vào default path. Nếu chỉ cần `--page-id` trực tiếp (vd `screenshot_templates.py --full-page --page-id <id>`) thì không cần mapping file.
 
@@ -206,7 +206,7 @@ from scripts.lib.bricks_mcp import (
     create_page,            # tạo WordPress page
     create_template,        # tạo Bricks template
     set_template_content,   # upload JSON + sync_css
-    SECTION_REVIEW_PAGE_SETTINGS  # {headerDisabled, footerDisabled}
+    SECTION_REVIEW_PAGE_SETTINGS  # {headerDisabled, footerDisabled} — page settings của template; KHÔNG dùng để tạo page tạm
 )
 ```
 
