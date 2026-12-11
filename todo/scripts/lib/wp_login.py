@@ -28,6 +28,9 @@ Usage (khuyến nghị — 1 browser cho mọi viewport/section):
     page.screenshot(path=..., full_page=True)
     page.context.close()
 
+    # Section template: mở thẳng template theo ID, không cần page tạm (2026-12-11)
+    open_template(page, template_id)                # kiểm đúng template + ẩn header/footer/admin bar
+
 Usage (tương thích cũ):
     context = browser.new_context(viewport=..., **browser_context_kwargs())
     page = context.new_page()
@@ -261,3 +264,35 @@ def new_wp_page(browser, width: int, height: int, dpr: float = 1, login: bool = 
     if login and has_credentials():
         wp_login(page)
     return page
+
+
+# ── Xem section template trực tiếp (thay page tạm, 2026-12-11) ───────────────────────────────
+# User có quyền builder (mọi script ở đây login bằng admin) mở được permalink của bricks_template:
+# Frontend::template_redirect() chỉ 301 về home khi KHÔNG có quyền builder + chưa bật publicTemplates
+# (bricks_rules.md §14). Không cần tạo page tạm cho từng section nữa.
+
+_HIDE_CHROME_CSS = ("#brx-header,#brx-footer,#wpadminbar,.skip-link{display:none!important}"
+                    "html{margin-top:0!important}")
+
+
+def template_view_url(template_id: int) -> str:
+    """URL xem 1 bricks_template theo ID — WP tự chuyển về permalink /template/<slug>/."""
+    return f"{_wp_url()}/?post_type=bricks_template&p={int(template_id)}"
+
+
+def open_template(page, template_id: int, hide_chrome: bool = True, timeout: int = 60000) -> None:
+    """Mở template (đã login) + kiểm đúng template + ẩn header/footer/admin bar của site.
+
+    Sau khi gọi: trang chỉ còn nội dung template (#brx-content) → page.screenshot(full_page=True)
+    tương đương page tạm headerDisabled/footerDisabled trước đây. Raise nếu WP trả trang khác
+    (mất login → 301 home, sai ID) để không bao giờ chụp nhầm nội dung."""
+    goto_settled(page, template_view_url(template_id), timeout=timeout)
+    ok = page.evaluate(
+        "(id) => document.body.classList.contains('single-bricks_template')"
+        " && document.body.classList.contains('postid-' + id)", int(template_id))
+    if not ok:
+        raise RuntimeError(f"Không mở được template {template_id} (đang ở {page.url}) — "
+                           "kiểm tra login (quyền builder) và template_id.")
+    if hide_chrome:
+        page.add_style_tag(content=_HIDE_CHROME_CSS)
+        settle(page, buffer_ms=50)

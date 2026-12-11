@@ -49,7 +49,7 @@
 PLAN ──⏸️user xác nhận──▶ DO (từng section, 4 phase) ──▶ DONE
 ```
 
-- **PLAN**: đọc `infor_todo.md` → quét Figma (`get_metadata`) → viết `todo/plans/<page>.md` → tạo page & template.
+- **PLAN**: đọc `infor_todo.md` → quét Figma (`get_metadata`) → viết `todo/plans/<page>.md` → tạo **1 page thật** (draft) + 1 template cho mỗi section. **Không tạo page tạm cho từng section** — section được chụp/đo thẳng trên template (`bricks_rules.md` §14).
 - **Quản lý context (2026-11-09)** — chỉ dọn ở 2 điểm an toàn, do user gõ lệnh (xem lời nhắc ⏱️ trong `infor_todo.md`):
   1. `/clear` trước khi user đặt `Do`.
   2. `/compact` sau khi user duyệt plan. **Điều kiện trước khi xin duyệt**: plan phải có bảng token theo từng breakpoint (kích thước, padding/gap, font, màu), cấu trúc element, node ID Figma của từng phần. Khi xin xác nhận, nhắc user: "kiểm tra plan → gõ `/compact` → trả lời `Tiếp tục`". Vào DO thì **đọc lại file plan trước**; cần nhìn ảnh Figma thì gọi lại `get_screenshot` cho đúng node cần dùng.
@@ -95,7 +95,7 @@ PLAN ──⏸️user xác nhận──▶ DO (từng section, 4 phase) ──�
 `validate_template_json.py` (G1, gồm rule ảnh phải có `url` + cảnh báo gộp nhắc re-host) · `validate_css_compiled.py` (G2) · `validate_section_structure.py` (G2.5)
 `validate_g4_preflight.py` (G4 anti false-PASS, `--site` mặc định đọc `WP_URL` từ `.env`) · `capture_zoom_evidence.py` (crop evidence Z1-Z5, bắt buộc trước G4)
 `diff_screenshots.py` (2026-07-20, tín hiệu diff khách quan bổ trợ G4 — % pixel lệch + heatmap, không hard-block, xem §5b)
-`review_gates.py` (chạy gộp G1+G2+G2.5; G2 cần `--template-id` hoặc entry trong `template_mapping.json`) · `screenshot_templates.py` (bắt buộc có `url` page tạm trong mapping — không có fallback preview) · `capture_screenshot_logged_in.py`
+`review_gates.py` (chạy gộp G1+G2+G2.5; G2 cần `--template-id` hoặc entry trong `template_mapping.json`) · `screenshot_templates.py` (mở thẳng template theo `template_id` qua `open_template()` — không cần page tạm, `url` trong mapping chỉ để ghi đè) · `capture_screenshot_logged_in.py`
 `validate_mobile_overflow.py` (2026-07-22, đo `scrollWidth` thật trên page đã assemble — hard gate trước DONE, xem mục 3 + `bricks_rules.md` §21/§23)
 `validate_line_clamp.py` (check cắt chữ/line-clamp trên page thật — dùng nhiều ở chế độ `prompt`)
 `rehost_assets.py` (2026-07-23, chuyển ảnh Figma cache → WP Media qua bridge `upload_media` — bước bắt buộc trước khi công bố, xem mục 2/3)
@@ -130,8 +130,8 @@ Các script glue khác từng được nhắc (`setup_page_with_templates.py`, `
 G4 tự động chấm điểm/`visual_critic.py` cũng cố ý không xây — vai trò chống false-PASS của nó **đã được thay thế** bởi `validate_g4_preflight.py` + `capture_zoom_evidence.py` + review thủ công theo `rubric.md` HARD GATE — đây là cơ chế G4 chính thức hiện tại, không phải một khoảng trống.
 
 Luồng khả thi hiện tại: tự sinh JSON Bricks (theo `bricks_rules.md` + schema) → `validate_template_json.py` (G1) →
-upload qua bricks-mcp `set_template_content` → tạo **page tạm** (`page_settings_json: {"headerDisabled":true,"footerDisabled":true}`) rồi `capture_screenshot_logged_in.py --url "<WP_URL>/?page_id=<ID>"` (G3) — **KHÔNG dùng** `?bricks_template_preview=<ID>` cho section template, query var này không tồn tại/không hoạt động (xem `bricks_rules.md` §14) →
-`capture_zoom_evidence.py` (Z1-Z5) → `validate_g4_preflight.py --zoom-dir ...` + review G4 theo `rubric.md` HARD GATE. Tạo template thủ công qua MCP (`setup_page_with_templates.py` không tồn tại — cố ý không viết).
+upload qua bricks-mcp `set_template_content` → G3 chụp **thẳng template** bằng `screenshot_templates.py --section <key>` (mở `?post_type=bricks_template&p=<ID>` với phiên admin, ẩn header/footer site) — **KHÔNG tạo page tạm cho từng section** (sửa 2026-12-11: Bricks chỉ chặn template với người không có quyền builder, script luôn login admin — `bricks_rules.md` §14); **KHÔNG dùng** `?bricks_template_preview=<ID>` (query var không tồn tại) →
+`capture_zoom_evidence.py --template-id <ID>` (Z1-Z5) → `validate_g4_preflight.py --zoom-dir ...` + review G4 theo `rubric.md` HARD GATE. Tạo template thủ công qua MCP (`setup_page_with_templates.py` không tồn tại — cố ý không viết).
 
 ---
 

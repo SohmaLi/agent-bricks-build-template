@@ -14,15 +14,16 @@ không cần đoán toạ độ crop thủ công, Playwright tự lấy bounding
 đã render (tự động đúng dù layout responsive thay đổi).
 
 Usage (từ thư mục todo/):
+  # Section template: mở thẳng template theo ID (không cần page tạm — bricks_rules.md §14, 2026-12-11)
   python3 scripts/capture_zoom_evidence.py \\
-      --url "http://localhost:8000/?page_id=9116" \\
+      --template-id 9117 \\
       --viewport desktop \\
       --out-dir scratch/g3/zoom \\
       --element a0001e:cta-featured \\
       --element a00030:price-row \\
       --element a00010:card-border
 
-  # Mobile:
+  # Mobile, trên trang thật đã lắp (ngữ cảnh đầy đủ):
   python3 scripts/capture_zoom_evidence.py \\
       --url "http://localhost:8000/?page_id=9116" \\
       --viewport mobile \\
@@ -41,7 +42,7 @@ except ImportError:
     print("LỖI: Thư viện 'playwright' chưa được cài đặt.")
     sys.exit(1)
 
-from lib.wp_login import browser_context_kwargs, prepare_context, wp_login, goto_settled
+from lib.wp_login import browser_context_kwargs, prepare_context, wp_login, goto_settled, open_template, template_view_url
 
 
 def _find_env_file():
@@ -82,7 +83,7 @@ def parse_element_arg(raw: str):
     return brxe_id.strip(), label.strip()
 
 
-def capture_zoom_evidence(url, out_dir, viewport_type, elements):
+def capture_zoom_evidence(url, out_dir, viewport_type, elements, template_id=None):
     print("=== BẮT ĐẦU CHỤP ZOOM EVIDENCE (per-element) ===")
     env = load_env()
     wp_user = env.get("WP_USER")
@@ -97,6 +98,8 @@ def capture_zoom_evidence(url, out_dir, viewport_type, elements):
         sys.exit(1)
 
     os.makedirs(out_dir, exist_ok=True)
+    if template_id and not url:
+        url = template_view_url(template_id)
     manifest = {"viewport": viewport_type, "url": url, "results": []}
     had_failure = False
 
@@ -117,7 +120,10 @@ def capture_zoom_evidence(url, out_dir, viewport_type, elements):
             wp_login(page)
 
         print(f"Đang tải trang mục tiêu: {url}")
-        goto_settled(page, url)   # tự chờ font + ảnh hiển thị (lib/wp_login.py)
+        if template_id:
+            open_template(page, template_id)   # kiểm đúng template + ẩn header/footer (sticky header không đè crop)
+        else:
+            goto_settled(page, url)   # tự chờ font + ảnh hiển thị (lib/wp_login.py)
 
         for brxe_id, label in elements:
             selector = f"#brxe-{brxe_id}"
@@ -158,7 +164,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Chụp crop-screenshot từng element (#brxe-{id}) làm bằng chứng zoom-compare G4."
     )
-    parser.add_argument("--url", required=True)
+    src = parser.add_mutually_exclusive_group(required=True)
+    src.add_argument("--template-id", type=int,
+                     help="ID bricks_template — mở thẳng template (khuyến nghị cho section, thay page tạm)")
+    src.add_argument("--url", help="URL bất kỳ (vd. trang thật đã lắp: <WP_URL>/?page_id=<ID>)")
     parser.add_argument("--viewport", required=True, choices=["desktop", "mobile"])
     parser.add_argument("--out-dir", required=True, help="Thư mục lưu (vd. scratch/g3/zoom)")
     parser.add_argument(
@@ -172,4 +181,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     parsed_elements = [parse_element_arg(e) for e in args.elements]
-    capture_zoom_evidence(args.url, args.out_dir, args.viewport, parsed_elements)
+    capture_zoom_evidence(args.url, args.out_dir, args.viewport, parsed_elements, template_id=args.template_id)
