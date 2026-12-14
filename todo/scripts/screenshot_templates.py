@@ -4,7 +4,7 @@ screenshot_templates.py
 Chụp ảnh tất cả section templates và toàn trang — dùng ở cuối DO phase và DONE phase.
 
 Modes:
-  1. --all-sections  : Chụp từng template (headerDisabled) → plans/screenshots/sec*.png
+  1. --all-sections  : Chụp từng template (mở thẳng template theo ID, ẩn header/footer) → plans/screenshots/sec*.png
   2. --full-page     : Chụp toàn trang (page_id) → plans/screenshots/full-desktop.png + full-mobile.png
   3. --section <key> : Chụp 1 section cụ thể
 
@@ -42,7 +42,7 @@ except ImportError:
     PLAYWRIGHT_OK = False
 
 from scripts.lib.bricks_mcp import _get_config, load_template_mapping
-from scripts.lib.wp_login import new_wp_page, goto_settled, settle
+from scripts.lib.wp_login import new_wp_page, goto_settled, settle, open_template
 
 # ── Config ───────────────────────────────────────────────────────────────────
 
@@ -78,13 +78,19 @@ def _new_page(browser, viewport_name: str):
 
 def _capture_url(
     page: Page,
-    url: str,
+    url: Optional[str],
     output_path: Path,
     wait_ms: int = 0,
-    full_page: bool = True
+    full_page: bool = True,
+    template_id: Optional[int] = None,
 ):
-    """Điều hướng tới URL và chụp ảnh (chờ font + ảnh hiển thị, không sleep cố định)."""
-    goto_settled(page, url)
+    """Điều hướng và chụp ảnh (chờ font + ảnh hiển thị, không sleep cố định).
+
+    url=None + template_id → mở thẳng template (open_template: kiểm đúng template, ẩn header/footer)."""
+    if url:
+        goto_settled(page, url)
+    else:
+        open_template(page, template_id)
     # Scroll xuống để trigger lazyload/animation-on-scroll, rồi chờ ảnh mới hiện ra
     page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
     settle(page, buffer_ms=0)
@@ -111,23 +117,20 @@ def screenshot_section(
 ):
     """Chụp 1 section template.
 
-    Bắt buộc có `template_url` (URL page tạm chứa section, xem AGENTS.md §5 —
-    tạo page với page_settings {"headerDisabled":true,"footerDisabled":true} rồi
-    dùng `<WP_URL>/?page_id=<ID>`). KHÔNG có fallback `?bricks_template_preview=`:
-    query var đó không tồn tại trong Bricks 1.12.3 (đã grep source, xem
-    bricks_rules.md §14) — WP sẽ bỏ qua nó và trả về TRANG CHỦ, tức screenshot
-    "thành công" nhưng chụp sai nội dung mà không ai phát hiện.
+    Mặc định mở THẲNG template theo `template_id` (`?post_type=bricks_template&p=<ID>` →
+    /template/<slug>/) bằng phiên admin đã login — Bricks chỉ 301 về home khi người xem không có
+    quyền builder (bricks_rules.md §14), nên KHÔNG cần page tạm cho từng section (2026-12-11).
+    open_template() kiểm body `single-bricks_template postid-<ID>` (raise nếu bị đưa về trang khác)
+    và ẩn header/footer/admin bar → ảnh chỉ còn section.
+
+    `template_url` (key `url` trong mapping) là tuỳ chọn, chỉ dùng khi cần ghi đè — vd. chụp section
+    trong ngữ cảnh trang thật. KHÔNG dùng `?bricks_template_preview=` (query var không tồn tại).
     """
     viewports = viewports or ['desktop', 'mobile']
-    if not template_url:
-        print(f"\n  ❌ {section_key} (Template {template_id}): thiếu 'url' trong template_mapping.json — "
-              f"bỏ qua thay vì chụp nhầm trang chủ.")
-        print("     → Tạo page tạm (headerDisabled/footerDisabled) chứa section, rồi thêm "
-              "\"url\": \"<WP_URL>/?page_id=<ID>\" vào entry mapping (xem AGENTS.md §5, bricks_rules.md §14).")
-        return {vp: None for vp in viewports}
-    preview_url = template_url
+    preview_url = template_url or None
 
-    print(f"\n  📸 {section_key} (Template {template_id})")
+    print(f"\n  📸 {section_key} (Template {template_id})"
+          + (f" — url ghi đè: {preview_url}" if preview_url else " — mở thẳng template"))
 
     results = {}
     for vp_name in viewports:
@@ -136,7 +139,7 @@ def screenshot_section(
             page = _new_page(browser, vp_name)
             output_path = output_dir / f"{section_key}-{vp_name}.png"
             print(f"    [{vp_name}] {VIEWPORTS[vp_name]['width']}px → {output_path.name}")
-            _capture_url(page, preview_url, output_path, wait_ms=wait_ms)
+            _capture_url(page, preview_url, output_path, wait_ms=wait_ms, template_id=template_id)
             results[vp_name] = str(output_path)
         except Exception as e:
             print(f"    ❌ [{vp_name}] Lỗi: {e}", file=sys.stderr)
@@ -243,7 +246,7 @@ def main():
             except FileNotFoundError:
                 print(f"❌ template_mapping.json không tìm thấy: {args.mapping}")
                 print("   Tạo file mapping trong bước PLAN (schema: xem MAPPING-FIGMA-FLOW.md §3):")
-                print('   { "<section_key>": {"template_id": <ID>, "url": "<WP_URL>/?page_id=<page tạm>"},')
+                print('   { "<section_key>": {"template_id": <ID>},')
                 print('     "page": {"page_id": <ID trang thật>} }')
                 sys.exit(1)
 

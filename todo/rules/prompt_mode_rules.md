@@ -78,7 +78,7 @@ PLAN — viết todo/plans/<page>.md: chia section, DOM tree, token màu/font/sp
         ↓
 ⏸️  USER DUYỆT PLAN  ← bắt buộc dừng. Từ đây checklist bị KHOÁ (§2.2 quy tắc 2)
         ↓
-Tạo page + template rỗng từng section (create_page / create_template)
+Tạo 1 page thật (draft) + template rỗng từng section (create_page / create_template) — KHÔNG tạo page tạm
         ↓
 DO — mỗi section: Skeleton → Content → Styling → Responsive
      → G1 → upload (sync_css) → G2 → G2.5 → G3
@@ -93,7 +93,7 @@ HARD GATE: validate_mobile_overflow.py + validate_line_clamp.py
 DONE — user xem screenshot rồi mới duyệt
 ```
 
-> **Lưu ý thứ tự**: page được tạo **sớm, ngay sau PLAN** — không phải cuối cùng. Lý do: mỗi section cần một *page tạm* (`{"headerDisabled":true,"footerDisabled":true}`) để screenshot, vì Bricks không preview được template section trực tiếp (`?bricks_template_preview=` không tồn tại — `bricks_rules.md` §14).
+> **Chụp section (sửa 2026-12-11)**: G3 chụp **thẳng trên template** (`screenshot_templates.py --section <key>` → `open_template()` mở `?post_type=bricks_template&p=<ID>` bằng phiên admin, ẩn header/footer site). **Không tạo page tạm cho từng section** — Bricks chỉ chặn xem template với người không có quyền builder, script luôn login admin (`bricks_rules.md` §14). Page thật chỉ cần có trước bước Assemble; tạo sớm cùng template cho tiện ghi ID vào mapping. `validate_line_clamp.py`/`validate_mobile_overflow.py` chạy trên page thật đã lắp.
 
 ---
 
