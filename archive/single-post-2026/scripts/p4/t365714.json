@@ -1,0 +1,853 @@
+[
+ {
+  "id": "ddcfb1",
+  "name": "section",
+  "parent": 0,
+  "children": [
+   "52b9e5",
+   "8f3488"
+  ],
+  "settings": {
+   "_widthMax": "704px",
+   "_alignItems": "flex-end"
+  }
+ },
+ {
+  "id": "8f3488",
+  "name": "container",
+  "parent": "ddcfb1",
+  "children": [
+   "761377",
+   "8039de",
+   "fc7f99",
+   "bfff2b"
+  ],
+  "settings": {
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_border": {
+    "radius": {
+     "top": "8px",
+     "right": "8px",
+     "bottom": "8px",
+     "left": "8px"
+    }
+   },
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_alignItems": "center",
+   "_alignSelf": "center",
+   "_padding:mobile_landscape": {
+    "top": "8px",
+    "right": "8px",
+    "bottom": "8px",
+    "left": "8px"
+   }
+  }
+ },
+ {
+  "id": "761377",
+  "name": "heading",
+  "parent": "8f3488",
+  "children": [],
+  "settings": {
+   "text": "Đánh giá mức độ hữu ích của bài viết",
+   "_width": "100%",
+   "_typography": {
+    "color": {
+     "hex": "#282829"
+    },
+    "font-size": "18px",
+    "line-height": "28px",
+    "font-weight": "700",
+    "text-align": "center"
+   },
+   "_margin": {
+    "bottom": "16px"
+   },
+   "_margin:mobile_landscape": {
+    "bottom": "12px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  },
+  "label": "Title"
+ },
+ {
+  "id": "8039de",
+  "name": "block",
+  "parent": "8f3488",
+  "children": [
+   "84d0b9"
+  ],
+  "settings": [],
+  "label": "Content"
+ },
+ {
+  "id": "84d0b9",
+  "name": "block",
+  "parent": "8039de",
+  "children": [
+   "116212",
+   "a88009",
+   "63e62c",
+   "9a7d87",
+   "fc6c4b"
+  ],
+  "settings": {
+   "_direction": "row",
+   "_display": "grid",
+   "_gridTemplateColumns": "repeat(5,1fr)",
+   "_gridGap": "16px",
+   "_cssClasses": "vnx_rating_popup",
+   "_alignItemsGrid:mobile_portrait": "center",
+   "_justifyItemsGrid:mobile_portrait": "center",
+   "_alignContentGrid:mobile_portrait": "center",
+   "_display:mobile_portrait": "flex",
+   "_direction:mobile_portrait": "row",
+   "_alignItems:mobile_portrait": "center",
+   "_justifyContent:mobile_portrait": "center",
+   "_columnGap:mobile_portrait": "12px",
+   "_rowGap:mobile_portrait": "12px"
+  }
+ },
+ {
+  "id": "116212",
+  "name": "block",
+  "parent": "84d0b9",
+  "children": [
+   "f75312",
+   "270422"
+  ],
+  "settings": {
+   "_border": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    },
+    "width": {
+     "top": "1px",
+     "right": "1px",
+     "bottom": "1px",
+     "left": "1px"
+    },
+    "style": "solid",
+    "color": {
+     "hex": "#f6f6f6"
+    }
+   },
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_alignItems": "center",
+   "_rowGap": "10px",
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_cssCustom": "#brxe-116212:hover{\n  border: 1px solid #007CFC;\n}\n#brxe-116212.active{\n      border: 1px solid #007CFC;\n}",
+   "_cssClasses": "vnx_rating_item",
+   "_attributes": [
+    {
+     "id": "hbratu",
+     "name": "data-star",
+     "value": "1"
+    }
+   ],
+   "_widthMax:mobile_portrait": "101px"
+  },
+  "label": "Box 1"
+ },
+ {
+  "id": "f75312",
+  "name": "block",
+  "parent": "116212",
+  "children": [
+   "4aa9ba"
+  ],
+  "settings": {
+   "_alignItems": "center"
+  }
+ },
+ {
+  "id": "4aa9ba",
+  "name": "image",
+  "parent": "f75312",
+  "children": [],
+  "settings": {
+   "image": {
+    "id": 365729,
+    "filename": "icon_1_start.png",
+    "size": "full",
+    "full": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_1_start.png",
+    "url": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_1_start.png"
+   }
+  },
+  "themeStyles": []
+ },
+ {
+  "id": "270422",
+  "name": "heading",
+  "parent": "116212",
+  "children": [],
+  "settings": {
+   "text": "Thất vọng",
+   "_typography": {
+    "color": {
+     "hex": "#282829",
+     "id": "tvgynq",
+     "name": "Color #34"
+    },
+    "font-size": "14px",
+    "line-height": "20px",
+    "font-weight": "400",
+    "text-align": "center"
+   },
+   "_cssCustom": "#brxe-270422{\n  font-family:\"Roboto\";\n}",
+   "_typography:mobile_landscape": {
+    "font-size": "12px",
+    "line-height": "18px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  }
+ },
+ {
+  "id": "a88009",
+  "name": "block",
+  "parent": "84d0b9",
+  "children": [
+   "564e3a",
+   "1709ec"
+  ],
+  "settings": {
+   "_border": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    },
+    "width": {
+     "top": "1px",
+     "right": "1px",
+     "bottom": "1px",
+     "left": "1px"
+    },
+    "style": "solid",
+    "color": {
+     "hex": "#f6f6f6"
+    }
+   },
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_alignItems": "center",
+   "_rowGap": "10px",
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_cssCustom": "#brxe-a88009:hover{\n  border: 1px solid #007CFC;\n}\n#brxe-a88009.active{\n      border: 1px solid #007CFC;\n}",
+   "_cssClasses": "vnx_rating_item",
+   "_attributes": [
+    {
+     "id": "btimwj",
+     "name": "data-star",
+     "value": "2"
+    }
+   ],
+   "_widthMax:mobile_portrait": "101px"
+  },
+  "label": "Box 2"
+ },
+ {
+  "id": "564e3a",
+  "name": "block",
+  "parent": "a88009",
+  "children": [
+   "074dd0"
+  ],
+  "settings": {
+   "_alignItems": "center"
+  }
+ },
+ {
+  "id": "074dd0",
+  "name": "image",
+  "parent": "564e3a",
+  "children": [],
+  "settings": {
+   "image": {
+    "id": 365730,
+    "filename": "icon_start_2.png",
+    "size": "full",
+    "full": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_2.png",
+    "url": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_2.png"
+   }
+  },
+  "themeStyles": []
+ },
+ {
+  "id": "1709ec",
+  "name": "heading",
+  "parent": "a88009",
+  "children": [],
+  "settings": {
+   "text": "Chưa hữu ích",
+   "_typography": {
+    "color": {
+     "hex": "#282829",
+     "id": "tvgynq",
+     "name": "Color #34"
+    },
+    "font-size": "14px",
+    "line-height": "20px",
+    "font-weight": "400",
+    "text-align": "center"
+   },
+   "_cssCustom": "#brxe-1709ec{\n  font-family:\"Roboto\";\n}",
+   "_typography:mobile_landscape": {
+    "font-size": "12px",
+    "line-height": "18px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  }
+ },
+ {
+  "id": "63e62c",
+  "name": "block",
+  "parent": "84d0b9",
+  "children": [
+   "23be0e",
+   "72f65b"
+  ],
+  "settings": {
+   "_border": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    },
+    "width": {
+     "top": "1px",
+     "right": "1px",
+     "bottom": "1px",
+     "left": "1px"
+    },
+    "style": "solid",
+    "color": {
+     "hex": "#f6f6f6"
+    }
+   },
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_alignItems": "center",
+   "_rowGap": "10px",
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_cssCustom": "#brxe-63e62c:hover{\n  border: 1px solid #007CFC;\n}\n#brxe-63e62c.active{\n      border: 1px solid #007CFC;\n}",
+   "_cssClasses": "vnx_rating_item",
+   "_attributes": [
+    {
+     "id": "ceqcui",
+     "name": "data-star",
+     "value": "3"
+    }
+   ],
+   "_widthMax:mobile_portrait": "101px"
+  },
+  "label": "Box 3"
+ },
+ {
+  "id": "23be0e",
+  "name": "block",
+  "parent": "63e62c",
+  "children": [
+   "8fcd6d"
+  ],
+  "settings": {
+   "_alignItems": "center"
+  }
+ },
+ {
+  "id": "8fcd6d",
+  "name": "image",
+  "parent": "23be0e",
+  "children": [],
+  "settings": {
+   "image": {
+    "id": 365731,
+    "filename": "icon_start_3.png",
+    "size": "full",
+    "full": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_3.png",
+    "url": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_3.png"
+   }
+  },
+  "themeStyles": []
+ },
+ {
+  "id": "72f65b",
+  "name": "heading",
+  "parent": "63e62c",
+  "children": [],
+  "settings": {
+   "text": "Bình thường",
+   "_typography": {
+    "color": {
+     "hex": "#282829",
+     "id": "tvgynq",
+     "name": "Color #34"
+    },
+    "font-size": "14px",
+    "line-height": "20px",
+    "font-weight": "400",
+    "text-align": "center"
+   },
+   "_cssCustom": "#brxe-72f65b{\n  font-family:\"Roboto\";\n}",
+   "_typography:mobile_landscape": {
+    "font-size": "12px",
+    "line-height": "18px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  }
+ },
+ {
+  "id": "9a7d87",
+  "name": "block",
+  "parent": "84d0b9",
+  "children": [
+   "6d54d8",
+   "2d9f62"
+  ],
+  "settings": {
+   "_border": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    },
+    "width": {
+     "top": "1px",
+     "right": "1px",
+     "bottom": "1px",
+     "left": "1px"
+    },
+    "style": "solid",
+    "color": {
+     "hex": "#f6f6f6"
+    }
+   },
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_alignItems": "center",
+   "_rowGap": "10px",
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_cssCustom": "#brxe-9a7d87:hover{\n  border: 1px solid #007CFC;\n}\n#brxe-9a7d87.active{\n      border: 1px solid #007CFC;\n}",
+   "_cssClasses": "vnx_rating_item",
+   "_attributes": [
+    {
+     "id": "vtcfpa",
+     "name": "data-star",
+     "value": "4"
+    }
+   ],
+   "_widthMax:mobile_portrait": "101px"
+  },
+  "label": "Box 4"
+ },
+ {
+  "id": "6d54d8",
+  "name": "block",
+  "parent": "9a7d87",
+  "children": [
+   "eefbda"
+  ],
+  "settings": {
+   "_alignItems": "center"
+  }
+ },
+ {
+  "id": "eefbda",
+  "name": "image",
+  "parent": "6d54d8",
+  "children": [],
+  "settings": {
+   "image": {
+    "id": 365732,
+    "filename": "icon_start_4.png",
+    "size": "full",
+    "full": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_4.png",
+    "url": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_4.png"
+   }
+  }
+ },
+ {
+  "id": "2d9f62",
+  "name": "heading",
+  "parent": "9a7d87",
+  "children": [],
+  "settings": {
+   "text": "Hữu ích",
+   "_typography": {
+    "color": {
+     "hex": "#282829",
+     "id": "tvgynq",
+     "name": "Color #34"
+    },
+    "font-size": "14px",
+    "line-height": "20px",
+    "font-weight": "400",
+    "text-align": "center"
+   },
+   "_cssCustom": "#brxe-2d9f62{\n  font-family:\"Roboto\";\n}",
+   "_typography:mobile_landscape": {
+    "font-size": "12px",
+    "line-height": "18px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  }
+ },
+ {
+  "id": "fc6c4b",
+  "name": "block",
+  "parent": "84d0b9",
+  "children": [
+   "3b9026",
+   "8e845f"
+  ],
+  "settings": {
+   "_border": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    },
+    "width": {
+     "top": "1px",
+     "right": "1px",
+     "bottom": "1px",
+     "left": "1px"
+    },
+    "style": "solid",
+    "color": {
+     "hex": "#f6f6f6"
+    }
+   },
+   "_background": {
+    "color": {
+     "hex": "#ffffff",
+     "id": "qbetfx",
+     "name": "Color #3"
+    }
+   },
+   "_alignItems": "center",
+   "_rowGap": "10px",
+   "_padding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "_cssCustom": "#brxe-fc6c4b:hover{\n  border: 1px solid #007CFC;\n}\n#brxe-fc6c4b.active{\n      border: 1px solid #007CFC;\n}",
+   "_cssClasses": "vnx_rating_item",
+   "_attributes": [
+    {
+     "id": "guxdez",
+     "name": "data-star",
+     "value": "5"
+    }
+   ],
+   "_widthMax:mobile_portrait": "101px"
+  },
+  "label": "Box 5"
+ },
+ {
+  "id": "3b9026",
+  "name": "block",
+  "parent": "fc6c4b",
+  "children": [
+   "fa1555"
+  ],
+  "settings": {
+   "_alignItems": "center"
+  }
+ },
+ {
+  "id": "fa1555",
+  "name": "image",
+  "parent": "3b9026",
+  "children": [],
+  "settings": {
+   "image": {
+    "id": 365733,
+    "filename": "icon_start_5.png",
+    "size": "full",
+    "full": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_5.png",
+    "url": "https://image.vietnix.vn/wp-content/uploads/2025/03/icon_start_5.png"
+   }
+  }
+ },
+ {
+  "id": "8e845f",
+  "name": "heading",
+  "parent": "fc6c4b",
+  "children": [],
+  "settings": {
+   "text": "Rất hữu ích",
+   "_typography": {
+    "color": {
+     "hex": "#282829",
+     "id": "tvgynq",
+     "name": "Color #34"
+    },
+    "font-size": "14px",
+    "line-height": "20px",
+    "font-weight": "400",
+    "text-align": "center"
+   },
+   "_cssCustom": "#brxe-8e845f{\n  font-family:\"Roboto\";\n}",
+   "_typography:mobile_landscape": {
+    "font-size": "12px",
+    "line-height": "18px"
+   },
+   "tag": "custom",
+   "customTag": "p"
+  }
+ },
+ {
+  "id": "fc7f99",
+  "name": "div",
+  "parent": "8f3488",
+  "children": [
+   "a9c222"
+  ],
+  "settings": {
+   "_width": "100%",
+   "_margin": {
+    "top": "16px"
+   },
+   "_margin:mobile_landscape": {
+    "top": "12px"
+   }
+  }
+ },
+ {
+  "id": "a9c222",
+  "name": "form",
+  "parent": "fc7f99",
+  "children": [],
+  "settings": {
+   "fields": [
+    {
+     "type": "textarea",
+     "placeholder": "Hãy chia sẻ lý do bạn chọn đánh giá trên!",
+     "id": "992c86",
+     "label": "Message",
+     "name": "vnx_rating_cmt",
+     "maxLength": "150",
+     "resize": "none",
+     "width": "680px",
+     "height": "136px",
+     "height:mobile_portrait": "111px",
+     "width:mobile_portrait": "100%"
+    },
+    {
+     "type": "hidden",
+     "placeholder": "Your Name",
+     "id": "ccjfck",
+     "label": "Rating",
+     "name": "vnx_rating_post",
+     "value": "4",
+     "html": "<textarea name=\"vnx_rating_cmt\"  placeholder='Hãy chia sẻ lý do bạn chọn đánh giá trên!\" maxlength=\"150\"></textarea>\n<div class=\"vnx_char_counter\">0/150</div>"
+    }
+   ],
+   "submitButtonStyle": "primary",
+   "successMessage": "Message successfully sent. We will get back to you as soon as possible.",
+   "emailSubject": "Contact form request",
+   "emailTo": "admin_email",
+   "fromName": "Vietnix",
+   "emailErrorMessage": "Submission failed. Please reload the page and try to submit the form again.",
+   "htmlEmail": true,
+   "mailchimpPendingMessage": "Please check your email to confirm your subscription.",
+   "mailchimpErrorMessage": "Sorry, but we could not subscribe you.",
+   "sendgridErrorMessage": "Sorry, but we could not subscribe you.",
+   "_width": "100%",
+   "_justifyContent": "center",
+   "fieldMargin": {
+    "bottom": "16px"
+   },
+   "actions": [
+    "custom",
+    "save-submission"
+   ],
+   "submitButtonText": "Gửi đánh giá",
+   "fieldBorder": {
+    "radius": {
+     "top": "4px",
+     "right": "4px",
+     "bottom": "4px",
+     "left": "4px"
+    }
+   },
+   "fieldPadding": {
+    "top": "12px",
+    "right": "12px",
+    "bottom": "12px",
+    "left": "12px"
+   },
+   "submitButtonBackgroundColor": {
+    "hex": "#007cfc"
+   },
+   "submitButtonBorder": {
+    "radius": {
+     "top": "8px",
+     "right": "8px",
+     "bottom": "8px",
+     "left": "8px"
+    }
+   },
+   "submitButtonTypography": {
+    "color": {
+     "hex": "#fcfcfc"
+    },
+    "font-size": "16px",
+    "line-height": "24px",
+    "font-weight": "600"
+   },
+   "_cssCustom": "#brxe-a9c222{\n  font-family:\"Roboto\";\n}\n#brxe-a9c222 .form-group.vnx_text {\n    position: relative;\n}\n\n#brxe-a9c222 .vnx_char_counter {\n    position: absolute;\n    width: fit-content;\n    bottom: 16px;\n    right: 10px;\n      color: #979AA3;\n    text-align: center;\n    font-family: \"Roboto\";\n    font-size: 14px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 20px;\n}",
+   "submissionFormName": "Rating Comment Post",
+   "submitButtonTypography:mobile_landscape": {
+    "font-size": "14px",
+    "line-height": "24px"
+   },
+   "fieldMargin:mobile_landscape": {
+    "bottom": "12px"
+   },
+   "_interactions": [
+    {
+     "id": "zxjvcd",
+     "trigger": "formSuccess",
+     "action": "hide",
+     "target": "popup",
+     "templateId": "365714",
+     "actionAttributeKey": "class",
+     "actionAttributeValue": "hide",
+     "ajaxQueryId": "main",
+     "formId": "#brxe-a9c222"
+    },
+    {
+     "id": "jckzqn",
+     "trigger": "formSuccess",
+     "action": "show",
+     "target": "popup",
+     "templateId": "365715",
+     "actionAttributeKey": "class",
+     "actionAttributeValue": "hide",
+     "ajaxQueryId": "main",
+     "formId": "#brxe-a9c222"
+    }
+   ],
+   "fieldTypography": {
+    "font-size": "16px",
+    "line-height": "24px",
+    "font-weight": "400"
+   },
+   "fieldTypography:mobile_landscape": {
+    "font-size": "14px",
+    "line-height": "20px"
+   }
+  },
+  "themeStyles": []
+ },
+ {
+  "id": "52b9e5",
+  "name": "icon",
+  "parent": "ddcfb1",
+  "children": [],
+  "settings": {
+   "icon": {
+    "library": "ionicons",
+    "icon": "ion-ios-close-circle"
+   },
+   "iconColor": {
+    "hex": "#ffffff",
+    "id": "qbetfx",
+    "name": "Color #3"
+   },
+   "iconSize": "24px",
+   "_margin": {
+    "bottom": "4px"
+   },
+   "_interactions": [
+    {
+     "id": "zfevlq",
+     "trigger": "click",
+     "action": "hide",
+     "target": "popup",
+     "templateId": "365714"
+    }
+   ]
+  }
+ },
+ {
+  "id": "bfff2b",
+  "name": "code",
+  "parent": "8f3488",
+  "children": [],
+  "settings": {
+   "_display": "none",
+   "javascriptCode": "jQuery(document).ready(function ($) {\n    $('.vnx_box_rating .vnx_rating_item').on('click', function () {\n        var starValue = $(this).data('star');\n        $('.vnx_box_rating .vnx_rating_item').removeClass('active');\n        // Thêm class 'active' vào phần tử được chọn\n        $(this).addClass('active');\n        // Tìm phần tử tương ứng trong .vnx_rating_popup và thêm class 'active'\n        $('.vnx_rating_popup .vnx_rating_item').removeClass('active');\n        $('.vnx_rating_popup .vnx_rating_item[data-star=\"' + starValue + '\"]').addClass('active');\n        // Cập nhật giá trị input hidden\n        $('input[name=\"vnx_rating_post\"]').val(starValue);\n    });\n    // Xử lý khi click vào .vnx_rating_item trong .vnx_rating_popup\n    $('.vnx_rating_popup .vnx_rating_item').on('click', function () {\n        var starValue = $(this).data('star');\n        // Bỏ class 'active' khỏi tất cả các phần tử trong .vnx_rating_popup\n        $('.vnx_rating_popup .vnx_rating_item').removeClass('active');\n        // Thêm class 'active' vào phần tử được chọn\n        $(this).addClass('active');\n        // Tìm phần tử tương ứng trong .vnx_box_rating và thêm class 'active'\n        $('.vnx_box_rating .vnx_rating_item').removeClass('active');\n        $('.vnx_box_rating .vnx_rating_item[data-star=\"' + starValue + '\"]').addClass('active');\n        // Cập nhật giá trị input hidden\n        $('input[name=\"vnx_rating_post\"]').val(starValue);\n    });\n    // Xử lý khi submit form rating (chỉ form có input vnx_rating_post)\n    $('form:has(input[name=\"vnx_rating_post\"])').on('submit', function (event) {\n        event.preventDefault();\n        var ratingValue = $('input[name=\"vnx_rating_post\"]').val();\n        var targetStar = $('.kksr-star[data-star=\"' + ratingValue + '\"]');\n        if (targetStar.length) {\n            targetStar.trigger('click');\n        }\n    });\n    var maxLength = 150;\n    $(\"textarea[name='vnx_rating_cmt']\").closest(\".form-group\").addClass(\"vnx_text\");\n    $('.vnx_text').each(function () {\n        if ($(this).find('.vnx_char_counter').length === 0) {\n            $(this).append('<div class=\"vnx_char_counter\">0/' + maxLength + '</div>');\n        }\n    });\n\n    // Cập nhật bộ đếm khi nhập vào textarea\n    $('textarea[name=\"vnx_rating_cmt\"]').on('input', function () {\n        var currentLength = $(this).val().length;\n        $(this).closest(\".form-group\").find(\".vnx_char_counter\").text(currentLength + '/' + maxLength);\n    });\n\n});",
+   "executeCode": true
+  },
+  "themeStyles": []
+ }
+]

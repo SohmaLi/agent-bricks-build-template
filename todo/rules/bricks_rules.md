@@ -799,6 +799,13 @@ Template loại **`gutenbricks_block`** xuất hiện trong Gutenberg như một
 6. **Thuộc tính block lưu trong bài**: `{"block_id":"<8 ký tự>","gb-<elid>":{"text":"…"}}`. Ẩn một element ở bài cụ thể: `{"gb-<elid>":{"_gb_show_element":false}}`. Ảnh: `{"gb-<elid>":{"image":{…}}}`. Block không có nội dung được lưu dạng tự đóng `<!-- wp:… {…} /-->`.
 7. **Template không mang được JS riêng**: GutenBricks **không** xuất `customScriptsBodyFooter` của template block. JS cho block (dùng chung mọi bài) đặt ở `customScriptsBodyFooter` của **template section bao nội dung bài viết** (in ra 1 lần mỗi trang, xem §26c). Template đó dùng chung cho mọi bài: **phải xin user duyệt trước khi ghi**, sao lưu `page_settings` cũ rồi mới ghi; nếu đã có script khác thì nối thêm, không thay. Mẫu script và các bước cập nhật: `skills/bricks-skills/snippets/gutenbricks-scripts.md`.
 8. Template mới nằm ở bundle `default` (tên block `default/gutenb-…`) nếu site chưa tạo bundle nào khác.
+9. **Nhiều layout cùng một block = variant** (đã kiểm 2026-12-15, block Banner CTA 492512). Đặt trên các container con trực tiếp của gốc (block/div/container, không dùng được cho element thường): `_gb_enable_variant: true`, `_gb_variant_name` (slug), `_gb_variant_label`.
+   - Editor hiện panel "Variants" dạng radio. Ô ảnh/text ở sidebar chỉ hiện của variant đang chọn.
+   - Thuộc tính trong bài: `"_gb_current_variant":"<slug>"`. Để trống thì variant **đầu tiên** được render, nên đặt variant mặc định đầu tiên.
+   - Ngoài bài chỉ xuất HTML của variant được chọn. CSS các variant nằm chung trong template: gộp selector bằng `#brxe-ROOT :is(#brxe-A,#brxe-B)` (giữ specificity 2,0,0).
+   - Dùng variant thay cho meta field / show-hide khi chỉ khác màu hoặc bố cục: meta field (`_gb_meta_fields`) nằm trong template settings, bridge không ghi được (mục 2).
+10. **Không đặt `link` trên element ảnh** trong template GutenBricks. GB gộp thuộc tính link của bài vào `settings.link` bằng `array_merge`, còn ảnh Bricks dùng `link` dạng chuỗi (`url`/`lightbox`) với `url` riêng, nên link bị hỏng. Ảnh cần bấm được: bọc trong block `tag:'a'` + `link:{type:'external',url:'#'}` (Bricks bắt buộc có `link` khi tag là `a`). Thuộc tính trong bài: `"gb-<id-block>":{"link":{"url":…,"type":"external"}}`.
+11. **CSS mobile của block**: ≤767 là `_cssCustom:mobile_landscape`. `:mobile_portrait` chỉ áp ≤478.
 
 ### 34b. CSS — ngoài bài (frontend) và trong trang sửa bài (editor)
 

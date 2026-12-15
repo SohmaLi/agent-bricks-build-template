@@ -1,0 +1,8 @@
+{
+ "pcClass": "brxe-post-content",
+ "pcId": "vnx_post_content",
+ "children": [
+  "DIV.ftwp-in-post.ftwp-float-none#ftwp-container-outer",
+  "DIV.#ftwp-postcontent"
+ ]
+}

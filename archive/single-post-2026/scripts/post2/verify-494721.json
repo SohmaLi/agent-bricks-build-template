@@ -1,0 +1,722 @@
+{
+ "desktop": {
+  "parts": {
+   ".sp26-page": 1,
+   ".sp26-head": 1,
+   ".sp26-body": 1,
+   ".sp26-side": 1,
+   ".sp26-rel": 1,
+   ".sp26-rate": 1,
+   ".sp26-thx": 1,
+   ".sp26-toc": 1,
+   ".sp26-next": 1,
+   ".sp26-article": 1,
+   ".sp26-eval": 1,
+   ".sp26-abox": 1,
+   ".sp26-comments": 1
+  },
+  "v4": false,
+  "h1": [
+   "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của"
+  ],
+  "title": "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của",
+  "breadcrumb": "Trang chủ > Kiến thức VPS > VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của máy chủ ảo Virtual Private Server",
+  "toc": [
+   "Những điểm chính",
+   "VPS là gì?",
+   "Nguyên lý hoạt động của máy chủ ảo Virtu",
+   "Có các loại dịch vụ lưu trữ VPS nào?",
+   "1. Phân loại theo mức độ quản trị (Manag",
+   "Ưu nhược điểm khi sử dụng VPS",
+   "So sánh VPS với các loại hình lưu trữ kh",
+   "VPS và Shared Hosting",
+   "VPS và Cloud Server",
+   "Các thông số cần quan tâm khi mua VPS là",
+   "Câu hỏi thường gặp",
+   "Khi nào nên nâng cấp VPS thay vì chỉ tối",
+   "Tối ưu cache có giúp website WordPress n",
+   "Nên theo dõi chỉ số nào khi vận hành VPS",
+   "Có cần kỹ thuật viên hỗ trợ khi tối ưu V",
+   "Vietnix có hỗ trợ tư vấn cấu hình VPS ph"
+  ],
+  "related": 3,
+  "imgs": [
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "sp26-vps-la-gi-w-1536x808.webp"
+   ],
+   [
+    true,
+    "sp26-nguyen-ly-hoat-dong-vps-w-1536x808."
+   ],
+   [
+    true,
+    "sp26-phan-loai-vps-theo-muc-do-quan-tri-"
+   ],
+   [
+    true,
+    "sp26-cau-hinh-vps-toi-uu-w-1536x808.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "warning-icon-vnx-blockquote.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ]
+  ],
+  "blocks": {
+   "kp": 1,
+   "kpMore": 0,
+   "tips": 5,
+   "snippet": 3,
+   "compare": 1,
+   "table": 3,
+   "faq": 5,
+   "embed": 2,
+   "code": 1,
+   "copy": 1,
+   "nvx": 18
+  },
+  "emptyBlocks": [
+   "DIV.ftwp-in-post ftwp-float-none"
+  ],
+  "localhost": false,
+  "sw": 1440,
+  "cw": 1440,
+  "height": 14842,
+  "sp26Top": [
+   "sp26-progress",
+   "sp26-page",
+   "sp26-head",
+   "sp26-breadcrumb",
+   "sp26-title",
+   "sp26-meta",
+   "sp26-author",
+   "sp26-reviewed",
+   "sp26-tip",
+   "sp26-lbl",
+   "sp26-share",
+   "sp26-layout",
+   "sp26-body",
+   "sp26-article",
+   "sp26-has-copy",
+   "sp26-copy",
+   "sp26-review",
+   "sp26-reviewer",
+   "sp26-gnews",
+   "sp26-sharebar",
+   "sp26-eval",
+   "sp26-abox",
+   "sp26-comments",
+   "sp26-side",
+   "sp26-toc",
+   "sp26-next",
+   "sp26-rel",
+   "sp26-rcard",
+   "sp26-thx",
+   "sp26-rate"
+  ],
+  "popups": [
+   "494688:brx-popup brxe-popup-494688 hide",
+   "494687:brx-popup brxe-popup-494687 hide",
+   "365715:brx-popup brxe-popup-365715 hide",
+   "365714:brx-popup brxe-popup-365714 hide",
+   "284326:brx-popup brxe-popup-284326 hide",
+   "283976:brx-popup brxe-popup-283976 hide",
+   "283679:brx-popup brxe-popup-283679 hide",
+   "283595:brx-popup brxe-popup-283595 hide",
+   "224008:brx-popup brxe-popup-224008 hide"
+  ],
+  "brokenImgs": [
+   "https://stag.vietnix.dev/wp-content/uploads/2025/08/Vector-1.png||brxe-image gbrx-jjprkh css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f"
+  ],
+  "failed": [],
+  "popupRateOpen": true,
+  "errors": [
+   "console: Failed to load resource: net::ERR_FAILED @ https://client.crisp.chat/l.js?ver=7.1.5",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-MWQ7DN4",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://googleads.g.doubleclick.net/pagead/id",
+   "console: Failed to load resource: net::ERR_FAILED @ https://static.doubleclick.net/instream/ad_status.js"
+  ]
+ },
+ "tablet": {
+  "parts": {
+   ".sp26-page": 1,
+   ".sp26-head": 1,
+   ".sp26-body": 1,
+   ".sp26-side": 1,
+   ".sp26-rel": 1,
+   ".sp26-rate": 1,
+   ".sp26-thx": 1,
+   ".sp26-toc": 1,
+   ".sp26-next": 1,
+   ".sp26-article": 1,
+   ".sp26-eval": 1,
+   ".sp26-abox": 1,
+   ".sp26-comments": 1
+  },
+  "v4": false,
+  "h1": [
+   "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của"
+  ],
+  "title": "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của",
+  "breadcrumb": "Trang chủ > Kiến thức VPS > VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của máy chủ ảo Virtual Private Server",
+  "toc": [
+   "Những điểm chính",
+   "VPS là gì?",
+   "Nguyên lý hoạt động của máy chủ ảo Virtu",
+   "Có các loại dịch vụ lưu trữ VPS nào?",
+   "1. Phân loại theo mức độ quản trị (Manag",
+   "Ưu nhược điểm khi sử dụng VPS",
+   "So sánh VPS với các loại hình lưu trữ kh",
+   "VPS và Shared Hosting",
+   "VPS và Cloud Server",
+   "Các thông số cần quan tâm khi mua VPS là",
+   "Câu hỏi thường gặp",
+   "Khi nào nên nâng cấp VPS thay vì chỉ tối",
+   "Tối ưu cache có giúp website WordPress n",
+   "Nên theo dõi chỉ số nào khi vận hành VPS",
+   "Có cần kỹ thuật viên hỗ trợ khi tối ưu V",
+   "Vietnix có hỗ trợ tư vấn cấu hình VPS ph"
+  ],
+  "related": 3,
+  "imgs": [
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "sp26-vps-la-gi-w-768x404.webp"
+   ],
+   [
+    true,
+    "sp26-nguyen-ly-hoat-dong-vps-w-768x404.w"
+   ],
+   [
+    true,
+    "sp26-phan-loai-vps-theo-muc-do-quan-tri-"
+   ],
+   [
+    true,
+    "sp26-cau-hinh-vps-toi-uu-w-768x404.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "warning-icon-vnx-blockquote.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ]
+  ],
+  "blocks": {
+   "kp": 1,
+   "kpMore": 0,
+   "tips": 5,
+   "snippet": 3,
+   "compare": 1,
+   "table": 3,
+   "faq": 5,
+   "embed": 2,
+   "code": 1,
+   "copy": 1,
+   "nvx": 18
+  },
+  "emptyBlocks": [
+   "DIV.ftwp-in-post ftwp-float-none"
+  ],
+  "localhost": false,
+  "sw": 768,
+  "cw": 768,
+  "height": 15419,
+  "sp26Top": [
+   "sp26-progress",
+   "sp26-page",
+   "sp26-head",
+   "sp26-breadcrumb",
+   "sp26-title",
+   "sp26-meta",
+   "sp26-author",
+   "sp26-reviewed",
+   "sp26-tip",
+   "sp26-lbl",
+   "sp26-share",
+   "sp26-layout",
+   "sp26-body",
+   "sp26-article",
+   "sp26-has-copy",
+   "sp26-copy",
+   "sp26-review",
+   "sp26-reviewer",
+   "sp26-gnews",
+   "sp26-sharebar",
+   "sp26-eval",
+   "sp26-abox",
+   "sp26-comments",
+   "sp26-side",
+   "sp26-toc",
+   "sp26-next",
+   "sp26-rel",
+   "sp26-rcard",
+   "sp26-thx",
+   "sp26-rate"
+  ],
+  "popups": [
+   "494688:brx-popup brxe-popup-494688 hide",
+   "494687:brx-popup brxe-popup-494687 hide",
+   "365715:brx-popup brxe-popup-365715 hide",
+   "365714:brx-popup brxe-popup-365714 hide",
+   "284326:brx-popup brxe-popup-284326 hide",
+   "283976:brx-popup brxe-popup-283976 hide",
+   "283679:brx-popup brxe-popup-283679 hide",
+   "283595:brx-popup brxe-popup-283595 hide",
+   "224008:brx-popup brxe-popup-224008 hide"
+  ],
+  "brokenImgs": [
+   "https://stag.vietnix.dev/wp-content/uploads/2025/08/Vector-1.png||brxe-image gbrx-jjprkh css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f"
+  ],
+  "failed": [],
+  "popupRateOpen": true,
+  "errors": [
+   "console: Failed to load resource: net::ERR_FAILED @ https://client.crisp.chat/l.js?ver=7.1.5",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-MWQ7DN4",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://googleads.g.doubleclick.net/pagead/id",
+   "console: Failed to load resource: net::ERR_FAILED @ https://static.doubleclick.net/instream/ad_status.js"
+  ]
+ },
+ "mobile": {
+  "parts": {
+   ".sp26-page": 1,
+   ".sp26-head": 1,
+   ".sp26-body": 1,
+   ".sp26-side": 1,
+   ".sp26-rel": 1,
+   ".sp26-rate": 1,
+   ".sp26-thx": 1,
+   ".sp26-toc": 1,
+   ".sp26-next": 1,
+   ".sp26-article": 1,
+   ".sp26-eval": 1,
+   ".sp26-abox": 1,
+   ".sp26-comments": 1
+  },
+  "v4": false,
+  "h1": [
+   "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của"
+  ],
+  "title": "VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của",
+  "breadcrumb": "Trang chủ > Kiến thức VPS > VPS là gì? Lợi ích, ưu nhược điểm và nguyên lý hoạt động của máy chủ ảo Virtual Private Server",
+  "toc": [
+   "Những điểm chính",
+   "VPS là gì?",
+   "Nguyên lý hoạt động của máy chủ ảo Virtu",
+   "Có các loại dịch vụ lưu trữ VPS nào?",
+   "1. Phân loại theo mức độ quản trị (Manag",
+   "Ưu nhược điểm khi sử dụng VPS",
+   "So sánh VPS với các loại hình lưu trữ kh",
+   "VPS và Shared Hosting",
+   "VPS và Cloud Server",
+   "Các thông số cần quan tâm khi mua VPS là",
+   "Câu hỏi thường gặp",
+   "Khi nào nên nâng cấp VPS thay vì chỉ tối",
+   "Tối ưu cache có giúp website WordPress n",
+   "Nên theo dõi chỉ số nào khi vận hành VPS",
+   "Có cần kỹ thuật viên hỗ trợ khi tối ưu V",
+   "Vietnix có hỗ trợ tư vấn cấu hình VPS ph"
+  ],
+  "related": 3,
+  "imgs": [
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "sp26-vps-la-gi-w-768x404.webp"
+   ],
+   [
+    true,
+    "sp26-nguyen-ly-hoat-dong-vps-w-768x404.w"
+   ],
+   [
+    true,
+    "sp26-phan-loai-vps-theo-muc-do-quan-tri-"
+   ],
+   [
+    true,
+    "sp26-cau-hinh-vps-toi-uu-w-768x404.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "warning-icon-vnx-blockquote.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ]
+  ],
+  "blocks": {
+   "kp": 1,
+   "kpMore": 0,
+   "tips": 5,
+   "snippet": 3,
+   "compare": 1,
+   "table": 3,
+   "faq": 5,
+   "embed": 2,
+   "code": 1,
+   "copy": 1,
+   "nvx": 18
+  },
+  "emptyBlocks": [
+   "DIV.ftwp-in-post ftwp-float-none"
+  ],
+  "localhost": false,
+  "sw": 390,
+  "cw": 390,
+  "height": 17406,
+  "sp26Top": [
+   "sp26-progress",
+   "sp26-page",
+   "sp26-head",
+   "sp26-breadcrumb",
+   "sp26-title",
+   "sp26-meta",
+   "sp26-author",
+   "sp26-reviewed",
+   "sp26-tip",
+   "sp26-lbl",
+   "sp26-share",
+   "sp26-layout",
+   "sp26-body",
+   "sp26-article",
+   "sp26-has-copy",
+   "sp26-copy",
+   "sp26-review",
+   "sp26-reviewer",
+   "sp26-gnews",
+   "sp26-sharebar",
+   "sp26-eval",
+   "sp26-abox",
+   "sp26-comments",
+   "sp26-side",
+   "sp26-toc",
+   "sp26-next",
+   "sp26-rel",
+   "sp26-rcard",
+   "sp26-thx",
+   "sp26-rate"
+  ],
+  "popups": [
+   "494688:brx-popup brxe-popup-494688 hide",
+   "494687:brx-popup brxe-popup-494687 hide",
+   "365715:brx-popup brxe-popup-365715 hide",
+   "365714:brx-popup brxe-popup-365714 hide",
+   "284326:brx-popup brxe-popup-284326 hide",
+   "283976:brx-popup brxe-popup-283976 hide",
+   "283679:brx-popup brxe-popup-283679 hide",
+   "283595:brx-popup brxe-popup-283595 hide",
+   "224008:brx-popup brxe-popup-224008 hide"
+  ],
+  "brokenImgs": [
+   "https://stag.vietnix.dev/wp-content/uploads/2025/08/Vector-1.png||brxe-image gbrx-jjprkh css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f"
+  ],
+  "failed": [],
+  "popupRateOpen": true,
+  "errors": [
+   "console: Failed to load resource: net::ERR_FAILED @ https://client.crisp.chat/l.js?ver=7.1.5",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-MWQ7DN4"
+  ]
+ }
+}

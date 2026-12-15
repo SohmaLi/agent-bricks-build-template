@@ -1,0 +1,1148 @@
+{
+ "id": 480025,
+ "title": "SinglePost - 2026 - Box trích dẫn",
+ "post_type": "bricks_template",
+ "status": "publish",
+ "template_type": "gutenbricks_block",
+ "url": "https://stag.vietnix.dev/template/singlepost-2026-box-trich-dan/",
+ "edit_url": "https://stag.vietnix.dev/template/singlepost-2026-box-trich-dan/?bricks=run",
+ "elements": [
+  {
+   "id": "ibntmx",
+   "name": "block",
+   "parent": 0,
+   "children": [
+    "pqfnwu",
+    "snhnpx",
+    "knsogl"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Content"
+  },
+  {
+   "id": "knsogl",
+   "name": "block",
+   "parent": "ibntmx",
+   "children": [
+    "cufrbg"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_padding": {
+     "bottom": "16px",
+     "top": "16px",
+     "left": "20px",
+     "right": "20px"
+    },
+    "_border": {
+     "radius": {
+      "top": "8px",
+      "right": "8px",
+      "bottom": "8px",
+      "left": "8px"
+     },
+     "width": {
+      "left": "4px"
+     },
+     "style": "solid",
+     "color": {
+      "hex": "#38a7ff"
+     }
+    },
+    "_background": {
+     "color": {
+      "hex": "#38a7ff",
+      "rgb": "rgba(56, 167, 255, 0.1)",
+      "hsl": "hsla(207, 100%, 61%, 0.1)"
+     }
+    },
+    "_margin": {
+     "bottom": "16px",
+     "top": "16px"
+    },
+    "_padding:mobile_landscape": {
+     "bottom": "12px",
+     "top": "12px"
+    },
+    "_margin:mobile_landscape": {
+     "bottom": "8px",
+     "top": "8px"
+    },
+    "_gb_enable_variant": true,
+    "_gb_variant_label": "Mẹo chuyên gia",
+    "_gb_variant_name": "box_trick_3"
+   },
+   "label": "Mẹo chuyên gia"
+  },
+  {
+   "id": "cufrbg",
+   "name": "block",
+   "parent": "knsogl",
+   "children": [
+    "wmxgpt",
+    "dgwntw",
+    "rscqyg",
+    "tkorkd"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_rowGap": "10px"
+   }
+  },
+  {
+   "id": "wmxgpt",
+   "name": "block",
+   "parent": "cufrbg",
+   "children": [
+    "eomhvl"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Tag"
+  },
+  {
+   "id": "dgwntw",
+   "name": "block",
+   "parent": "cufrbg",
+   "children": [
+    "mkanin"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Text"
+  },
+  {
+   "id": "tkorkd",
+   "name": "block",
+   "parent": "cufrbg",
+   "children": [
+    "ayfqza"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_direction": "row",
+    "_columnGap": "6px",
+    "_rowGap:mobile_landscape": "6px"
+   },
+   "label": "Author"
+  },
+  {
+   "id": "ayfqza",
+   "name": "block",
+   "parent": "tkorkd",
+   "children": [
+    "fvxkxm",
+    "pxqrnn"
+   ],
+   "settings": {
+    "link": {
+     "useDynamicData": "{post_url}"
+    },
+    "_alignSelf": "stretch",
+    "_cssCustom": " #brxe-ayfqza:hover a.author{\n  color:#007CFC\n}",
+    "hasLoop": true,
+    "_overflow": "hidden",
+    "query": {
+     "objectType": "user",
+     "queryEditor": "  $post_id = get_the_ID();\n$user_id_block = get_field('author_block_trick', $post_id);\nreturn [\n  'include' => array($user_id_block),\n];",
+     "signature": "ef9a1b313845bf493e0dd5535e17bae1",
+     "user_id": 116,
+     "time": 1787330105,
+     "orderby": [
+      "ID"
+     ],
+     "number": "1",
+     "useQueryEditor": true
+    },
+    "_cssTransition": "all ease-out .1s;",
+    "_widthMax:mobile_landscape": "100%",
+    "_justifyContent": "flex-start",
+    "_direction": "row",
+    "_columnGap": "8px",
+    "_padding": {
+     "left": "0",
+     "top": "0",
+     "right": "0",
+     "bottom": "0"
+    },
+    "_alignItems": "center",
+    "_width:mobile_landscape": "100%",
+    "_alignItems:mobile_landscape": "center",
+    "_flexWrap:mobile_landscape": "nowrap"
+   },
+   "label": "Author Technical "
+  },
+  {
+   "id": "qztvup",
+   "name": "image",
+   "parent": "fvxkxm",
+   "children": [],
+   "settings": {
+    "link": "url",
+    "url": {
+     "type": "meta",
+     "useDynamicData": "{author_archive_url}",
+     "newTab": true
+    },
+    "caption": "none",
+    "_alignSelf": "center",
+    "_border": {
+     "radius": {
+      "top": "50%",
+      "right": "50%",
+      "bottom": "50%",
+      "left": "50%"
+     }
+    },
+    "_display": "flex",
+    "_justifyContent": "center",
+    "_alignItems": "center",
+    "_width": "50px",
+    "_height": "50px",
+    "image": {
+     "useDynamicData": "{author_avatar}",
+     "size": "large"
+    },
+    "_conditions": [
+     [
+      {
+       "id": "nshaln",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "compare": "!=",
+       "value": "38"
+      },
+      {
+       "id": "tjwgvf",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "compare": "!=",
+       "value": "55"
+      },
+      {
+       "id": "sydsxa",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "compare": "!=",
+       "value": "65"
+      }
+     ]
+    ]
+   },
+   "themeStyles": []
+  },
+  {
+   "id": "pxqrnn",
+   "name": "block",
+   "parent": "ayfqza",
+   "children": [
+    "xupnhj",
+    "csgatq",
+    "fcvnvw"
+   ],
+   "settings": {
+    "_justifyContent": "center",
+    "_alignItems": "flex-start",
+    "_padding": {
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0"
+    },
+    "_rowGap": "0",
+    "_width:mobile_landscape": "fit-content"
+   },
+   "label": "Content"
+  },
+  {
+   "id": "mkanin",
+   "name": "text",
+   "parent": "dgwntw",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "text": "<p>Nhập nội dung ở đây.</p>",
+    "_gb_allowed_formats": [
+     "link",
+     "text_color",
+     "align",
+     "list_ordered",
+     "bold",
+     "list_bullet"
+    ],
+    "_width": "100%",
+    "_cssCustom": "#brxe-mkanin b, #brxe-mkanin strong{\n  color:#007CFC;\n  font-weight: 600;\n}\n\n#brxe-mkanin p{\n  padding-top: 0px;\n    margin-bottom: 0px;\n}\n#brxe-mkanin a{\n  color:#007CFC;\n}\n",
+    "_typography": {
+     "color": {
+      "hex": "#424552"
+     },
+     "font-size": "18px",
+     "line-height": "32px",
+     "font-family": "custom_font_238463",
+     "font-weight": "400"
+    },
+    "_typography:mobile_landscape": {
+     "font-size": "16px",
+     "line-height": "24px !important"
+    }
+   }
+  },
+  {
+   "id": "eomhvl",
+   "name": "div",
+   "parent": "wmxgpt",
+   "children": [
+    "nlcgnn",
+    "ntrenq"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_alignItems": "center",
+    "_columnGap": "4px",
+    "_padding": {
+     "bottom": "4px",
+     "top": "4px",
+     "left": "8px",
+     "right": "8px"
+    },
+    "_background": {
+     "color": {
+      "hex": "#1b8bff",
+      "rgb": "rgba(27, 139, 255, 0.1)",
+      "hsl": "hsla(211, 100%, 55%, 0.1)"
+     }
+    },
+    "_border": {
+     "radius": {
+      "top": "99px",
+      "right": "99px",
+      "bottom": "99px",
+      "left": "99px"
+     }
+    }
+   },
+   "label": "item"
+  },
+  {
+   "id": "getyxd",
+   "name": "image",
+   "parent": "nlcgnn",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "image": {
+     "id": 480212,
+     "filename": "dashicons_editor-quote.png",
+     "size": "full",
+     "full": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png",
+     "url": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png"
+    }
+   }
+  },
+  {
+   "id": "nlcgnn",
+   "name": "div",
+   "parent": "eomhvl",
+   "children": [
+    "getyxd"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_widthMax": "20px",
+    "_heightMax": "20px"
+   }
+  },
+  {
+   "id": "ntrenq",
+   "name": "heading",
+   "parent": "eomhvl",
+   "children": [],
+   "settings": {
+    "text": "Trích dẫn chuyên gia",
+    "_gb_show_hide_default": true,
+    "_margin": {
+     "bottom": "0"
+    },
+    "_padding": {
+     "top": "0"
+    },
+    "tag": "custom",
+    "customTag": "p",
+    "_typography": {
+     "color": {
+      "hex": "#007cfc"
+     },
+     "font-size": "14px",
+     "line-height": "normal",
+     "font-family": "custom_font_238463",
+     "font-weight": "500"
+    }
+   }
+  },
+  {
+   "id": "rscqyg",
+   "name": "divider",
+   "parent": "cufrbg",
+   "children": [],
+   "settings": {
+    "color": {
+     "hex": "#8f97ae",
+     "rgb": "rgba(143, 151, 174, 0.15)",
+     "hsl": "hsla(225, 16%, 62%, 0.15)"
+    }
+   }
+  },
+  {
+   "id": "fvxkxm",
+   "name": "div",
+   "parent": "ayfqza",
+   "children": [
+    "qztvup",
+    "heyoex"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_width": "50px",
+    "_height": "50px",
+    "_heightMax": "50px",
+    "_widthMax": "50px"
+   }
+  },
+  {
+   "id": "snhnpx",
+   "name": "block",
+   "parent": "ibntmx",
+   "children": [
+    "sufukj"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_padding": {
+     "bottom": "16px",
+     "top": "16px",
+     "left": "20px",
+     "right": "20px"
+    },
+    "_border": {
+     "radius": {
+      "top": "8px",
+      "right": "8px",
+      "bottom": "8px",
+      "left": "8px"
+     },
+     "width": {
+      "left": "4px"
+     },
+     "style": "solid",
+     "color": {
+      "hex": "#38a7ff"
+     }
+    },
+    "_background": {
+     "color": {
+      "hex": "#38a7ff",
+      "rgb": "rgba(56, 167, 255, 0.1)",
+      "hsl": "hsla(207, 100%, 61%, 0.1)"
+     }
+    },
+    "_margin": {
+     "bottom": "16px",
+     "top": "16px"
+    },
+    "_padding:mobile_landscape": {
+     "bottom": "12px",
+     "top": "12px"
+    },
+    "_margin:mobile_landscape": {
+     "bottom": "8px",
+     "top": "8px"
+    },
+    "_gb_enable_variant": true,
+    "_gb_variant_label": "Mẹo hay",
+    "_gb_variant_name": "box_trick_2"
+   },
+   "label": "Mẹo hay"
+  },
+  {
+   "id": "sufukj",
+   "name": "block",
+   "parent": "snhnpx",
+   "children": [
+    "mppzee",
+    "iwtysm"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_rowGap": "10px"
+   }
+  },
+  {
+   "id": "mppzee",
+   "name": "block",
+   "parent": "sufukj",
+   "children": [
+    "jcyuur"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Tag"
+  },
+  {
+   "id": "jcyuur",
+   "name": "div",
+   "parent": "mppzee",
+   "children": [
+    "xhgawy",
+    "wbqkfs"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_alignItems": "center",
+    "_columnGap": "4px",
+    "_padding": {
+     "bottom": "4px",
+     "top": "4px",
+     "left": "8px",
+     "right": "8px"
+    },
+    "_background": {
+     "color": {
+      "hex": "#1b8bff",
+      "rgb": "rgba(27, 139, 255, 0.1)",
+      "hsl": "hsla(211, 100%, 55%, 0.1)"
+     }
+    },
+    "_border": {
+     "radius": {
+      "top": "99px",
+      "right": "99px",
+      "bottom": "99px",
+      "left": "99px"
+     }
+    }
+   },
+   "label": "item"
+  },
+  {
+   "id": "xhgawy",
+   "name": "div",
+   "parent": "jcyuur",
+   "children": [
+    "xotcfv"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_widthMax": "20px",
+    "_heightMax": "20px"
+   }
+  },
+  {
+   "id": "xotcfv",
+   "name": "image",
+   "parent": "xhgawy",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "image": {
+     "id": 480212,
+     "filename": "dashicons_editor-quote.png",
+     "size": "full",
+     "full": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png",
+     "url": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png"
+    }
+   }
+  },
+  {
+   "id": "wbqkfs",
+   "name": "heading",
+   "parent": "jcyuur",
+   "children": [],
+   "settings": {
+    "text": "Mẹo hay",
+    "_gb_show_hide_default": true,
+    "_margin": {
+     "bottom": "0"
+    },
+    "_padding": {
+     "top": "0"
+    },
+    "tag": "custom",
+    "customTag": "p",
+    "_typography": {
+     "color": {
+      "hex": "#007cfc"
+     },
+     "font-size": "14px",
+     "line-height": "normal",
+     "font-family": "custom_font_238463",
+     "font-weight": "500"
+    }
+   }
+  },
+  {
+   "id": "iwtysm",
+   "name": "block",
+   "parent": "sufukj",
+   "children": [
+    "hhkczp"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Text"
+  },
+  {
+   "id": "hhkczp",
+   "name": "text",
+   "parent": "iwtysm",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "text": "<p>Nhập nội dung ở đây.</p>",
+    "_gb_allowed_formats": [
+     "link",
+     "text_color",
+     "align",
+     "list_ordered",
+     "bold",
+     "list_bullet"
+    ],
+    "_width": "100%",
+    "_cssCustom": "#brxe-hhkczp b, #brxe-hhkczp strong{\n  color:#007CFC;\n  font-weight: 600;\n}\n\n#brxe-hhkczp p{\n  padding-top: 0px;\n    margin-bottom: 0px;\n}\n#brxe-hhkczp a{\n  color:#007CFC;\n}\n",
+    "_typography": {
+     "color": {
+      "hex": "#424552"
+     },
+     "font-size": "18px",
+     "line-height": "32px",
+     "font-family": "custom_font_238463",
+     "font-weight": "400"
+    },
+    "_typography:mobile_landscape": {
+     "font-size": "16px",
+     "line-height": "24px !important"
+    }
+   }
+  },
+  {
+   "id": "pqfnwu",
+   "name": "block",
+   "parent": "ibntmx",
+   "children": [
+    "uvyocq"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_padding": {
+     "bottom": "16px",
+     "top": "16px",
+     "left": "20px",
+     "right": "20px"
+    },
+    "_border": {
+     "radius": {
+      "top": "6px",
+      "right": "6px",
+      "bottom": "6px",
+      "left": "6px"
+     },
+     "width": {
+      "left": "4px"
+     },
+     "style": "solid",
+     "color": {
+      "hex": "#38a7ff"
+     }
+    },
+    "_background": {
+     "color": {
+      "hex": "#eff7ff"
+     }
+    },
+    "_margin": {
+     "bottom": "16px",
+     "top": "16px"
+    },
+    "_padding:mobile_landscape": {
+     "bottom": "12px",
+     "top": "12px"
+    },
+    "_margin:mobile_landscape": {
+     "bottom": "8px",
+     "top": "8px"
+    },
+    "_gb_enable_variant": true,
+    "_gb_variant_label": "Trích dẫn chuyên gia",
+    "_gb_variant_name": "box_trick_1",
+    "_border:mobile_landscape": {
+     "radius": {
+      "top": "8px",
+      "right": "8px",
+      "bottom": "8px",
+      "left": "8px"
+     }
+    }
+   },
+   "label": "Trích dẫn"
+  },
+  {
+   "id": "uvyocq",
+   "name": "block",
+   "parent": "pqfnwu",
+   "children": [
+    "lttjzk",
+    "raenlp",
+    "dufnwa",
+    "owpuxx"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_rowGap": "12px"
+   }
+  },
+  {
+   "id": "lttjzk",
+   "name": "block",
+   "parent": "uvyocq",
+   "children": [
+    "dabvpj"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Tag"
+  },
+  {
+   "id": "dabvpj",
+   "name": "div",
+   "parent": "lttjzk",
+   "children": [
+    "vdtzmg",
+    "wzgplt"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_alignItems": "center",
+    "_columnGap": "4px",
+    "_padding": {
+     "bottom": "4px",
+     "top": "4px",
+     "left": "8px",
+     "right": "8px"
+    },
+    "_background": {
+     "color": {
+      "hex": "#1b8bff",
+      "rgb": "rgba(27, 139, 255, 0.1)",
+      "hsl": "hsla(211, 100%, 55%, 0.1)"
+     }
+    },
+    "_border": {
+     "radius": {
+      "top": "99px",
+      "right": "99px",
+      "bottom": "99px",
+      "left": "99px"
+     }
+    }
+   },
+   "label": "item"
+  },
+  {
+   "id": "vdtzmg",
+   "name": "div",
+   "parent": "dabvpj",
+   "children": [
+    "bxapwl"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_widthMax": "20px",
+    "_heightMax": "20px"
+   }
+  },
+  {
+   "id": "bxapwl",
+   "name": "image",
+   "parent": "vdtzmg",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "image": {
+     "id": 480212,
+     "filename": "dashicons_editor-quote.png",
+     "size": "full",
+     "full": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png",
+     "url": "https://image.vietnix.vn/wp-content/uploads/2026/06/dashicons_editor-quote.png"
+    }
+   }
+  },
+  {
+   "id": "wzgplt",
+   "name": "heading",
+   "parent": "dabvpj",
+   "children": [],
+   "settings": {
+    "text": "Trích dẫn chuyên gia",
+    "_gb_show_hide_default": true,
+    "_margin": {
+     "bottom": "0"
+    },
+    "_padding": {
+     "top": "0"
+    },
+    "tag": "custom",
+    "customTag": "p",
+    "_typography": {
+     "color": {
+      "hex": "#007cfc"
+     },
+     "font-size": "14px",
+     "line-height": "normal",
+     "font-family": "custom_font_238463",
+     "font-weight": "400"
+    }
+   }
+  },
+  {
+   "id": "raenlp",
+   "name": "block",
+   "parent": "uvyocq",
+   "children": [
+    "wguxse"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true
+   },
+   "label": "Text"
+  },
+  {
+   "id": "wguxse",
+   "name": "text",
+   "parent": "raenlp",
+   "children": [],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "text": "<p>Nhập nội dung ở đây.</p>",
+    "_gb_allowed_formats": [
+     "link",
+     "text_color",
+     "align",
+     "list_ordered",
+     "bold",
+     "list_bullet"
+    ],
+    "_width": "100%",
+    "_cssCustom": "#brxe-wguxse b, #brxe-wguxse strong{\n  color:#007CFC;\n  font-weight: 600;\n}\n#brxe-wguxse a{\n  color:#007CFC;\n}\n\n#brxe-wguxse p{\n  padding-top: 0px;\n    margin-bottom: 0px;\n}",
+    "_typography": {
+     "color": {
+      "hex": "#2d3748"
+     },
+     "font-size": "18px",
+     "line-height": "32px",
+     "font-family": "custom_font_238463",
+     "font-weight": "400"
+    },
+    "_typography:mobile_landscape": {
+     "font-size": "16px",
+     "line-height": "24px !important"
+    }
+   }
+  },
+  {
+   "id": "dufnwa",
+   "name": "divider",
+   "parent": "uvyocq",
+   "children": [],
+   "settings": {
+    "color": {
+     "hex": "#8f97ae",
+     "rgb": "rgba(143, 151, 174, 0.15)",
+     "hsl": "hsla(225, 16%, 62%, 0.15)"
+    }
+   }
+  },
+  {
+   "id": "owpuxx",
+   "name": "block",
+   "parent": "uvyocq",
+   "children": [
+    "zkhsee",
+    "bnhqhs"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_direction": "row",
+    "_columnGap": "6px",
+    "_rowGap:mobile_landscape": "6px"
+   },
+   "label": "Author"
+  },
+  {
+   "id": "zkhsee",
+   "name": "div",
+   "parent": "owpuxx",
+   "children": [
+    "gtfsyj"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_width": "100%"
+   }
+  },
+  {
+   "id": "gtfsyj",
+   "name": "heading",
+   "parent": "zkhsee",
+   "children": [],
+   "settings": {
+    "text": "Google - Think with Google 2024",
+    "_gb_show_hide_default": true,
+    "tag": "custom",
+    "customTag": "span",
+    "_typography": {
+     "color": {
+      "hex": "#747475"
+     },
+     "font-size": "16px",
+     "font-family": "custom_font_238463",
+     "line-height": "normal",
+     "font-weight": "400"
+    },
+    "_typography:mobile_landscape": {
+     "font-size": "14px"
+    }
+   }
+  },
+  {
+   "id": "bnhqhs",
+   "name": "div",
+   "parent": "owpuxx",
+   "children": [
+    "uhnqvv"
+   ],
+   "settings": {
+    "_gb_show_hide_default": true,
+    "_width": "max-content"
+   }
+  },
+  {
+   "id": "uhnqvv",
+   "name": "text-link",
+   "parent": "bnhqhs",
+   "children": [],
+   "settings": {
+    "text": "Xem nguồn",
+    "_gb_show_hide_default": true,
+    "_typography": {
+     "color": {
+      "hex": "#3095fd"
+     },
+     "font-size": "16px",
+     "line-height": "normal",
+     "font-family": "custom_font_238463",
+     "font-weight": "400"
+    },
+    "_width": "max-content",
+    "_typography:mobile_landscape": {
+     "font-size": "14px"
+    },
+    "_cssCustom": "#brxe-uhnqvv{\ntext-decoration-style: solid;\ntext-decoration-skip-ink: auto;\ntext-decoration-thickness: auto;\ntext-underline-offset: auto;\ntext-underline-position: from-font;\n}",
+    "_cssCustom:mobile_landscape": "#brxe-uhnqvv{\ntext-decoration-line: underline;\n}"
+   },
+   "themeStyles": []
+  },
+  {
+   "id": "xupnhj",
+   "name": "heading",
+   "parent": "pxqrnn",
+   "children": [],
+   "settings": {
+    "text": "{author_name}",
+    "_gb_show_hide_default": true,
+    "tag": "custom",
+    "customTag": "span",
+    "_typography": {
+     "color": {
+      "hex": "#525666"
+     },
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-family": "custom_font_238463",
+     "font-weight": "700"
+    },
+    "link": {
+     "type": "meta",
+     "newTab": true,
+     "useDynamicData": "{author_archive_url}"
+    },
+    "_conditions": [
+     [
+      {
+       "id": "qmlqzh",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "38",
+       "compare": "!="
+      },
+      {
+       "id": "kvggvh",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "compare": "!=",
+       "value": "55"
+      },
+      {
+       "id": "yekhec",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "compare": "!=",
+       "value": "65"
+      }
+     ]
+    ]
+   },
+   "label": "Author"
+  },
+  {
+   "id": "fcvnvw",
+   "name": "heading",
+   "parent": "pxqrnn",
+   "children": [],
+   "settings": {
+    "text": "Chuyên gia về hệ thống, mạng và bảo mật",
+    "_gb_show_hide_default": true,
+    "tag": "custom",
+    "customTag": "span",
+    "_typography": {
+     "color": {
+      "hex": "#7d8093"
+     },
+     "font-family": "custom_font_347893",
+     "font-weight": "400",
+     "font-size": "14px",
+     "line-height": "16px"
+    }
+   }
+  },
+  {
+   "id": "csgatq",
+   "name": "heading",
+   "parent": "pxqrnn",
+   "children": [],
+   "settings": {
+    "text": "{author_name}",
+    "_gb_show_hide_default": true,
+    "tag": "custom",
+    "customTag": "span",
+    "_typography": {
+     "color": {
+      "hex": "#525666"
+     },
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-family": "custom_font_238463",
+     "font-weight": "700"
+    },
+    "link": {
+     "type": "meta",
+     "newTab": true,
+     "useDynamicData": "/nguoi-kiem-duyet/{wp_user_nicename}"
+    },
+    "_conditions": [
+     [
+      {
+       "id": "lstybf",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "38"
+      }
+     ],
+     [
+      {
+       "id": "trluwb",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "65"
+      }
+     ],
+     [
+      {
+       "id": "qswhzt",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "55"
+      }
+     ]
+    ]
+   },
+   "label": "Ng Kiểm duyệt"
+  },
+  {
+   "id": "heyoex",
+   "name": "image",
+   "parent": "fvxkxm",
+   "children": [],
+   "settings": {
+    "link": "url",
+    "url": {
+     "type": "meta",
+     "useDynamicData": "/nguoi-kiem-duyet/{wp_user_nicename}",
+     "newTab": true
+    },
+    "caption": "none",
+    "_alignSelf": "center",
+    "_border": {
+     "radius": {
+      "top": "50%",
+      "right": "50%",
+      "bottom": "50%",
+      "left": "50%"
+     }
+    },
+    "_display": "flex",
+    "_justifyContent": "center",
+    "_alignItems": "center",
+    "_width": "50px",
+    "_height": "50px",
+    "image": {
+     "useDynamicData": "{author_avatar}",
+     "size": "large"
+    },
+    "_conditions": [
+     [
+      {
+       "id": "rqdbxv",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "38"
+      }
+     ],
+     [
+      {
+       "id": "rybhyt",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "55"
+      }
+     ],
+     [
+      {
+       "id": "aowzzx",
+       "key": "dynamic_data",
+       "dynamic_data": "{author_id}",
+       "value": "65"
+      }
+     ]
+    ]
+   },
+   "themeStyles": []
+  }
+ ],
+ "page_settings": []
+}

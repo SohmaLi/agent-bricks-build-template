@@ -1,0 +1,1061 @@
+{
+ "d1440": {
+  "roots": [
+   {
+    "id": "b-ctroot_64shl4wg",
+    "kids": [
+     "b-ctcrd1_64shl4wg"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      144,
+      11336,
+      852,
+      325
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "row",
+     "gap": "32px",
+     "padding-top": "20px",
+     "border-radius": "12px",
+     "background-image": "linear-gradient(90deg, rgb(0, 124, 252) 0%, rgb(0, 100, 204) 100%)",
+     "box": [
+      144,
+      11356,
+      852,
+      293
+     ]
+    },
+    "title": {
+     "font-size": "20px",
+     "line-height": "26px",
+     "font-weight": "600",
+     "color": "rgb(255, 255, 255)",
+     "margin-top": "0px",
+     "box": [
+      164,
+      11384,
+      480,
+      52
+     ]
+    },
+    "list": {
+     "font-size": "18px",
+     "line-height": "28px",
+     "color": "rgb(255, 255, 255)",
+     "box": [
+      164,
+      11452,
+      480,
+      112
+     ]
+    },
+    "ul": {
+     "padding-left": "27px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      164,
+      11452,
+      480,
+      112
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "18px",
+     "box": [
+      191,
+      11452,
+      453,
+      28
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "linear-gradient(100deg, rgb(255, 134, 0) 0%, rgb(255, 179, 0) 100%)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      164,
+      11580,
+      212,
+      40
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "300px",
+     "height": "252.5px",
+     "object-fit": "contain",
+     "box": [
+      676,
+      11376,
+      300,
+      253
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_ptv8kcq1",
+    "kids": [
+     "b-ctcrd2_ptv8kcq1"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      144,
+      13497,
+      852,
+      325
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "row",
+     "gap": "32px",
+     "padding-top": "20px",
+     "border-radius": "12px",
+     "background-image": "linear-gradient(90deg, rgb(243, 248, 255) 0%, rgb(221, 238, 255) 100%)",
+     "box": [
+      144,
+      13517,
+      852,
+      293
+     ]
+    },
+    "title": {
+     "font-size": "20px",
+     "line-height": "26px",
+     "font-weight": "600",
+     "color": "rgb(18, 55, 107)",
+     "margin-top": "0px",
+     "box": [
+      164,
+      13546,
+      480,
+      52
+     ]
+    },
+    "list": {
+     "font-size": "18px",
+     "line-height": "28px",
+     "color": "rgb(35, 67, 98)",
+     "box": [
+      164,
+      13614,
+      480,
+      112
+     ]
+    },
+    "ul": {
+     "padding-left": "27px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      164,
+      13614,
+      480,
+      112
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "18px",
+     "box": [
+      191,
+      13614,
+      453,
+      28
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "none",
+     "background-color": "rgb(0, 124, 252)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      164,
+      13742,
+      212,
+      40
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "300px",
+     "height": "252.5px",
+     "object-fit": "contain",
+     "box": [
+      676,
+      13537,
+      300,
+      253
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card-light.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_jqxprche",
+    "kids": [
+     "b-ctbnr3_jqxprche"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      144,
+      14443,
+      852,
+      122
+     ]
+    },
+    "card": null,
+    "title": null,
+    "list": null,
+    "ul": null,
+    "li": null,
+    "btn": null,
+    "btnHref": null,
+    "img": {
+     "width": "852px",
+     "height": "90.2969px",
+     "object-fit": "fill",
+     "box": [
+      144,
+      14463,
+      852,
+      90
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-banner.webp",
+    "bnr": {
+     "tag": "A",
+     "href": "#",
+     "display": "block",
+     "line-height": "0px",
+     "box": [
+      144,
+      14463,
+      852,
+      90
+     ]
+    }
+   }
+  ],
+  "contact": {
+   "root": {
+    "padding-top": "16px",
+    "box": [
+     144,
+     13822,
+     852,
+     162
+    ]
+   },
+   "head": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "font-weight": "600",
+    "color": "rgb(31, 41, 55)",
+    "margin-bottom": "16px",
+    "tag": "",
+    "box": [
+     144,
+     13838,
+     852,
+     26
+    ]
+   },
+   "headTag": "P",
+   "body": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "color": "rgb(31, 41, 55)",
+    "box": [
+     144,
+     13880,
+     852,
+     104
+    ]
+   },
+   "p": {
+    "margin-top": "0px",
+    "margin-bottom": "0px",
+    "font-size": "16px",
+    "line-height": "26px",
+    "box": [
+     144,
+     13880,
+     852,
+     26
+    ]
+   },
+   "a": {
+    "color": "rgb(31, 41, 55)",
+    "text-decoration-line": "none",
+    "box": [
+     213,
+     13883,
+     130,
+     20
+    ]
+   },
+   "lines": [
+    "Website: https://vietnix.vn/",
+    "Hotline: 1800 1093",
+    "Email: sales@vietnix.vn",
+    "Địa chỉ: 265 Hồng Lạc, Phường Bảy Hiền, Thành Phố Hồ Chí Minh"
+   ]
+  },
+  "code": {
+   "font-family": "\"Roboto Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+   "font-size": "14px",
+   "line-height": "18px",
+   "padding-top": "4px",
+   "border-top-width": "1px",
+   "border-top-color": "rgb(224, 227, 232)",
+   "border-radius": "4px",
+   "background-color": "rgb(245, 246, 250)",
+   "color": "rgb(75, 85, 99)",
+   "box": [
+    381,
+    13440,
+    78,
+    26
+   ]
+  },
+  "scrollW": [
+   1440,
+   1440
+  ]
+ },
+ "t768": {
+  "roots": [
+   {
+    "id": "b-ctroot_64shl4wg",
+    "kids": [
+     "b-ctcrd1_64shl4wg"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      24,
+      11772,
+      720,
+      336
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "row",
+     "gap": "24px",
+     "padding-top": "20px",
+     "border-radius": "12px",
+     "background-image": "linear-gradient(90deg, rgb(0, 124, 252) 0%, rgb(0, 100, 204) 100%)",
+     "box": [
+      24,
+      11792,
+      720,
+      304
+     ]
+    },
+    "title": {
+     "font-size": "20px",
+     "line-height": "26px",
+     "font-weight": "600",
+     "color": "rgb(255, 255, 255)",
+     "margin-top": "0px",
+     "box": [
+      44,
+      11812,
+      416,
+      52
+     ]
+    },
+    "list": {
+     "font-size": "18px",
+     "line-height": "28px",
+     "color": "rgb(255, 255, 255)",
+     "box": [
+      44,
+      11880,
+      416,
+      140
+     ]
+    },
+    "ul": {
+     "padding-left": "27px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      44,
+      11880,
+      416,
+      140
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "18px",
+     "box": [
+      71,
+      11880,
+      389,
+      56
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "linear-gradient(100deg, rgb(255, 134, 0) 0%, rgb(255, 179, 0) 100%)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      44,
+      12036,
+      212,
+      40
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "240px",
+     "height": "202px",
+     "object-fit": "contain",
+     "box": [
+      484,
+      11843,
+      240,
+      202
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_ptv8kcq1",
+    "kids": [
+     "b-ctcrd2_ptv8kcq1"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      24,
+      13993,
+      720,
+      336
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "row",
+     "gap": "24px",
+     "padding-top": "20px",
+     "border-radius": "12px",
+     "background-image": "linear-gradient(90deg, rgb(243, 248, 255) 0%, rgb(221, 238, 255) 100%)",
+     "box": [
+      24,
+      14013,
+      720,
+      304
+     ]
+    },
+    "title": {
+     "font-size": "20px",
+     "line-height": "26px",
+     "font-weight": "600",
+     "color": "rgb(18, 55, 107)",
+     "margin-top": "0px",
+     "box": [
+      44,
+      14033,
+      416,
+      52
+     ]
+    },
+    "list": {
+     "font-size": "18px",
+     "line-height": "28px",
+     "color": "rgb(35, 67, 98)",
+     "box": [
+      44,
+      14101,
+      416,
+      140
+     ]
+    },
+    "ul": {
+     "padding-left": "27px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      44,
+      14101,
+      416,
+      140
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "18px",
+     "box": [
+      71,
+      14101,
+      389,
+      56
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "none",
+     "background-color": "rgb(0, 124, 252)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "16px",
+     "line-height": "24px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      44,
+      14257,
+      212,
+      40
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "240px",
+     "height": "202px",
+     "object-fit": "contain",
+     "box": [
+      484,
+      14064,
+      240,
+      202
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card-light.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_jqxprche",
+    "kids": [
+     "b-ctbnr3_jqxprche"
+    ],
+    "root": {
+     "padding-top": "20px",
+     "padding-bottom": "12px",
+     "box": [
+      24,
+      14950,
+      720,
+      108
+     ]
+    },
+    "card": null,
+    "title": null,
+    "list": null,
+    "ul": null,
+    "li": null,
+    "btn": null,
+    "btnHref": null,
+    "img": {
+     "width": "720px",
+     "height": "76.3125px",
+     "object-fit": "fill",
+     "box": [
+      24,
+      14970,
+      720,
+      76
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-banner-768x81.webp",
+    "bnr": {
+     "tag": "A",
+     "href": "#",
+     "display": "block",
+     "line-height": "0px",
+     "box": [
+      24,
+      14970,
+      720,
+      76
+     ]
+    }
+   }
+  ],
+  "contact": {
+   "root": {
+    "padding-top": "16px",
+    "box": [
+     24,
+     14329,
+     720,
+     162
+    ]
+   },
+   "head": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "font-weight": "600",
+    "color": "rgb(31, 41, 55)",
+    "margin-bottom": "16px",
+    "tag": "",
+    "box": [
+     24,
+     14345,
+     720,
+     26
+    ]
+   },
+   "headTag": "P",
+   "body": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "color": "rgb(31, 41, 55)",
+    "box": [
+     24,
+     14387,
+     720,
+     104
+    ]
+   },
+   "p": {
+    "margin-top": "0px",
+    "margin-bottom": "0px",
+    "font-size": "16px",
+    "line-height": "26px",
+    "box": [
+     24,
+     14387,
+     720,
+     26
+    ]
+   },
+   "a": {
+    "color": "rgb(31, 41, 55)",
+    "text-decoration-line": "none",
+    "box": [
+     93,
+     14390,
+     130,
+     20
+    ]
+   },
+   "lines": [
+    "Website: https://vietnix.vn/",
+    "Hotline: 1800 1093",
+    "Email: sales@vietnix.vn",
+    "Địa chỉ: 265 Hồng Lạc, Phường Bảy Hiền, Thành Phố Hồ Chí Minh"
+   ]
+  },
+  "code": {
+   "font-family": "\"Roboto Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+   "font-size": "14px",
+   "line-height": "18px",
+   "padding-top": "4px",
+   "border-top-width": "1px",
+   "border-top-color": "rgb(224, 227, 232)",
+   "border-radius": "4px",
+   "background-color": "rgb(245, 246, 250)",
+   "color": "rgb(75, 85, 99)",
+   "box": [
+    256,
+    13936,
+    77,
+    26
+   ]
+  },
+  "scrollW": [
+   768,
+   768
+  ]
+ },
+ "m390": {
+  "roots": [
+   {
+    "id": "b-ctroot_64shl4wg",
+    "kids": [
+     "b-ctcrd1_64shl4wg"
+    ],
+    "root": {
+     "padding-top": "16px",
+     "padding-bottom": "8px",
+     "box": [
+      16,
+      13202,
+      358,
+      504
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "column",
+     "gap": "16px",
+     "padding-top": "16px",
+     "border-radius": "8px",
+     "background-image": "linear-gradient(90deg, rgb(0, 124, 252) 0%, rgb(0, 100, 204) 100%)",
+     "box": [
+      16,
+      13218,
+      358,
+      480
+     ]
+    },
+    "title": {
+     "font-size": "18px",
+     "line-height": "24px",
+     "font-weight": "600",
+     "color": "rgb(255, 255, 255)",
+     "margin-top": "0px",
+     "box": [
+      32,
+      13452,
+      326,
+      48
+     ]
+    },
+    "list": {
+     "font-size": "16px",
+     "line-height": "24px",
+     "color": "rgb(255, 255, 255)",
+     "box": [
+      32,
+      13512,
+      326,
+      120
+     ]
+    },
+    "ul": {
+     "padding-left": "24px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      32,
+      13512,
+      326,
+      120
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "16px",
+     "box": [
+      56,
+      13512,
+      302,
+      48
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "linear-gradient(100deg, rgb(255, 134, 0) 0%, rgb(255, 179, 0) 100%)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "15px",
+     "line-height": "22px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      32,
+      13644,
+      201,
+      38
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "240px",
+     "height": "202px",
+     "object-fit": "contain",
+     "box": [
+      75,
+      13234,
+      240,
+      202
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_ptv8kcq1",
+    "kids": [
+     "b-ctcrd2_ptv8kcq1"
+    ],
+    "root": {
+     "padding-top": "16px",
+     "padding-bottom": "8px",
+     "box": [
+      16,
+      16167,
+      358,
+      504
+     ]
+    },
+    "card": {
+     "display": "flex",
+     "flex-direction": "column",
+     "gap": "16px",
+     "padding-top": "16px",
+     "border-radius": "8px",
+     "background-image": "linear-gradient(90deg, rgb(243, 248, 255) 0%, rgb(221, 238, 255) 100%)",
+     "box": [
+      16,
+      16183,
+      358,
+      480
+     ]
+    },
+    "title": {
+     "font-size": "18px",
+     "line-height": "24px",
+     "font-weight": "600",
+     "color": "rgb(18, 55, 107)",
+     "margin-top": "0px",
+     "box": [
+      32,
+      16417,
+      326,
+      48
+     ]
+    },
+    "list": {
+     "font-size": "16px",
+     "line-height": "24px",
+     "color": "rgb(35, 67, 98)",
+     "box": [
+      32,
+      16477,
+      326,
+      120
+     ]
+    },
+    "ul": {
+     "padding-left": "24px",
+     "list-style-type": "disc",
+     "margin-top": "0px",
+     "box": [
+      32,
+      16477,
+      326,
+      120
+     ]
+    },
+    "li": {
+     "margin-top": "0px",
+     "padding-left": "0px",
+     "font-size": "16px",
+     "box": [
+      56,
+      16477,
+      302,
+      48
+     ]
+    },
+    "btn": {
+     "padding-top": "8px",
+     "padding-left": "12px",
+     "border-radius": "8px",
+     "background-image": "none",
+     "background-color": "rgb(0, 124, 252)",
+     "color": "rgb(255, 255, 255)",
+     "font-size": "15px",
+     "line-height": "22px",
+     "font-weight": "500",
+     "text-decoration-line": "none",
+     "box": [
+      32,
+      16609,
+      201,
+      38
+     ]
+    },
+    "btnHref": "#",
+    "img": {
+     "width": "240px",
+     "height": "202px",
+     "object-fit": "contain",
+     "box": [
+      75,
+      16199,
+      240,
+      202
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-card-light.webp",
+    "bnr": null
+   },
+   {
+    "id": "b-ctroot_jqxprche",
+    "kids": [
+     "b-ctbnr3_jqxprche"
+    ],
+    "root": {
+     "padding-top": "16px",
+     "padding-bottom": "8px",
+     "box": [
+      16,
+      17388,
+      358,
+      62
+     ]
+    },
+    "card": null,
+    "title": null,
+    "list": null,
+    "ul": null,
+    "li": null,
+    "btn": null,
+    "btnHref": null,
+    "img": {
+     "width": "358px",
+     "height": "37.9375px",
+     "object-fit": "fill",
+     "box": [
+      16,
+      17404,
+      358,
+      38
+     ]
+    },
+    "imgSrc": "https://stag.vietnix.dev/wp-content/uploads/2026/12/sp26-cta-banner-768x81.webp",
+    "bnr": {
+     "tag": "A",
+     "href": "#",
+     "display": "block",
+     "line-height": "0px",
+     "box": [
+      16,
+      17404,
+      358,
+      38
+     ]
+    }
+   }
+  ],
+  "contact": {
+   "root": {
+    "padding-top": "12px",
+    "box": [
+     16,
+     16671,
+     358,
+     184
+    ]
+   },
+   "head": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "font-weight": "600",
+    "color": "rgb(31, 41, 55)",
+    "margin-bottom": "16px",
+    "tag": "",
+    "box": [
+     16,
+     16683,
+     358,
+     26
+    ]
+   },
+   "headTag": "P",
+   "body": {
+    "font-size": "16px",
+    "line-height": "26px",
+    "color": "rgb(31, 41, 55)",
+    "box": [
+     16,
+     16725,
+     358,
+     130
+    ]
+   },
+   "p": {
+    "margin-top": "0px",
+    "margin-bottom": "0px",
+    "font-size": "16px",
+    "line-height": "26px",
+    "box": [
+     16,
+     16725,
+     358,
+     26
+    ]
+   },
+   "a": {
+    "color": "rgb(31, 41, 55)",
+    "text-decoration-line": "none",
+    "box": [
+     85,
+     16728,
+     130,
+     20
+    ]
+   },
+   "lines": [
+    "Website: https://vietnix.vn/",
+    "Hotline: 1800 1093",
+    "Email: sales@vietnix.vn",
+    "Địa chỉ: 265 Hồng Lạc, Phường Bảy Hiền, Thành Phố Hồ Chí Minh"
+   ]
+  },
+  "code": {
+   "font-family": "\"Roboto Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+   "font-size": "14px",
+   "line-height": "18px",
+   "padding-top": "4px",
+   "border-top-width": "1px",
+   "border-top-color": "rgb(224, 227, 232)",
+   "border-radius": "4px",
+   "background-color": "rgb(245, 246, 250)",
+   "color": "rgb(75, 85, 99)",
+   "box": [
+    230,
+    16064,
+    79,
+    26
+   ]
+  },
+  "scrollW": [
+   390,
+   390
+  ]
+ }
+}

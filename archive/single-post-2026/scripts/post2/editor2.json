@@ -1,0 +1,135 @@
+{
+ "info": {
+  "types": {
+   "default/gutenb-single-post-2025-key-points": {
+    "h": 319,
+    "firstCls": "brxe-section gbrx-cdlsdz",
+    "disp": "flex",
+    "pad": "0px",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   "default/gutenb-singlepost-2026-box-trich-dan": {
+    "h": 711,
+    "firstCls": "brxe-block gbrx-ibntmx",
+    "disp": "flex",
+    "pad": "0px",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "links": [
+   "https://stag.vietnix.dev/wp-admin/load-styles.php?c=1&dir=ltr&load%5Bchunk_0%5D=dashicons,admin-bar,buttons,media-views,editor-buttons,common,forms,admin-menu,dashboard,list-tables,edit,revisions,media,themes&load%5Bchunk_1%5D=,about,nav-menus,wp-pointer,widgets,site-icon,l10n,wp-base-styles,wp-tooltip,wp-auth-check,classic-theme-styles,wp-color-picker&ver=7.1.5",
+   "https://stag.vietnix.dev/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17",
+   "https://stag.vietnix.dev/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-includes/js/imgareaselect/imgareaselect.css?ver=0.9.8",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/components/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/preferences/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-editor/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/patterns/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/reusable-blocks/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/editor/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-library/reset.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-library/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-editor/content.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/edit-post/classic.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-library/editor.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/commands/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/edit-post/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-center/build/css/gutenberg/compare-block.css?ver=all",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/css/gutenberg/note-icon-block-editor.css?ver=all",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/css/gutenberg/view-more-block-editor.css?ver=all",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/css/gutenberg/blockquote-block.css?ver=all",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/css/gutenberg/block-table-coupon.css?ver=all",
+   "https://stag.vietnix.dev/wp-content/plugins/wpdiscuz/themes/default/style.css?ver=0.1.0",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/assets/admin/css/common.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/assets/admin/css/blocks.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/schema/blocks/howto/assets/css/howto.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/schema/blocks/toc/assets/css/toc.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/schema/blocks/toc/assets/css/toc_list_style.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/schema/blocks/schema/assets/css/schema.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/block-directory/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenberg/build/format-library/style.css?ver=19.3.0",
+   "https://stag.vietnix.dev/wp-content/plugins/highlighting-code-block/build/css/hcb-editor--light.css?ver=1214140819",
+   "https://stag.vietnix.dev/wp-content/plugins/post-views-counter/css/block-editor.min.css?ver=1.3.13",
+   "https://stag.vietnix.dev/wp-admin/css/colors/modern/colors.min.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/acf-global.css?ver=6.2.1.1",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/acf-input.css?ver=6.2.1.1",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/pro/acf-pro-input.css?ver=6.2.1.1",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenbricks/admin/editor-assets/gutenbricks-editor-native-context.css?ver=1797184531",
+   "https://stag.vietnix.dev/wp-content/plugins/insert-headers-and-footers/build/admin-global-lite.css?ver=0213a8b7d996667504c63ec523db91be",
+   "https://stag.vietnix.dev/wp-content/plugins/post-views-counter/css/admin.min.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-pagespeed/assets/css/admin.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-pagespeed/assets/css/components.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-pagespeed/assets/css/tabs.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-source-info-plugin/assets/css/admin.css?ver=1044",
+   "https://stag.vietnix.dev/wp-content/plugins/vietnix-source-info-plugin/assets/css/page_views.css?ver=1935",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/assets/admin/css/gutenberg.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/schema/assets/css/schema.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math-pro/includes/modules/schema/assets/css/schema.css?ver=3.0.72",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/assets/css/content-ai.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/assets/css/content-ai-page.css?ver=1.0.284",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math-pro/assets/admin/css/gutenberg.css?ver=3.0.72",
+   "https://stag.vietnix.dev/wp-content/themes/bricks/assets/css/admin.min.css?ver=1797184544",
+   "https://stag.vietnix.dev/wp-content/plugins/litespeed-cache/assets/css/litespeed.css?ver=7.6.2",
+   "https://stag.vietnix.dev/wp-content/plugins/litespeed-cache/assets/css/litespeed-dark-mode.css?ver=7.6.2",
+   "https://stag.vietnix.dev/wp-content/plugins/seo-by-rank-math/vendor/cmb2/cmb2/css/cmb2.min.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/crisp/assets/stylesheets/style.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/fixed-toc/admin/metabox/metabox-style.css?ver=7.1.5",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/inc/select2/4/select2.min.css?ver=4.0.13",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/inc/datepicker/jquery-ui.min.css?ver=1.11.4",
+   "https://stag.vietnix.dev/wp-content/plugins/advanced-custom-fields-pro/assets/inc/timepicker/jquery-ui-timepicker-addon.min.css?ver=1.6.1",
+   "https://stag.vietnix.dev/wp-content/themes/bricks/assets/css/frontend/content-default.min.css?ver=1797184544",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenbricks/admin/editor-assets/bricks-fallback/frontend-light.min.css?ver=1.12.3",
+   "https://stag.vietnix.dev/wp-content/plugins/gutenbricks/admin/dist/editor.css?ver=1797184532",
+   "https://stag.vietnix.dev/wp-includes/js/tinymce/skins/lightgray/skin.min.css?wp-mce-49110-20250317",
+   "https://stag.vietnix.dev/wp-admin/load-styles.php?c=1&dir=ltr&load%5Bchunk_0%5D=code-editor&ver=7.1.5",
+   "https://stag.vietnix.dev/wp-includes/js/codemirror/codemirror.min.css?ver=5.65.20",
+   "https://stag.vietnix.dev/wp-includes/js/thickbox/thickbox.css?ver=7.1.5"
+  ],
+  "st": [
+   "gutenbricks-editor-font-size-fixer 125 \n\t\t\t\t.is-root-container .gbrx-edit-block p,\n\t\t\t\t.is-root-container .gbrx-edit-block span {\n\t\t\t\t\tfont-size: inherit;\n\t\t\t\t}\n\t\t\t"
+  ]
+ },
+ "bad": [],
+ "cons": [
+  [
+   "warning",
+   "[GutenBricks] Gutenbricks is not tested for the current Bricks Builder version (1.12.3). Supported versions: 1.10.3, 1.11, 1.11.1.1, 1.12.0, 1.12.1, 2.3.9"
+  ],
+  [
+   "warning",
+   "wp.editPost.PluginPostStatusInfo is deprecated since version 6.6. Please use wp.editor.PluginPostStatusInfo instead."
+  ],
+  [
+   "warning",
+   "select( 'core/edit-post' ).isEditingTemplate is deprecated since version 6.5. Please use select( 'core/editor' ).getRenderingMode instead."
+  ],
+  [
+   "error",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  [
+   "warning",
+   "An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."
+  ],
+  [
+   "warning",
+   "Unrecognized feature: 'web-share'."
+  ],
+  [
+   "error",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  [
+   "error",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  [
+   "warning",
+   "[.WebGL-0x12c0058a200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  ],
+  [
+   "warning",
+   "No available adapters."
+  ]
+ ]
+}

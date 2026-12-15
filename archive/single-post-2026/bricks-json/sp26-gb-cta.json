@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ctroot",
+    "name": "block",
+    "parent": "0",
+    "children": [
+      "ctcrd1",
+      "ctcrd2",
+      "ctbnr3"
+    ],
+    "label": "Banner CTA",
+    "settings": {
+      "_cssCustom": "#brxe-ctroot{display:block!important;width:100%!important;max-width:100%!important;margin:0!important;padding:20px 0 12px!important;border:0!important;background:none!important;font-family:Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif!important}\n#brxe-ctroot :is(#brxe-ctcrd1,#brxe-ctcrd2){display:flex!important;flex-direction:row!important;align-items:center!important;gap:32px!important;width:100%!important;max-width:100%!important;margin:0!important;padding:20px!important;border:0!important;border-radius:12px!important;background:linear-gradient(90deg,#007cfc 0%,#0064cc 100%)!important;overflow:hidden!important}\n#brxe-ctroot :is(#brxe-ctcon1,#brxe-ctcon2){display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:16px!important;flex:1 1 0!important;width:auto!important;min-width:0!important;margin:0!important;padding:0!important}\n#brxe-ctroot :is(#brxe-cttit1,#brxe-cttit2){margin:0!important;padding:0!important;font-size:20px!important;line-height:26px!important;font-weight:600!important;letter-spacing:-.02px!important;color:#fff!important;text-align:left!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2){width:100%!important;margin:0!important;padding:0!important;font-size:18px!important;line-height:28px!important;font-weight:400!important;letter-spacing:-.14px!important;color:#fff!important;text-align:left!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) :is(ul,ol){margin:0!important;padding:0 0 0 27px!important;list-style-position:outside!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) ul{list-style-type:disc!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) ol{list-style-type:decimal!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) :is(li,p,span){margin:0!important;padding:0!important;font-size:inherit!important;line-height:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;color:inherit!important;text-align:left!important;background:none!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) li::before{content:none!important;display:none!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) li::marker{color:inherit!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) p+p{margin-top:8px!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) a{color:inherit!important;text-decoration:underline!important;text-underline-position:from-font!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) :is(b,strong){font-weight:600!important}\n#brxe-ctroot :is(#brxe-ctbtn1,#brxe-ctbtn2){display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;width:auto!important;min-width:0!important;height:auto!important;margin:0!important;padding:8px 12px!important;border:0!important;border-radius:8px!important;background:linear-gradient(100deg,#ff8600 0%,#ffb300 100%)!important;color:#fff!important;font-size:16px!important;line-height:24px!important;font-weight:500!important;letter-spacing:0!important;text-decoration:none!important;white-space:nowrap!important;box-shadow:none!important;transition:filter .15s!important}\n#brxe-ctroot :is(#brxe-ctbtn1,#brxe-ctbtn2):hover{filter:brightness(1.06)!important;color:#fff!important}\n#brxe-ctroot :is(#brxe-ctimg1,#brxe-ctimg2){display:block!important;flex:0 1 300px!important;width:300px!important;max-width:100%!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;object-fit:contain!important}\n#brxe-ctroot #brxe-ctcrd2{background:linear-gradient(90deg,#f3f8ff 0%,#ddeeff 100%)!important}\n#brxe-ctroot #brxe-cttit2{color:#12376b!important}\n#brxe-ctroot #brxe-ctlst2{color:#234362!important}\n#brxe-ctroot #brxe-ctbtn2{background:#007cfc!important}\n#brxe-ctroot #brxe-ctbtn2:hover{filter:none!important;background:#0066d6!important}\n#brxe-ctroot #brxe-ctbnr3{display:block!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0!important;border:0!important;background:none!important;line-height:0!important;text-decoration:none!important}\n#brxe-ctroot #brxe-ctimg3{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;transition:opacity .15s!important}\n#brxe-ctroot #brxe-ctbnr3:hover #brxe-ctimg3{opacity:.92!important}",
+      "_cssCustom:tablet_portrait": "#brxe-ctroot :is(#brxe-ctcrd1,#brxe-ctcrd2){gap:24px!important}\n#brxe-ctroot :is(#brxe-ctimg1,#brxe-ctimg2){flex-basis:240px!important;width:240px!important}",
+      "_cssCustom:mobile_landscape": "#brxe-ctroot{padding:16px 0 8px!important}\n#brxe-ctroot :is(#brxe-ctcrd1,#brxe-ctcrd2){flex-direction:column!important;align-items:stretch!important;gap:16px!important;padding:16px!important;border-radius:8px!important}\n#brxe-ctroot :is(#brxe-ctimg1,#brxe-ctimg2){order:-1!important;flex:none!important;align-self:center!important;width:100%!important;max-width:240px!important}\n#brxe-ctroot :is(#brxe-ctcon1,#brxe-ctcon2){flex:none!important;gap:12px!important}\n#brxe-ctroot :is(#brxe-cttit1,#brxe-cttit2){font-size:18px!important;line-height:24px!important;letter-spacing:-.018px!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2){font-size:16px!important;line-height:24px!important;letter-spacing:0!important}\n#brxe-ctroot :is(#brxe-ctlst1,#brxe-ctlst2) :is(ul,ol){padding-left:24px!important}\n#brxe-ctroot :is(#brxe-ctbtn1,#brxe-ctbtn2){padding:8px 12px!important;font-size:15px!important;line-height:22px!important}"
+    }
+  },
+  {
+    "id": "ctcrd1",
+    "name": "block",
+    "parent": "ctroot",
+    "children": [
+      "ctcon1",
+      "ctimg1"
+    ],
+    "label": "Thẻ – nền xanh",
+    "settings": {
+      "_gb_enable_variant": true,
+      "_gb_variant_name": "the_xanh",
+      "_gb_variant_label": "Thẻ – nền xanh"
+    }
+  },
+  {
+    "id": "ctcon1",
+    "name": "block",
+    "parent": "ctcrd1",
+    "children": [
+      "cttit1",
+      "ctlst1",
+      "ctbtn1"
+    ],
+    "label": "Nội dung",
+    "settings": {}
+  },
+  {
+    "id": "cttit1",
+    "name": "heading",
+    "parent": "ctcon1",
+    "children": [],
+    "label": "Tiêu đề",
+    "settings": {
+      "text": "Tối ưu website ổn định và an toàn hơn với WordPress Hosting",
+      "tag": "custom",
+      "customTag": "p",
+      "_gb_allowed_formats": [
+        "bold"
+      ]
+    }
+  },
+  {
+    "id": "ctlst1",
+    "name": "text",
+    "parent": "ctcon1",
+    "children": [],
+    "label": "Danh sách lợi ích",
+    "settings": {
+      "text": "<ul><li>Cải thiện trải nghiệm người dùng và thứ hạng tìm kiếm</li><li>Hiệu suất ổn định, yên tâm phát triển nội dung và kinh doanh</li><li>Quà tặng theme và plugin bản quyền</li></ul>",
+      "_gb_allowed_formats": [
+        "bold",
+        "italic",
+        "link"
+      ]
+    }
+  },
+  {
+    "id": "ctbtn1",
+    "name": "button",
+    "parent": "ctcon1",
+    "children": [],
+    "label": "Nút",
+    "settings": {
+      "text": "Tăng tốc website ngay →",
+      "link": {
+        "type": "external",
+        "url": "#"
+      }
+    }
+  },
+  {
+    "id": "ctimg1",
+    "name": "image",
+    "parent": "ctcrd1",
+    "children": [],
+    "label": "Ảnh minh hoạ",
+    "settings": {
+      "image": {
+        "id": 492514,
+        "filename": "sp26-cta-card.webp",
+        "size": "full",
+        "url": "https://vietnix.vn/wp-content/uploads/2026/12/sp26-cta-card.webp"
+      },
+      "caption": "none",
+      "_gb_enable_native_editor": true,
+      "_gb_native_editor_label": "Ảnh – Thẻ – nền xanh",
+      "_gb_native_editor_group": "Banner CTA"
+    }
+  },
+  {
+    "id": "ctcrd2",
+    "name": "block",
+    "parent": "ctroot",
+    "children": [
+      "ctcon2",
+      "ctimg2"
+    ],
+    "label": "Thẻ – nền sáng",
+    "settings": {
+      "_gb_enable_variant": true,
+      "_gb_variant_name": "the_sang",
+      "_gb_variant_label": "Thẻ – nền sáng"
+    }
+  },
+  {
+    "id": "ctcon2",
+    "name": "block",
+    "parent": "ctcrd2",
+    "children": [
+      "cttit2",
+      "ctlst2",
+      "ctbtn2"
+    ],
+    "label": "Nội dung",
+    "settings": {}
+  },
+  {
+    "id": "cttit2",
+    "name": "heading",
+    "parent": "ctcon2",
+    "children": [],
+    "label": "Tiêu đề",
+    "settings": {
+      "text": "Tối ưu website ổn định và an toàn hơn với WordPress Hosting",
+      "tag": "custom",
+      "customTag": "p",
+      "_gb_allowed_formats": [
+        "bold"
+      ]
+    }
+  },
+  {
+    "id": "ctlst2",
+    "name": "text",
+    "parent": "ctcon2",
+    "children": [],
+    "label": "Danh sách lợi ích",
+    "settings": {
+      "text": "<ul><li>Cải thiện trải nghiệm người dùng và thứ hạng tìm kiếm</li><li>Hiệu suất ổn định, yên tâm phát triển nội dung và kinh doanh</li><li>Quà tặng theme và plugin bản quyền</li></ul>",
+      "_gb_allowed_formats": [
+        "bold",
+        "italic",
+        "link"
+      ]
+    }
+  },
+  {
+    "id": "ctbtn2",
+    "name": "button",
+    "parent": "ctcon2",
+    "children": [],
+    "label": "Nút",
+    "settings": {
+      "text": "Tăng tốc website ngay →",
+      "link": {
+        "type": "external",
+        "url": "#"
+      }
+    }
+  },
+  {
+    "id": "ctimg2",
+    "name": "image",
+    "parent": "ctcrd2",
+    "children": [],
+    "label": "Ảnh minh hoạ",
+    "settings": {
+      "image": {
+        "id": 492515,
+        "filename": "sp26-cta-card-light.webp",
+        "size": "full",
+        "url": "https://vietnix.vn/wp-content/uploads/2026/12/sp26-cta-card-light.webp"
+      },
+      "caption": "none",
+      "_gb_enable_native_editor": true,
+      "_gb_native_editor_label": "Ảnh – Thẻ – nền sáng",
+      "_gb_native_editor_group": "Banner CTA"
+    }
+  },
+  {
+    "id": "ctbnr3",
+    "name": "block",
+    "parent": "ctroot",
+    "children": [
+      "ctimg3"
+    ],
+    "label": "Banner ảnh",
+    "settings": {
+      "tag": "a",
+      "link": {
+        "type": "external",
+        "url": "#"
+      },
+      "_gb_enable_variant": true,
+      "_gb_variant_name": "banner_anh",
+      "_gb_variant_label": "Banner ảnh"
+    }
+  },
+  {
+    "id": "ctimg3",
+    "name": "image",
+    "parent": "ctbnr3",
+    "children": [],
+    "label": "Ảnh banner",
+    "settings": {
+      "image": {
+        "id": 492516,
+        "filename": "sp26-cta-banner.webp",
+        "size": "full",
+        "url": "https://vietnix.vn/wp-content/uploads/2026/12/sp26-cta-banner.webp"
+      },
+      "caption": "none",
+      "_gb_enable_native_editor": true,
+      "_gb_native_editor_label": "Ảnh banner (750×79)",
+      "_gb_native_editor_group": "Banner CTA"
+    }
+  }
+]

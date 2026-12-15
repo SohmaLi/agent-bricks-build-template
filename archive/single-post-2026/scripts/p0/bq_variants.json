@@ -1,0 +1,38 @@
+{
+ "wp-block-vnx-featured-snippet": [
+  "/hosting-vps-vietnix-chiu-duoc-bao-nhieu-nguoi-truy-cap-cung-luc/",
+  "<div class=\"wp-block-vnx-featured-snippet\">\n<h2 id=\"xac-dinh-so-nguoi-truy-cap-toi-da-cua-dich-vu\" class=\"wp-block-heading ftwp-heading\">Xác định số người truy cập tối đa của dịch vụ</h2>\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"#bai-toan-uoc-luong-so-nguoi-truy-cap-cung-luc-va-quan-he-voi-luong-truy-cap-request-s\">Bài toán ước lượng số người truy cập cùng lúc và quan hệ với lượng truy cập request/s</a></li>\n\n\n\n<li><a href=\"#vietnix-hosting-chiu-tai-toi-da-bao-nhieu-request-s-va-so-luong-nguoi-dung-cung-luc-tuong-ung\">Vietnix Hosting chịu tải tối đa bao nhiêu request/s và số lượng người dùng cùng lúc tương ứng?</a></li>\n\n\n\n<li><a href=\"#vietnix-vps-chiu-tai-toi-da-bao-nhieu-request-s-va-so-luong-nguoi-truy-cap-cung-luc-tuong-ung\">Vietnix VPS chịu tải tối đa bao nhiêu request/s và số lượng người truy cập cùng lúc tương ứng?</a></li>\n\n\n\n<li><a href=\"#xac-dinh-website-cua-ban-co-bao-nhieu-request-s-toi-da-va-so-luong-nguoi-truy-cap-cung-luc-tuong-ung\">Xác định website của bạn có bao nhiêu request/s tối đa và số lượng người truy cập cùng lúc tương ứng</a></li>\n\n\n\n<li><a href=\"#luu-y-khi-so-sanh-ket-qua\">Lưu ý khi so sánh kết quả</a></li>\n</ul>\n</div>"
+ ],
+ "vnx-blockquote-block basic_block example_block": [
+  "/hosting-vps-vietnix-chiu-duoc-bao-nhieu-nguoi-truy-cap-cung-luc/",
+  "<div class=\"vnx-blockquote-block basic_block example_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <div class=\"vnx_flex\"><div class=\"vnx-blockquote-content\"><p>Ví dụ: Nếu máy chủ xử lý được 100 request/s và mỗi người dùng xem một trang trong 10 giây trước khi chuyển trang khác, thì máy chủ đó có thể phục vụ khoảng 100 × 10 = 1000 người truy cập cùng lúc.</p>\n</div></div>                </div>\n            </div>"
+ ],
+ "vnx-blockquote-content": [
+  "/hosting-vps-vietnix-chiu-duoc-bao-nhieu-nguoi-truy-cap-cung-luc/",
+  "<div class=\"vnx-blockquote-content\"><p>Ví dụ: Nếu máy chủ xử lý được 100 request/s và mỗi người dùng xem một trang trong 10 giây trước khi chuyển trang khác, thì máy chủ đó có thể phục vụ khoảng 100 × 10 = 1000 người truy cập cùng lúc.</p>\n</div>"
+ ],
+ "vnx-blockquote-block list_block": [
+  "/hosting-vps-vietnix-chiu-duoc-bao-nhieu-nguoi-truy-cap-cung-luc/",
+  "<div class=\"vnx-blockquote-block list_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <p class=\"blockquote_title\">Mọi người cũng xem</p><ul class=\"p-0 m-0\"><li class=\"item\"><img decoding=\"async\" src=\"https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/images/icons/link-icon-vnx-blockquote.png\" alt=\"link icon vnx blockquote\" class=\"vnx-blockquote-icon\" title=\"Tìm hiểu Hosting và VPS tại Vietnix chịu được bao nhiêu người truy cập cùng lúc? 18\"><a href=\"https://stag.vietnix.dev/tim-hieu-hai-dong-cpu-intel-va-amd/\" title=\"Tìm hiểu hai dòng CPU Intel và AMD: Điều gì quyết định tốc độ xử lý của VPS?\" target=\"_blank\" rel=\"noreferrer noopener\" data-type=\"link\"><span>Tìm hiểu hai dòng CPU Intel và AMD: Điều gì quyết định tốc độ xử lý của VPS?</span></a></li><li class=\"item\"><img decoding=\"async\" src=\"https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/images/icons/link-icon-vnx-blockquote.png\" alt=\"link icon vnx blockquote\" class=\"vnx-blockquote-icon\" title=\"Tìm hiểu Hosting và VPS tại Vietnix chịu được bao nhiêu người truy cập cùng lúc? 18\"><a href=\"https://stag.vietnix.dev/so-sanh-vps-va-vietnix-enterprise-cloud/\" title=\"So sánh VPS và Vietnix Enterprise Cloud: Nên thuê một máy chủ hay dựng một hạ tầng?\" target=\"_blank\" rel=\"noreferrer noopener\" data-type=\"link\"><span>So sánh VPS và Vietnix Enterprise Cloud: Nên thuê một máy chủ hay dựng một hạ tầng?</span></a></li><li class=\"item\"><img decoding=\"async\" src=\"https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/images/icons/link-icon-vnx-blockquote.png\" alt=\"link icon vnx blockquote\" class=\"vnx-blockquote-icon\" title=\"Tìm hiểu Hosting và VPS tại Vietnix chịu được bao nhiêu người truy cập cùng lúc? 18\"><a href=\"https://stag.vietnix.dev/sla-vietnix/\" title=\"SLA tại Vietnix: Cam kết uptime 99,9% và chính sách bồi thường\" target=\"_blank\" rel=\"noreferrer noopener\" data-type=\"link\"><span>SLA tại Vietnix: Cam kết uptime 99,9% và chính sách bồi thường</span></a></li></ul>                </div>\n            </div>"
+ ],
+ "vnx-blockquote-icon": [
+  "/hosting-vps-vietnix-chiu-duoc-bao-nhieu-nguoi-truy-cap-cung-luc/",
+  "<img decoding=\"async\" src=\"https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/images/icons/link-icon-vnx-blockquote.png\" alt=\"link icon vnx blockquote\" class=\"vnx-blockquote-icon\" title=\"Tìm hiểu Hosting và VPS tại Vietnix chịu được bao nhiêu người truy cập cùng lúc? 18\">"
+ ],
+ "vnx-blockquote-block basic_block warning_block": [
+  "/so-sanh-vps-va-vietnix-enterprise-cloud/",
+  "<div class=\"vnx-blockquote-block basic_block warning_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <p class=\"blockquote_title vnx_flex\"><img decoding=\"async\" src=\"https://stag.vietnix.dev/wp-content/plugins/vietnix-center/assets/images/icons/warning-icon-vnx-blockquote.png\" alt=\"warning icon vnx blockquote\" class=\"vnx-blockquote-icon\" title=\"So sánh VPS và Vietnix Enterprise Cloud: Nên thuê một máy chủ hay dựng một hạ tầng? 12\"><span>Lưu ý</span></p><div class=\"vnx-blockquote-content\"><p>Giai đoạn cuối phụ thuộc vào cấu hình của khách hàng, nếu ứng dụng được thiết lập tự chạy khi máy khởi động, dịch vụ có thể phục hồi nhanh hơn.</p>\n</div>                </div>\n            </div>"
+ ],
+ "vnx-blockquote-block basic_block quote_block": [
+  "/so-sanh-vps-va-vietnix-enterprise-cloud/",
+  "<div class=\"vnx-blockquote-block basic_block quote_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <div class=\"vnx_flex\"><div class=\"vnx-blockquote-content\"><p>Nếu cần hỗ trợ chuyển dữ liệu, bạn có thể tham khảo <a href=\"https://stag.vietnix.dev/chuyen-du-lieu-ve-vietnix/\" target=\"_blank\" rel=\"noopener\"><u>quy trình chuyển dữ liệu về Vietnix</u></a> để tìm hiểu phạm vi hỗ trợ và các bước chuẩn bị.</p>\n</div></div>                </div>\n            </div>"
+ ],
+ "vnx-blockquote-block basic_block info_block": [
+  "/tim-hieu-hai-dong-cpu-intel-va-amd/",
+  "<div class=\"vnx-blockquote-block basic_block info_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <div class=\"vnx_flex\"><div class=\"vnx-blockquote-content\"><p>Với khách hàng chưa quen thao tác trên giao diện dòng lệnh, bạn có thể gửi Ticket (phiếu yêu cầu hỗ trợ) tới bộ phận kỹ thuật Vietnix để được kiểm tra và phản hồi thông số chính xác.</p>\n</div></div>                </div>\n            </div>"
+ ],
+ "vnx-blockquote-block basic_block error_block": [
+  "/fido2-la-gi/",
+  "<div class=\"vnx-blockquote-block basic_block error_block\">\n                <div class=\"vnx_block_wrapper\">\n                    <div class=\"vnx_flex\"><div class=\"vnx-blockquote-content\"><p><strong>Lỗi thường gặp:</strong> Nhiều đội cấu hình sai <code>rpID</code> giữa môi trường staging và production, hoặc giữa <code>app.domain.com</code> với <code>domain.com</code> . Hậu quả là người dùng đã đăng ký nhưng không đăng nhập được. Mình khuyên bạn chốt rpID ở tên miền gốc ngay từ đầu nếu hệ thống có nhiều <a href=\"https://stag.vietnix.dev/subdomain-la-gi/\" target=\"_blank\" rel=\"noopener\">subdomain</a>.</p>\n</div></div>                </div>\n            </div>"
+ ]
+}

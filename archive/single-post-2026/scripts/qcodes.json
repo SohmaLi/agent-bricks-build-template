@@ -1,0 +1,5 @@
+[
+ "return [\n  'include' => array(38),\n];",
+ "// Người kiểm duyệt từ field ACF \"writer\" của bài (giá trị thô = user ID; nhận cả mảng/đối tượng)\n$raw = get_field( 'writer', (int) '{post_id}', false );\n$raw = ( is_array( $raw ) && ! isset( $raw['ID'] ) ) ? $raw : [ $raw ];\n$ids = [];\nforeach ( $raw as $v ) {\n  $id = is_object( $v ) ? (int) $v->ID : ( is_array( $v ) ? (int) ( $v['ID'] ?? 0 ) : (int) $v );\n  if ( $id ) { $ids[] = $id; }\n}\nreturn [ 'include' => $ids ? $ids : [ 0 ] ];",
+ "// Người kiểm duyệt từ field ACF \"technical_author\" của bài (giá trị thô = user ID; nhận cả mảng/đối tượng)\n$raw = get_field( 'technical_author', (int) '{post_id}', false );\n$raw = ( is_array( $raw ) && ! isset( $raw['ID'] ) ) ? $raw : [ $raw ];\n$ids = [];\nforeach ( $raw as $v ) {\n  $id = is_object( $v ) ? (int) $v->ID : ( is_array( $v ) ? (int) ( $v['ID'] ?? 0 ) : (int) $v );\n  if ( $id ) { $ids[] = $id; }\n}\nreturn [ 'include' => $ids ? $ids : [ 0 ] ];"
+]

@@ -1,0 +1,47 @@
+{
+  "shell": {
+    "template_id": 494682,
+    "type": "content",
+    "json": "bricks-json/sp26-shell.json"
+  },
+  "header": {
+    "template_id": 494683,
+    "type": "section",
+    "json": "bricks-json/sp26-header.json"
+  },
+  "body": {
+    "template_id": 494684,
+    "type": "section",
+    "json": "bricks-json/sp26-body.json"
+  },
+  "sidebar": {
+    "template_id": 494685,
+    "type": "section",
+    "json": "bricks-json/sp26-sidebar.json"
+  },
+  "related": {
+    "template_id": 494686,
+    "type": "section",
+    "json": "bricks-json/sp26-related.json"
+  },
+  "popup-rate": {
+    "template_id": 494687,
+    "type": "popup",
+    "json": "bricks-json/sp26-popup-rate.json"
+  },
+  "popup-thanks": {
+    "template_id": 494688,
+    "type": "popup",
+    "json": "bricks-json/sp26-popup-thanks.json"
+  },
+  "page": {
+    "page_id": 494681,
+    "url": "https://stag.vietnix.dev/?p=494681",
+    "source_post": 133933
+  },
+  "page2": {
+    "page_id": 494721,
+    "url": "https://stag.vietnix.dev/?p=494721",
+    "source_figma": "1470:45971"
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "next_post_click": [
+  [
+   "inline",
+   [
+    "vnx-dl-dl_zyohefag"
+   ],
+   ") ? 'image' : a.closest('.sbrp-label') ? 'label' : a.closest('.cat') ? 'category' : 'link'; vnxDL.push('next_post_click', { current_post_url: vnxDL.ctx.post_url"
+  ]
+ ],
+ "click_contact": [
+  [
+   "inline",
+   [
+    "vnx-dl-dl_tqfjmczz"
+   ],
+   "ent_post_url = vnxDL.ctx.post_url; data.current_post_category = currentPostCategory(); } vnxDL.push('click_contact', data); } // Zalo: mọi link zalo.me trên tra"
+  ]
+ ],
+ "scroll_depth": [
+  [
+   "inline",
+   [
+    "vnx-dl-dl_hl3xg9d7"
+   ],
+   "* 100; marks.forEach(function (mark) { if (sent[mark] || percent < mark) return; sent[mark] = true; vnxDL.push('scroll_depth', { percent_scrolled: mark, current"
+  ]
+ ],
+ "post_detail_load": [
+  [
+   "inline",
+   [
+    "jquery-core-js"
+   ],
+   "|| '').trim(); if (typeof window.dataLayer !== 'undefined' && window.dataLayer) { window.dataLayer.push({ 'event': 'post_detail_load', 'post_title': postTitle, "
+  ],
+  [
+   "inline",
+   [
+    "vnx-dl-dl_gu8wkmmq"
+   ],
+   "nxDL.run(\"dl_gu8wkmmq\", \"immediate\", 0, function (vnxDL) { // current_post_category: cùng nguồn với post_detail_load (.vnx_list_category .class-exl), // lấy cấp"
+  ],
+  [
+   "inline",
+   [
+    "vnx-dl-dl_zyohefag"
+   ],
+   "nxDL.run(\"dl_zyohefag\", \"immediate\", 0, function (vnxDL) { // current_post_category: cùng nguồn với post_detail_load (.vnx_list_category .class-exl), // lấy cấp"
+  ],
+  [
+   "inline",
+   [
+    "vnx-dl-dl_tqfjmczz"
+   ],
+   "nxDL.run(\"dl_tqfjmczz\", \"immediate\", 0, function (vnxDL) { // current_post_category: cùng nguồn với post_detail_load (.vnx_list_category .class-exl), // lấy cấp"
+  ],
+  [
+   "inline",
+   [
+    "vnx-dl-dl_hl3xg9d7"
+   ],
+   "nxDL.run(\"dl_hl3xg9d7\", \"immediate\", 0, function (vnxDL) { // current_post_category: cùng nguồn với post_detail_load (.vnx_list_category .class-exl), // lấy cấp"
+  ]
+ ],
+ "click_to_landing_page": [
+  [
+   "inline",
+   [
+    "jquery-core-js"
+   ],
+   "h if dataLayer exists if (typeof window.dataLayer !== 'undefined' && window.dataLayer) { dataLayer.push({ 'event': 'click_to_landing_page', 'destination_url': d"
+  ],
+  [
+   "inline",
+   [
+    "vnx-dl-dl_gu8wkmmq"
+   ],
+   "nt_post_url = vnxDL.ctx.post_url; data.current_post_category = currentPostCategory(); } vnxDL.push('click_to_landing_page', data); }, true); }); </script> <scri"
+  ]
+ ],
+ "sidebart1": [
+  [
+   "inline",
+   [
+    "jquery-core-js"
+   ],
+   "eaaa8\" href=\"https://stag.vietnix.dev/khuyen-mai-tet-binh-ngo-ma-dao-thanh-deal/\" class=\"brxe-block sidebart1\"><img width=\"408\" height=\"841\" src=\"https://stag.v"
+  ]
+ ]
+}

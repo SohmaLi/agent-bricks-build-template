@@ -1,0 +1,42 @@
+{
+ "shell": {
+  "template_id": 492478,
+  "type": "content",
+  "json": "bricks-json/sp26-shell.json"
+ },
+ "header": {
+  "template_id": 492479,
+  "type": "section",
+  "json": "bricks-json/sp26-header.json"
+ },
+ "body": {
+  "template_id": 492480,
+  "type": "section",
+  "json": "bricks-json/sp26-body.json"
+ },
+ "sidebar": {
+  "template_id": 492481,
+  "type": "section",
+  "json": "bricks-json/sp26-sidebar.json"
+ },
+ "related": {
+  "template_id": 492482,
+  "type": "section",
+  "json": "bricks-json/sp26-related.json"
+ },
+ "popup-rate": {
+  "template_id": 492483,
+  "type": "popup",
+  "json": "bricks-json/sp26-popup-rate.json"
+ },
+ "popup-thanks": {
+  "template_id": 492484,
+  "type": "popup",
+  "json": "bricks-json/sp26-popup-thanks.json"
+ },
+ "page": {
+  "page_id": 133933,
+  "url": "https://vietnix.vn/?p=133933",
+  "note": "bài đã publish trên prod — CHỈ dùng làm preview template, không gắn điều kiện"
+ }
+}

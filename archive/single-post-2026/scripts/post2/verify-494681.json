@@ -1,0 +1,383 @@
+{
+ "desktop": {
+  "parts": {
+   ".sp26-shell": 0,
+   ".sp26-header": 0,
+   ".sp26-body": 1,
+   ".sp26-sidebar": 0,
+   ".sp26-related": 0,
+   ".sp26-popup-rate": 0,
+   ".sp26-popup-thanks": 0,
+   ".sp26-article": 1,
+   ".sp26-eval": 1,
+   ".sp26-abox": 1,
+   ".sp26-comments": 1
+  },
+  "v4": false,
+  "h1": [
+   "[TEST SP2026] Hosting ở đâu có giá rẻ? Top 13+ hosting tốt v"
+  ],
+  "title": "[TEST SP2026] Hosting ở đâu có giá rẻ? Top 13+ hosting tốt v",
+  "breadcrumb": "Trang chủ > Kiến thức Hosting > [TEST SP2026] Hosting ở đâu có giá rẻ? Top 13+ hosting tốt và uy tín hiện nay [Cập nhật danh sách liên tục]",
+  "toc": [
+   "Những điểm chính",
+   "Top 13+ hosting tốt nên dùng (shared hos",
+   "1. Vietnix cung cấp hosting tốt và chất ",
+   "2. Hostinger",
+   "3. AZDIGI",
+   "4. 000Webhost",
+   "5. Namecheap",
+   "6. PA Việt Nam",
+   "7. HawkHost",
+   "8. StableHost",
+   "9. TinoHost",
+   "10. DreamHost",
+   "11. HostGator",
+   "12. Dịch vụ hosting.com",
+   "13. BlueHost",
+   "14. SiteGround",
+   "6 loại hosting phổ biến, uy tín hiện nay",
+   "Free Hosting",
+   "Shared Hosting",
+   "Virtual Private Server (VPS)",
+   "Dedicated Server",
+   "Cloud Hosting",
+   "WordPress Managed Hosting",
+   "Nên lựa chọn mua hosting ở Việt Nam hay ",
+   "Hosting Việt Nam",
+   "Hosting nước ngoài",
+   "5 cách để chọn hosting tốt là gì?",
+   "Lựa chọn vị trí server cho website",
+   "Yêu cầu tối thiểu khi mua hosting",
+   "Chọn hệ điều hành cho hosting",
+   "Yêu cầu về phần mềm và phần cứng",
+   "Hosting có hỗ trợ Memcached không?",
+   "Câu hỏi thường gặp",
+   "Nên dùng hosting chia sẻ hay hosting VPS",
+   "Sinh viên có thể tìm hosting miễn phí uy",
+   "Làm thế nào để chọn được một hosting tốt",
+   "Có thể tìm hosting miễn phí với dung lượ",
+   "Mua hosting ở đâu tốt?"
+  ],
+  "related": 3,
+  "imgs": [
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "hosting-tot-nhat-vietnix.webp"
+   ],
+   [
+    true,
+    "hosting-tot-nhat-hostinger-1536x730.webp"
+   ],
+   [
+    true,
+    "hosting-tot-nhat-azdigi-1536x570.webp"
+   ],
+   [
+    true,
+    "hosting-tot-nhat-life-time-1536x800.webp"
+   ],
+   [
+    true,
+    "hosting-tot-nhat-name-cheap.webp"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "hosting-tot-nhat-PA-1536x726.webp"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "hosting-hawkhost-1536x819.webp"
+   ],
+   [
+    true,
+    "dich-vu-stablehost.png-1024x491.webp"
+   ],
+   [
+    true,
+    "hosting-tinohost.webp"
+   ],
+   [
+    true,
+    "dich-vu-dreamhost.png-1024x495.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "dich-vu-Hostgator.png-1024x495.webp"
+   ],
+   [
+    true,
+    "hosting-hosting-com-1536x656.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "image-321-1024x493.png"
+   ],
+   [
+    true,
+    "image-323-1024x514.png"
+   ],
+   [
+    true,
+    "free-hosting-la-gi.webp"
+   ],
+   [
+    true,
+    "clould-hosting-943x630.webp"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "link.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    false,
+    ""
+   ],
+   [
+    true,
+    "favicon-1.png"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "tick.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "close.svg"
+   ],
+   [
+    true,
+    "5-cach-de-chon-hosting-tot-la-gi.webp"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ],
+   [
+    true,
+    "link-icon-vnx-blockquote.png"
+   ]
+  ],
+  "blocks": {
+   "kp": 1,
+   "kpMore": 1,
+   "tips": 5,
+   "snippet": 4,
+   "compare": 4,
+   "table": 1,
+   "faq": 5,
+   "embed": 2,
+   "code": 0,
+   "copy": 0,
+   "nvx": 5
+  },
+  "emptyBlocks": [
+   "DIV.ftwp-in-post ftwp-float-none"
+  ],
+  "localhost": false,
+  "sw": 1440,
+  "cw": 1440,
+  "height": 32640,
+  "sp26Top": [
+   "sp26-progress",
+   "sp26-page",
+   "sp26-head",
+   "sp26-breadcrumb",
+   "sp26-title",
+   "sp26-meta",
+   "sp26-author",
+   "sp26-reviewed",
+   "sp26-tip",
+   "sp26-lbl",
+   "sp26-share",
+   "sp26-layout",
+   "sp26-body",
+   "sp26-article",
+   "sp26-kp-hide",
+   "sp26-kp-more",
+   "sp26-review",
+   "sp26-reviewer",
+   "sp26-gnews",
+   "sp26-sharebar",
+   "sp26-eval",
+   "sp26-abox",
+   "sp26-comments",
+   "sp26-side",
+   "sp26-toc",
+   "sp26-next",
+   "sp26-rel",
+   "sp26-rcard",
+   "sp26-thx",
+   "sp26-rate"
+  ],
+  "popups": [
+   "494688:brx-popup brxe-popup-494688 hide",
+   "494687:brx-popup brxe-popup-494687 hide",
+   "365715:brx-popup brxe-popup-365715 hide",
+   "365714:brx-popup brxe-popup-365714 hide",
+   "284326:brx-popup brxe-popup-284326 hide",
+   "283976:brx-popup brxe-popup-283976 hide",
+   "283679:brx-popup brxe-popup-283679 hide",
+   "283595:brx-popup brxe-popup-283595 hide",
+   "224008:brx-popup brxe-popup-224008 hide"
+  ],
+  "brokenImgs": [
+   "https://stag.vietnix.dev/wp-content/uploads/2025/08/Vector-1.png||brxe-image gbrx-jjprkh css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f",
+   "https://stag.vietnix.dev/wp-content/uploads/2026/06/dashicons_editor-quote.png||brxe-image gbrx-getyxd css-filter size-f"
+  ],
+  "failed": [],
+  "popupRateOpen": false,
+  "errors": [
+   "console: Failed to load resource: net::ERR_FAILED @ https://googleads.g.doubleclick.net/pagead/id",
+   "console: Failed to load resource: net::ERR_FAILED @ https://static.doubleclick.net/instream/ad_status.js",
+   "console: Failed to load resource: net::ERR_FAILED @ https://client.crisp.chat/l.js?ver=7.1.5",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6",
+   "console: Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-MWQ7DN4",
+   "console: Failed to load resource: net::ERR_FAILED @ https://secure.gravatar.com/avatar/af0cc1964ff23c36f81c73bdd0af54b3d8e25633b283905e98386e6"
+  ]
+ }
+}

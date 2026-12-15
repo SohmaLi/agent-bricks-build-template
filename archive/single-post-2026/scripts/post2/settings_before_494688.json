@@ -1,0 +1,37 @@
+{
+ "templateConditions": [
+  {
+   "id": "sp26c3",
+   "main": "ids",
+   "ids": [
+    494681,
+    494721
+   ]
+  }
+ ],
+ "templatePreviewType": "single",
+ "templatePreviewPostId": "494681",
+ "popupContentWidth": "550px",
+ "popupContentPadding": {
+  "top": "0px",
+  "right": "0px",
+  "bottom": "0px",
+  "left": "0px"
+ },
+ "popupPadding": {
+  "top": "16px",
+  "right": "16px",
+  "bottom": "16px",
+  "left": "16px"
+ },
+ "popupBackground": {
+  "color": {
+   "rgb": "rgba(0, 0, 0, 0.5)"
+  }
+ },
+ "popupContentBackground": {
+  "color": {
+   "rgb": "rgba(255, 255, 255, 0)"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "lhroot",
+    "name": "block",
+    "parent": "0",
+    "children": [
+      "lhhead",
+      "lhbody"
+    ],
+    "label": "Thông tin liên hệ",
+    "settings": {
+      "_cssCustom": "#brxe-lhroot{display:block!important;width:100%!important;max-width:100%!important;margin:0!important;padding:16px 0 0!important;border:0!important;background:none!important;font-family:Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif!important;color:#1f2937!important}\n#brxe-lhroot #brxe-lhhead{margin:0 0 16px!important;padding:0!important;font-size:16px!important;line-height:26px!important;font-weight:600!important;letter-spacing:0!important;color:#1f2937!important;text-align:left!important}\n#brxe-lhroot #brxe-lhbody{margin:0!important;padding:0!important;font-size:16px!important;line-height:26px!important;font-weight:400!important;letter-spacing:0!important;color:#1f2937!important;text-align:left!important}\n#brxe-lhroot #brxe-lhbody :is(p,li,span){margin:0!important;padding:0!important;font-size:inherit!important;line-height:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;color:inherit!important;text-align:left!important;background:none!important;border:0!important}\n#brxe-lhroot #brxe-lhbody p::before{content:none!important;display:none!important}\n#brxe-lhroot #brxe-lhbody a{color:inherit!important;text-decoration:none!important;overflow-wrap:anywhere!important}\n#brxe-lhroot #brxe-lhbody a:hover{color:#0071e5!important;text-decoration:underline!important;text-underline-position:from-font!important}\n#brxe-lhroot #brxe-lhbody :is(b,strong){font-weight:600!important}",
+      "_cssCustom:mobile_landscape": "#brxe-lhroot{padding-top:12px!important}"
+    }
+  },
+  {
+    "id": "lhhead",
+    "name": "heading",
+    "parent": "lhroot",
+    "children": [],
+    "label": "Nhãn",
+    "settings": {
+      "text": "Thông tin liên hệ:",
+      "tag": "custom",
+      "customTag": "p",
+      "_gb_allowed_formats": [
+        "bold"
+      ]
+    }
+  },
+  {
+    "id": "lhbody",
+    "name": "text",
+    "parent": "lhroot",
+    "children": [],
+    "label": "Website / Hotline / Email / Địa chỉ",
+    "settings": {
+      "text": "<p>Website: <a href=\"https://vietnix.vn/\">https://vietnix.vn/</a></p><p>Hotline: <a href=\"tel:18001093\">1800 1093</a></p><p>Email: <a href=\"mailto:sales@vietnix.vn\">sales@vietnix.vn</a></p><p>Địa chỉ: 265 Hồng Lạc, Phường Bảy Hiền, Thành Phố Hồ Chí Minh</p>",
+      "_gb_allowed_formats": [
+        "bold",
+        "italic",
+        "link"
+      ]
+    }
+  }
+]
