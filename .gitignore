@@ -15,6 +15,7 @@ todo/assets/
 todo/scratch/
 scratch/
 *.bak
+archive/
 
 # ── Rác hệ điều hành ─────────────────────────────────────────────
 .DS_Store

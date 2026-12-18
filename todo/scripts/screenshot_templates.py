@@ -25,6 +25,8 @@ Usage:
     python3 scripts/screenshot_templates.py --all-sections --output-dir plans/screenshots/session-01
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os

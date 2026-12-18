@@ -139,6 +139,6 @@ upload qua bricks-mcp `set_template_content` → G3 chụp **thẳng template** 
 ## 6. Cleanup
 
 Khi `infor_todo.md` có `Cleanup: yes` → thực hiện theo `skills/bricks-skills/CLEANUP.md`:
-chỉ xóa output phiên (`todo/plans/*`, `todo/bricks-json/*`, `scratch/*`, script phụ thuộc phiên);
+chỉ xóa output phiên (`todo/plans/*`, `todo/bricks-json/*`, `scratch/*`, `vison.md` ở gốc — file phiên, có thể không tồn tại, script phụ thuộc phiên);
 giữ nguyên `todo/rules/`, `skills/`, `plugins/`, công cụ chung; sau đó reset `infor_todo.md`.
 KHÔNG tự ý giữ lại file ngoài danh sách cho phép trong `CLEANUP.md`.

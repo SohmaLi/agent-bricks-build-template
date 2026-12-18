@@ -39,6 +39,9 @@ Những file này gắn với nội dung phiên thực thi cụ thể, **không 
 ### `todo/assets/` — Xóa toàn bộ:
 - Asset tải tạm của phiên (ảnh export, file trung gian)
 
+### Gốc project — Xóa file phân tích của phiên:
+- `vison.md` — bản phân tích Figma/yêu cầu của phiên (đầu vào để lập plan trong `todo/plans/`), gắn với 1 trang cụ thể nên không tái dùng
+
 ---
 
 ## ✅ Bước 3 — GIỮ LẠI các công cụ vận hành chung

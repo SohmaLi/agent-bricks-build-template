@@ -30,8 +30,8 @@ _Chỉ điền mục này khi **Chế độ thiết kế = prompt** (không có 
 ## ⚙️ TRẠNG THÁI & HÀNH ĐỘNG HỆ THỐNG
 
 - **Quy trình yêu cầu thực thi**: Wait
-- **Trạng thái công việc hiện tại**: Done
-- **Dọn dẹp phiên làm việc cũ (Cleanup)**: no
+- **Trạng thái công việc hiện tại**: Ready
+- **Dọn dẹp phiên làm việc cũ (Cleanup)**: yes
 
 > 📖 **Giá trị hợp lệ** (AI chỉ nhận các giá trị này, không suy diễn):
 >
