@@ -14,7 +14,7 @@ Usage:
 
 Options:
     --template-id   Template post ID cần kiểm tra (có thể lặp nhiều lần)
-    --all           Kiểm tra tất cả templates trong todo/plans/template_mapping.json
+    --all           Kiểm tra tất cả templates trong todo/state/template_mapping.json
     --page-id       Kiểm tra page ID thay vì template ID
 """
 
@@ -32,7 +32,7 @@ from scripts.lib.bricks_mcp import _get_config, generate_css_file, BricksMCPErro
 # WP_URL đọc từ .env — dùng chung cho mọi môi trường, không phân biệt local/remote.
 WP_URL = _get_config("WP_URL", "http://localhost:8000").rstrip("/")
 
-MAPPING_FILE = os.path.join(os.path.dirname(__file__), '..', 'plans', 'template_mapping.json')
+MAPPING_FILE = os.path.join(os.path.dirname(__file__), '..', 'state', 'template_mapping.json')
 
 CSS_UPLOAD_PATH = "/wp-content/uploads/bricks/css/post-{post_id}.min.css"
 

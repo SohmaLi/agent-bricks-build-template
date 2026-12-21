@@ -9,7 +9,7 @@ Usage:
 Options:
   --template-id N   Template post ID cho G2 (validate_css_compiled). Nếu bỏ trống,
                     tự tra section_key trong template_mapping.json (--mapping).
-  --mapping PATH    Path tới template_mapping.json (mặc định: todo/plans/template_mapping.json)
+  --mapping PATH    Path tới template_mapping.json (mặc định: todo/state/template_mapping.json)
   --skip-g1         Bỏ qua Gate G1
   --skip-g2         Bỏ qua Gate G2
   --skip-g25        Bỏ qua Gate G2.5
@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
-DEFAULT_MAPPING = SCRIPTS_DIR.parent / 'plans' / 'template_mapping.json'
+DEFAULT_MAPPING = SCRIPTS_DIR.parent / 'state' / 'template_mapping.json'
 
 
 def run_gate(gate_name: str, cmd: list) -> bool:

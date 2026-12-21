@@ -365,14 +365,19 @@ def load_json_file(path: Union[str, Path]) -> Union[list, dict]:
             raise ValueError(f"JSON parse lỗi tại {path}: {e}")
 
 
+# Đường dẫn tính từ vị trí file (chạy từ thư mục nào cũng được): todo/state/template_mapping.json
+# (todo/state/ được giữ qua Cleanup; todo/plans/ thì bị xoá).
+DEFAULT_MAPPING_PATH = Path(__file__).resolve().parents[2] / 'state' / 'template_mapping.json'
+
+
 def load_template_mapping(
-    mapping_path: Union[str, Path] = 'todo/plans/template_mapping.json'
+    mapping_path: Union[str, Path, None] = None
 ) -> dict:
     """Đọc template_mapping.json — ánh xạ section_key → template_id."""
-    return load_json_file(mapping_path)
+    return load_json_file(mapping_path or DEFAULT_MAPPING_PATH)
 
 
-def get_template_id(section_key: str, mapping_path: Union[str, Path] = 'todo/plans/template_mapping.json') -> int:
+def get_template_id(section_key: str, mapping_path: Union[str, Path, None] = None) -> int:
     """Lấy template_id cho section_key từ mapping file."""
     mapping = load_template_mapping(mapping_path)
     if section_key not in mapping:

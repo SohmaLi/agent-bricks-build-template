@@ -1,0 +1,3 @@
+{
+  "_schema": "Mỗi mục: template_id, type (section|content|gutenbricks_block|popup), json, title, plan, built_by, date, status (todo|doing|g1|g2|g4|done|trashed), figma_node, backup. Dùng todo/scripts/build_log.py để ghi sự kiện."
+}

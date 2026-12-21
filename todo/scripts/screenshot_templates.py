@@ -48,7 +48,7 @@ from scripts.lib.wp_login import new_wp_page, goto_settled, settle, open_templat
 
 # ── Config ───────────────────────────────────────────────────────────────────
 
-MAPPING_PATH   = Path(__file__).resolve().parent.parent / 'plans' / 'template_mapping.json'
+MAPPING_PATH   = Path(__file__).resolve().parent.parent / 'state' / 'template_mapping.json'
 DEFAULT_OUTPUT = Path(__file__).resolve().parent.parent / 'plans' / 'screenshots'
 
 VIEWPORTS = {
@@ -253,7 +253,9 @@ def main():
                 sys.exit(1)
 
             # Lọc sections (bỏ key 'page')
-            sections = {k: v for k, v in mapping.items() if k != 'page'}
+            sections = {k: v for k, v in mapping.items()
+                        if k != 'page' and not k.startswith('_') and isinstance(v, dict)
+                        and v.get('status') != 'trashed'}
 
             if args.section:
                 if args.section not in sections:

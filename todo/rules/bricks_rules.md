@@ -849,3 +849,15 @@ Template loại **`gutenbricks_block`** xuất hiện trong Gutenberg như một
 - **G3/G4 cho block GutenBricks**: không chụp thẳng template như section (block chỉ đúng khi nằm trong khung bài viết). Chèn block vào **một bài nháp test** (nằm trong khung bài viết thật, nhận CSS bài của theme), rồi chụp `?p=<id>&preview=true`.
   - `capture_zoom_evidence.py` tự nhận phần tử block qua `.gbrx-<elid>`, vì id trên trang là `#b-<elid>_<block_id>` chứ không phải `#brxe-<elid>`.
   - `validate_g4_preflight.py` chỉ báo thiếu `border-radius` khi JSON có khai báo radius, nên template wrapper trong suốt (như Nhóm accordion) không bị báo lỗi oan.
+
+
+## 35. Ưu tiên ô cài đặt của widget; `_cssCustom` là ngoại lệ có lý do (quy tắc 2026-12-18)
+
+Lý do: style đặt trong Custom CSS kèm `!important` (cỡ chữ, màu, gap, padding...) trong khi widget có ô riêng. Người chỉnh sửa phải sửa trong ô code, mất breakpoint và khó ghi đè về sau.
+
+**Quy tắc cho template MỚI** (template đã làm giữ nguyên, chưa cần cập nhật):
+1. Thuộc tính nào widget có ô thì đặt bằng ô, đúng shape ở §2/§15 (typography, color, padding/margin, gap, `_direction`/`_display`, width, background, border/radius/box-shadow thường) và đặt theo từng breakpoint bằng hậu tố breakpoint.
+2. `_cssCustom` CHỈ dành cho thứ không có ô hoặc không đạt được bằng ô: `:is()/:nth-child()/:has()`, `box-shadow inset` thay stroke inner (figma_rules §7.4), `%root%`, pseudo-element, ẩn Khung rỗng (§34b mục 7), thắng CSS bài viết của theme trong block GutenBricks (§34b mục 2).
+3. Khi buộc dùng CSS để thắng CSS bài viết của theme: tăng specificity bằng `#brxe-ROOT #brxe-EL` (2,0,0) trước; `!important` là phương án cuối và phải ghi lý do trong plan. Ngoài block GutenBricks (template section thường) không cần `!important` cho style thường.
+4. Mỗi template ghi trong plan mục "CSS tuỳ chỉnh": liệt kê từng khối `_cssCustom` kèm lý do không dùng được ô. Không có lý do thì chuyển sang ô.
+5. G1: cảnh báo khi `_cssCustom` chứa `font-size|line-height|font-weight|letter-spacing|color|padding|margin|gap` mà không thuộc ngoại lệ ở mục 2 (việc thêm check vào `validate_template_json.py` là đề xuất, chưa làm).

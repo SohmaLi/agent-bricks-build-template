@@ -44,6 +44,12 @@ Những file này gắn với nội dung phiên thực thi cụ thể, **không 
 
 ---
 
+### `todo/state/` — GIỮ (dữ liệu vận hành chung, không xoá khi Cleanup):
+- `template_mapping.json` — ánh xạ section → template ID, trạng thái, thread build
+- `build_log.jsonl` — nhật ký thực thi (`scripts/build_log.py`); chỉ reset khi Linh yêu cầu rõ
+
+---
+
 ## ✅ Bước 3 — GIỮ LẠI các công cụ vận hành chung
 
 Những file này là **công cụ tái dùng qua nhiều phiên**, không xóa:
