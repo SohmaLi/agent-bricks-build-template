@@ -8,6 +8,9 @@ from scripts.lib.bricks_mcp import set_template_content, load_json_file, BricksM
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python3 upload_section.py <template_id> <json_file>")
+        sys.exit(0)
     if len(sys.argv) < 3:
         print("Usage: python3 upload_section.py <template_id> <json_file>", file=sys.stderr)
         sys.exit(1)

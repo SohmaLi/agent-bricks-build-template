@@ -33,6 +33,8 @@ def run_help(script: Path):
         return False, f"exit={result.returncode}, có Traceback:\n{output.strip()[:500]}"
     if result.returncode not in (0, 1, 2):
         return False, f"exit={result.returncode} bất thường:\n{output.strip()[:300]}"
+    if result.returncode != 0:
+        return True, f"exit={result.returncode} ⚠️ chưa hỗ trợ --help (coi --help là tham số thường)"
     return True, f"exit={result.returncode}"
 
 
@@ -47,6 +49,8 @@ def main():
         except subprocess.TimeoutExpired:
             ok, detail = False, "timeout 30s khi chạy --help"
         status = "✅" if ok else "❌"
+        if ok and "⚠️" in detail:
+            status = "⚠️"
         print(f"  {status} {script.name}  ({detail.splitlines()[0]})")
         if not ok:
             failures.append((script.name, detail))
