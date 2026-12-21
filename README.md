@@ -40,7 +40,7 @@ image/                      Ảnh đính kèm ghi chú trong infor_todo.md
 
 ```bash
 cp .env.example .env      # điền WP_URL, WP_USER, WP_PASS, BRICKS_MCP_TOKEN, FIGMA_ACCESS_TOKEN
-python3 -m venv .venv && .venv/bin/pip install playwright pillow
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # playwright, pillow, numpy (numpy cần cho diff_screenshots.py)
 .venv/bin/playwright install chromium
 ```
 
