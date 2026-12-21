@@ -44,9 +44,11 @@ Những file này gắn với nội dung phiên thực thi cụ thể, **không 
 
 ---
 
-### `todo/state/` — GIỮ (dữ liệu vận hành chung, không xoá khi Cleanup):
-- `template_mapping.json` — ánh xạ section → template ID, trạng thái, thread build
-- `build_log.jsonl` — nhật ký thực thi (`scripts/build_log.py`); chỉ reset khi Linh yêu cầu rõ
+### `todo/state/` — RESET khi Cleanup (2026-12-21, theo yêu cầu Linh):
+Ghi nhận thực thi gắn với 1 site/job cụ thể; để lại sẽ lẫn/đè dữ liệu của lần thực thi sau.
+- `template_mapping.json` — xoá toàn bộ mục template, chỉ giữ khoá `_schema` (file `{"_schema": "..."}`).
+- `build_log.jsonl` — làm rỗng file (giữ file, 0 dòng).
+- Chỉ reset khi TOÀN BỘ job đã xong và không còn thread build nào đang chạy (`python3 todo/scripts/build_log.py status` không còn dòng `doing`). Các file này không nằm trong git commit của phiên (không commit lại sau khi reset trừ khi Linh yêu cầu).
 
 ---
 

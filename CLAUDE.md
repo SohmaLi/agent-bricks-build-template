@@ -30,7 +30,7 @@ Plan phải có: mục tiêu, ràng buộc, template mẫu để bắt chước,
 - Không xóa file ngoài danh sách `skills/bricks-skills/CLEANUP.md`.
 
 ## Ghi nhận khi thực thi (BẮT BUỘC)
-Dữ liệu chung nằm ở `todo/state/` (giữ qua Cleanup, nằm trong git):
+Dữ liệu chung nằm ở `todo/state/` (dùng chung giữa các thread trong 1 job; BỊ RESET ở bước Cleanup — xem `CLEANUP.md`):
 - `template_mapping.json`: mỗi template có `template_id`, `status`, `built_by`, `date`, `plan`, `figma_node`, `backup`.
 - `build_log.jsonl` qua `python3 todo/scripts/build_log.py add ...`: ghi một dòng khi nhận việc (`claim`), backup, upload, mỗi gate (kèm PASS/FAIL), bỏ template (`trash`). Xem nhanh: `build_log.py status` / `show`.
 Thread mới đọc `build_log.py status` để biết template nào đang do ai làm, tới đâu.

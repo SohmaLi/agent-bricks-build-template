@@ -3,7 +3,7 @@
 build_log.py — Nhật ký thực thi dùng chung cho mọi phiên/thread (todo/state/build_log.jsonl).
 
 Mỗi dòng = một sự kiện JSON: thời gian, phiên/thread, template, hành động, kết quả, ID, đường backup.
-Giữ qua Cleanup (todo/state/ không bị xoá). Không ghi bí mật vào đây.
+Bị làm rỗng ở bước Cleanup (CLEANUP.md) để không đè dữ liệu job sau. Không ghi bí mật vào đây.
 
 Usage (chạy từ thư mục nào cũng được):
   python3 todo/scripts/build_log.py add --who "thread-X" --job case-study --key csb-1-khung \

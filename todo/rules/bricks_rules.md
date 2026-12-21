@@ -137,13 +137,14 @@ Bricks sử dụng định dạng khóa `thuộc_tính:breakpoint:pseudo` phân 
 - **Quản lý phông chữ (Font-Family)**: Khai báo rõ phông chữ nhận diện thiết kế (ví dụ: `"Roboto"`) trên các cài đặt typography của Bricks.
 - **Đoạn văn bản HTML sạch**: Không nhúng các class Tailwind inline (như `leading-[28px]`) vào thẻ `<p>` trong dữ liệu HTML. Hãy viết HTML sạch và sử dụng cài đặt CSS Custom của Bricks (`_cssCustom` nhắm mục tiêu `root p`) để kiểm soát font, line-height, margin đoạn văn một cách trực quan và responsive.
 
-## 7. Cấu hình Slider với `splideJson` (Slider-Nested Advanced)
+## 7. Cấu hình Slider với `options` (Slider-Nested Advanced — key `options`, không phải `splideJson`)
 
-Khi cần tùy chỉnh slider vượt ngoài settings mặc định của Bricks (đặc biệt cho ticker, carousel responsive, hoặc sync slider), sử dụng key `splideJson` để truyền raw Splide.js config:
+Khi cần tùy chỉnh slider vượt ngoài settings mặc định của Bricks (đặc biệt cho ticker, carousel responsive, hoặc sync slider), sử dụng key **`options`** (KHÔNG phải `splideJson` — key đó không tồn tại trong Bricks 1.12.3, xác nhận qua `includes/elements/slider-nested.php` + thực nghiệm stag 2026-12-21) để truyền raw Splide.js config:
 
-- **Kích hoạt**: Trong builder → đổi **Options type = "Custom"** → paste JSON vào field `splideJson`.
+- **Kích hoạt**: Trong builder → đổi **Options type = "Custom"** → JSON string đặt vào `settings.options` cùng `settings.optionsType: "custom"`. Khi ở chế độ custom, Bricks bỏ qua MỌI setting còn lại của slider (perPage/gap/autoplay/arrows…) → JSON phải khai báo đủ `arrows`, `pagination`, `autoplay`…; nút mũi tên vẫn tạo kiểu bằng `arrowWidth/arrowHeight/arrowBorder…`.
+- **Slide trong slider `type: loop` bị CLONE và clone mất `id`**: Bricks tự xuất style của slide dạng `[data-id="brxe-ID"].splide__slide`; CSS tuỳ chỉnh (`_cssCustom`) cho slide PHẢI dùng selector này, `#brxe-ID` chỉ khớp slide gốc nên các clone (đang hiển thị khi autoplay/loop) mất style. Probe DOM: site có thể có slider-nested khác (header) → lọc theo `data-splide` của slider mình.
 - **JSON phải hợp lệ tuyệt đối**: Double quotes cho tất cả key/value string, không trailing comma.
-- **Breakpoints trong splideJson**: Dùng số nguyên px làm key (KHÔNG dùng Bricks `:tablet_portrait`):
+- **Breakpoints trong `options`**: Dùng số nguyên px làm key (KHÔNG dùng Bricks `:tablet_portrait`):
   ```json
   {
     "type": "loop",
