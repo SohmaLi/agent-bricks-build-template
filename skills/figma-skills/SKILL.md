@@ -20,6 +20,7 @@ Hướng dẫn đọc Figma qua MCP và chuyển đổi sang Bricks Builder JSON
 1. SCAN    get_metadata(node_id)
            → Đọc layer tree nhẹ, lấy đúng node IDs của từng section
            → KHÔNG get_design_context cho toàn page (quá lớn, bị truncate)
+           → Section có phần lặp (thẻ/sao/logo): gọi 1 phần tử đại diện + khối khác nhau, không gọi cả section (mỗi kết quả lớn bị tính lại ở mọi lần gọi sau)
 
 2. ZOOM    get_design_context(section_node_id)
            → Deep data cho TỪNG section riêng lẻ

@@ -36,10 +36,14 @@ Dữ liệu chung nằm ở `todo/state/` (giữ qua Cleanup, nằm trong git):
 Thread mới đọc `build_log.py status` để biết template nào đang do ai làm, tới đâu.
 
 ## Tiết kiệm token
-- Figma: `get_metadata` một lần cho cả cây, `get_design_context` chỉ node con cần; ghi token vào plan để phiên sau không gọi lại. `get_screenshot` chỉ lúc G4.
-- Ảnh: chạy `diff_screenshots.py` trước; chỉ mở crop vùng lệch, không mở full-page nếu similarity ≥ 95%.
+Mỗi lần gọi công cụ, cả hội thoại bị gửi lại; một kết quả lớn nằm trong context sẽ bị tính lại ở MỌI lần gọi sau. Vì vậy:
+- Figma: `get_metadata` một lần cho cả cây rồi quyết định node cần đọc. KHÔNG gọi `get_design_context` cho cả section có phần lặp (nhiều thẻ, nhiều sao, nhiều logo): gọi cho MỘT phần tử đại diện + các khối khác nhau (tiêu đề, khung bao ngoài). Tablet/mobile: chỉ gọi node con khác desktop (bố cục, cỡ chữ), không đọc lại khối giống desktop. Ghi token vào plan ngay để phiên sau không gọi lại. `get_screenshot` chỉ lúc G4.
+- Kiểm tra kết nối site: chỉ `get_site_info`. KHÔNG gọi `list_pages`/`list_templates` để thử kết nối; nếu cần liệt kê thì truyền `per_page` nhỏ (1–5) hoặc `search`.
+- Ảnh: chạy `diff_screenshots.py` trước; chỉ mở crop vùng lệch, không mở full-page nếu similarity ≥ 95%. Chụp đúng section (clip), không chụp full-page có header/footer.
+- Vòng sửa: gộp nhiều phép đo vào một script (kích thước, class, computed style) thay vì mỗi lần một lệnh; chỉ chụp ảnh khi đã đo số liệu xong.
 - Plan lớn: tách `<plan>` (token, node, trạng thái) và `<plan>.log` (nhật ký, chỉ đọc khi cần).
 - Rules lớn (`bricks_rules.md`): tra mục theo `grep -n '^## '`, đọc đúng mục, không đọc nguyên file.
+- Mỗi template/việc lớn = một thread riêng; không gộp kiểm tra hệ thống, đổi site và build vào chung một thread.
 
 ## GutenBricks
 Phần tử lặp 2+ lần dùng Khung (`gb-inner-blocks`) + Thẻ (`_gb_innerblock_parent`); chỉ làm cứng khi số lượng cố định thật sự. Chi tiết: `bricks_rules.md` §34 và skill `skills/workflows/build-gutenbricks-block`.
