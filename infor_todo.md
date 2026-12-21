@@ -2,15 +2,20 @@
 
 _Người dùng điền các thông tin thiết kế và yêu cầu vào đây để AI đọc ở đầu mỗi quy trình._
 
+> ⚠️ **Quy tắc ghi nhận**: mọi thông tin yêu cầu Linh đưa trong chat (link Figma từng breakpoint, tên template, số lượng/hành vi, site đích, ràng buộc) AI phải GHI vào file này TRƯỚC khi bắt đầu PLAN, và ghi thêm khi Linh bổ sung/đổi yêu cầu giữa chừng.
+
 ---
 
 ## 📌 THÔNG TIN THIẾT KẾ & TRANG ĐÍCH
 
 - **Chế độ thiết kế**: figma _(chọn: `figma` hoặc `prompt` — quyết định đọc mục nào bên dưới)_
-- **Figma Desktop Node URL**:
-- **Figma Mobile Node URL**:
-- **Tên trang / Template (Title)**:
-- **Loại nội dung**: page
+- **Figma Desktop Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=72-4568&m=dev
+- **Figma Tablet Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=123-5571&m=dev
+- **Figma Mobile Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=125-4059&m=dev
+- **Tên trang / Template (Title)**: Template Sec - Bình luận
+- **Loại nội dung**: section template
+- **Site đích**: stag.vietnix.dev (`.env`)
+- **Yêu cầu bổ sung (Linh nêu trong chat)**: 3 slide minh hoạ (cùng nội dung như Figma); slider autoplay + loop; chỉ tạo template mới, không sửa template có sẵn. Kết quả: template ID 492535.
 
 ---
 

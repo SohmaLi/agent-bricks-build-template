@@ -52,7 +52,7 @@
 PLAN ──⏸ Linh duyệt──▶ DO (từng section, 4 phase) ──▶ DONE
 ```
 
-- **PLAN**: đọc `infor_todo.md` → quét Figma (`get_metadata`) → viết plan (mẫu có mục: mục tiêu, ràng buộc, template mẫu, ID sẽ tạo/sửa, node + token, tiêu chí xong) → tạo 1 page thật (draft) + 1 template mỗi section. Không tạo page tạm cho từng section (`bricks_rules.md` §14).
+- **PLAN**: đọc `infor_todo.md` (nếu yêu cầu được đưa qua chat thì ghi vào đó TRƯỚC khi PLAN) → quét Figma (`get_metadata`) → viết plan (mẫu có mục: mục tiêu, ràng buộc, template mẫu, ID sẽ tạo/sửa, node + token, tiêu chí xong) → tạo 1 page thật (draft) + 1 template mỗi section. Không tạo page tạm cho từng section (`bricks_rules.md` §14).
 - **Context**: user gõ `/clear` trước khi đặt `Do`; sau khi duyệt plan gõ `/compact` rồi `Tiếp tục`. Plan phải đủ bảng token theo breakpoint, cấu trúc element, node Figma để đọc lại sau compact. Không `/compact` giữa vòng sửa G4. Phát hiện mới ghi ngay vào delta log.
 - **DO** (mỗi section): đọc sâu Figma (`get_design_context` + `get_variable_defs`), ghi số liệu vào plan; build 4 phase **Skeleton → Content → Styling → Responsive** qua gate:
   - **G1** `validate_template_json.py` → (G1.5 `service_price.py check` nếu có bảng giá) → Upload `set_template_content` (sync_css) → **G2** `validate_css_compiled.py`

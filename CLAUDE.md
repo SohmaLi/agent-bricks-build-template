@@ -3,7 +3,7 @@
 Ngắn có chủ đích. Chi tiết nằm trong `AGENTS.md` (bản đồ) và `todo/rules/` — chỉ đọc file bản đồ chỉ tới khi cần.
 
 ## Bắt đầu phiên
-1. Đọc `infor_todo.md` (yêu cầu + trạng thái Wait/Do). Chỉ làm khi trạng thái là `Do`.
+1. Đọc `infor_todo.md` (yêu cầu + trạng thái Wait/Do). Chỉ làm khi trạng thái là `Do`. Nếu Linh đưa yêu cầu qua chat (link Figma, tên template, hành vi, site đích, ràng buộc…): GHI đầy đủ vào `infor_todo.md` TRƯỚC khi bắt đầu PLAN, và cập nhật khi Linh đổi/bổ sung yêu cầu; DONE thì ghi kết quả (template ID) vào đó.
 2. Nếu việc thuộc master plan nhiều template: đọc `todo/plans/<job>-master (.md)` và CHỈ mục của template mình phụ trách.
 3. `get_site_info` để xác nhận site đích và phiên bản Bricks (đừng tin số ghi cứng trong tài liệu).
 4. Nạp tài liệu theo nhu cầu, không đọc hết: bảng "Đọc gì" ở `AGENTS.md` §1.
