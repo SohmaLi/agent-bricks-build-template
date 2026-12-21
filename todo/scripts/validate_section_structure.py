@@ -163,6 +163,9 @@ def check_no_nested_sections(elements: list):
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python3 validate_section_structure.py <section_key> <plan_file.md> <json_file.json>")
+        sys.exit(0)
     if len(sys.argv) < 4:
         print("Usage: python3 validate_section_structure.py <section_key> <plan_file.md> <json_file.json>")
         sys.exit(1)

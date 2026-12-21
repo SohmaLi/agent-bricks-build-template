@@ -60,6 +60,9 @@ def extract_ids_from_json(filepath: str) -> set:
 
 def main():
     args = sys.argv[1:]
+    if args and args[0] in ("-h", "--help"):
+        print(__doc__ or "Usage: python3 generate_random_id.py [count]")
+        sys.exit(0)
 
     count = 1
     check_file = None

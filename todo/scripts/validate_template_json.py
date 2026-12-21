@@ -359,6 +359,9 @@ def validate_flat_array(data: list, strict: bool):
 
 def main():
     args = sys.argv[1:]
+    if args and args[0] in ("-h", "--help"):
+        print("Usage: python3 validate_template_json.py <file.json> [--strict]")
+        sys.exit(0)
     if not args:
         print("Usage: python3 validate_template_json.py <file.json> [--strict]")
         sys.exit(1)
