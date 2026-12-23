@@ -24,6 +24,8 @@ Thuộc tính widget có ô (chữ, màu, padding, gap, nền, viền) thì dùn
 PLAN → ⏸ Linh duyệt → DO (Skeleton → Content → Styling → Responsive, qua G1→G4) → DONE.
 Plan phải có: mục tiêu, ràng buộc, template mẫu để bắt chước, danh sách ID sẽ tạo/sửa, node Figma + token, tiêu chí xong.
 
+Dựng từng section, so và sửa xong mới sang section tiếp; so bằng số đo (bo góc, viền theo cạnh, chữ) chứ không chỉ độ giống ảnh; hành vi hover/chạm không đoán — xem `bricks_rules.md` §37.
+
 ## Vùng cấm và đường lui (BẮT BUỘC)
 - Site đích có thể là PRODUCTION: mọi lần ghi cần plan đã duyệt. Chỉ TẠO template mới, KHÔNG sửa template có sẵn.
 - Backup (`get_template` → `scratch/backup/<id>-<ts>.json`) trước mỗi lần ghi; ghi đường backup vào log plan để hoàn tác.
