@@ -247,11 +247,33 @@ def wp_login(page, timeout: int = 30000) -> None:
     print("Đăng nhập thành công.")
 
 
+def block_form_submit(target):
+    """Chặn MỌI lần gửi form Bricks (admin-ajax.php, action=bricks_form_submit) — không gửi thật lên site.
+
+    Site đích có thể là PRODUCTION: script test KHÔNG được tạo bản ghi submissions, tin Discord/Sheet,
+    email thật (sự cố LDP 2026-12-22, bricks_rules.md §36). Các yêu cầu admin-ajax khác vẫn đi qua.
+    `target` là browser context hoặc page. Trả về list các request đã chặn (để in/kiểm tra)."""
+    blocked = []
+
+    def _handler(route):
+        req = route.request
+        body = req.post_data_buffer or b""
+        if req.method == "POST" and b"bricks_form_submit" in body:
+            blocked.append(req.url)
+            route.abort()
+        else:
+            route.continue_()
+
+    target.route("**/admin-ajax.php", _handler)
+    return blocked
+
+
 def new_wp_page(browser, width: int, height: int, dpr: float = 1, login: bool = True,
-                block_third_party: bool = True, **context_kwargs):
+                block_third_party: bool = True, allow_form_submit: bool = False, **context_kwargs):
     """Tạo context (viewport + Basic Auth + phiên đã lưu + chặn tracker) và trả về page đã login.
 
-    Dùng 1 `browser` cho mọi viewport/section; đóng bằng page.context.close()."""
+    Dùng 1 `browser` cho mọi viewport/section; đóng bằng page.context.close().
+    Mặc định CHẶN gửi form Bricks (block_form_submit); chỉ truyền allow_form_submit=True khi Linh đã đồng ý."""
     context = browser.new_context(
         viewport={'width': width, 'height': height},
         device_scale_factor=dpr,
@@ -260,6 +282,9 @@ def new_wp_page(browser, width: int, height: int, dpr: float = 1, login: bool = 
     )
     if block_third_party:
         prepare_context(context)
+    if not allow_form_submit:
+        page_blocked = block_form_submit(context)
+        context._blocked_form_submits = page_blocked  # kiểm tra: len(page.context._blocked_form_submits)
     page = context.new_page()
     if login and has_credentials():
         wp_login(page)

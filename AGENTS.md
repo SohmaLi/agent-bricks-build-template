@@ -24,6 +24,7 @@
 | Element/control keys Bricks | `skills/bricks-skills/SKILL.md` + `references/` |
 | Chấm điểm G4 (≥98đ) | `skills/bricks-skills/review-skill/rubric.md` |
 | Lỗi thường gặp | `skills/TROUBLESHOOTING.md` |
+| Form Bricks / tệp đính kèm / tool Sync Discord / test không gửi thật | `bricks_rules.md` §36 |
 | Trạng thái template, ai build, nhật ký gate | `todo/state/template_mapping.json` + `python3 todo/scripts/build_log.py status` |
 | Mẫu Playwright cho script tạm | `todo/rules/playwright_pattern.md` |
 
@@ -38,6 +39,7 @@
 - **Ảnh**: lúc build dùng URL Figma cache (`localhost:3845/assets/...`), KHÔNG dùng WP media ID trần. Trước khi công bố cho khách: `rehost_assets.py --apply` rồi re-upload JSON.
 - **DOM phẳng, ngữ nghĩa**: `section > container > block/element`; 1 `<h1>`/trang; không lồng `section`.
 - **Header/Footer toàn trang**: bỏ qua. Menu: cần duyệt (`[MENU DETECTED]`).
+- **Form Bricks**: ghim ID form bằng `B.pin_id()`, `submissionFormName` + `name` field duy nhất; script test luôn chặn gửi form (`new_wp_page` mặc định), không gửi thật lên prod khi chưa được Linh đồng ý (`bricks_rules.md` §36).
 - **Ưu tiên ô cài đặt widget**; `_cssCustom` chỉ cho thứ không có ô, mỗi khối ghi lý do (`bricks_rules.md` §35). Template đã làm chưa cần sửa.
 - **Global Classes** cho style lặp; chỉ dùng CSS variable đã có trên site.
 - **Sửa lệch ở G4**: sửa trực tiếp `bricks-json/<sec>.json` theo delta rồi re-upload.

@@ -270,6 +270,28 @@ class B:
         return self.el("form", parent, settings=s, label=label or "Form")
 
     # ── output ──
+    def pin_id(self, eid, fixed_id):
+        """Đặt ID cố định cho 1 element (mặc định `rid()` ngẫu nhiên MỖI LẦN build).
+
+        BẮT BUỘC cho `form`: Bricks Submissions gắn bản ghi theo form_id (= ID phần tử) và tra tên form
+        trong dữ liệu trang; build lại mà ID đổi thì bản ghi cũ hiện "[No name]" (sự cố LDP 2026-12-22,
+        bricks_rules.md §36). Gọi ngay sau khi tạo form: `frm = b.pin_id(b.el("form", ...), "pr2vxe")`.
+        Trả về ID mới để gán lại biến."""
+        import re as _re
+        if not _re.fullmatch(r"[a-z0-9]{6}", fixed_id):
+            raise ValueError(f"ID cố định phải khớp ^[a-z0-9]{{6}}$: {fixed_id!r}")
+        if fixed_id in self._by_id and fixed_id != eid:
+            raise ValueError(f"ID {fixed_id!r} đã tồn tại")
+        node = self._by_id.pop(eid)
+        node["id"] = fixed_id
+        self._by_id[fixed_id] = node
+        parent = self._by_id.get(node["parent"])
+        if parent:
+            parent["children"] = [fixed_id if x == eid else x for x in parent["children"]]
+        for child_id in node["children"]:
+            self._by_id[child_id]["parent"] = fixed_id
+        return fixed_id
+
     def set_css(self, eid, css_template):
         """Set _cssCustom với %root% đã thay bằng #brxe-{id} thật (bricks_rules.md §13 —
         Bricks KHÔNG tự thay %root% khi ghi JSON trực tiếp qua REST, chỉ UI builder mới làm)."""
