@@ -9,13 +9,14 @@ _Người dùng điền các thông tin thiết kế và yêu cầu vào đây �
 ## 📌 THÔNG TIN THIẾT KẾ & TRANG ĐÍCH
 
 - **Chế độ thiết kế**: figma _(chọn: `figma` hoặc `prompt` — quyết định đọc mục nào bên dưới)_
-- **Figma Desktop Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=72-4568&m=dev
-- **Figma Tablet Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=123-5571&m=dev
-- **Figma Mobile Node URL**: https://www.figma.com/design/KrUzpTSm7Yc1MSOWE3D9u4/Case-Study-LDP?node-id=125-4059&m=dev
-- **Tên trang / Template (Title)**: Template Sec - Bình luận
-- **Loại nội dung**: section template
-- **Site đích**: stag.vietnix.dev (`.env`)
-- **Yêu cầu bổ sung (Linh nêu trong chat)**: 3 slide minh hoạ (cùng nội dung như Figma); slider autoplay + loop; chỉ tạo template mới, không sửa template có sẵn. Kết quả: template ID 492535.
+- **Figma Desktop Node URL**: https://www.figma.com/design/OqSdTqd0ZdwGsUsKKbKPMi/LDP-t%C6%B0-v%E1%BA%A5n-gi%E1%BA%A3i-ph%C3%A1p?node-id=99-6480&m=dev
+- **Figma Tablet Node URL**: https://www.figma.com/design/OqSdTqd0ZdwGsUsKKbKPMi/LDP-t%C6%B0-v%E1%BA%A5n-gi%E1%BA%A3i-ph%C3%A1p?node-id=103-6627&m=dev
+- **Figma Mobile Node URL**: https://www.figma.com/design/OqSdTqd0ZdwGsUsKKbKPMi/LDP-t%C6%B0-v%E1%BA%A5n-gi%E1%BA%A3i-ph%C3%A1p?node-id=103-9267&m=dev
+- **Tên trang / Template (Title)**: LDP Tư Vấn Giải Pháp
+- **Loại nội dung**: page (trạng thái bản nháp / draft)
+- **Site đích**: vietnix.vn — PRODUCTION (xác nhận bằng get_site_info 2026-12-21, Bricks 1.12.3). Chỉ tạo mới, không sửa page/template có sẵn; backup trước khi ghi; Linh duyệt mọi lần ghi; không purge LiteSpeed; page phải để draft.
+- **Yêu cầu bổ sung (Linh nêu trong chat)**: tạo page "LDP Tư Vấn Giải Pháp" (bản nháp), phân tích từ 3 Figma desktop/tablet/mobile ở trên. Ưu tiên ô widget Bricks thay vì _cssCustom (vd. Divider cho đường kẻ); slider dùng key `options`. Kết quả (page ID): 492932 (draft, https://vietnix.vn/?page_id=492932)
+- **Kết quả (2026-12-22, Linh duyệt "LDP đã ổn")**: trang nháp 492932; template 492933 Hero, 492934 Khảo sát, 492935 Quy trình, 492936 Năng lực, 492937 Giá trị, 492938 FAQ. 3 form (mã ghim pr2vxe, dm6lm4, svdmr9) lưu Bricks submissions, tệp vào Media; link tệp trong tool Sync Discord & Sheets sửa trên nhánh feat/add-type-file-in-tool-sync-discord của vietnix-center-plugin (chưa commit). Còn: Linh xoá template thừa 492939–492944 và 3 bản ghi "[No name]"; snippet link tệp chưa cài. Tên field: todo/plans/ldp-tu-van-giai-phap-form-fields.md.
 
 ---
 

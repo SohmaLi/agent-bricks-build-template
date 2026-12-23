@@ -26,6 +26,11 @@ Tài liệu này liệt kê các lỗi thường gặp trong quá trình chuyể
 | **Border / bo góc “mất” trên WP** | Dùng `_borderRadius` top-level (không tồn tại 1.12.3) thay vì `_border.radius`. | G1 + `validate_g4_preflight.py` FAIL nếu còn key trap. Fix: radius trong `_border.radius`. |
 | **`"Chỉ từ"` xuống dòng Chi/từ** | Flex co text không `white-space: nowrap`. | Preflight bắt prefix; typography/cssCustom `nowrap` + `flex-shrink:0` trên prefix/value/unit. |
 | **Card mobile co / tràn** | Dùng `_minWidth` (sai) thay `_widthMin`; hoặc thiếu lock width. | G1 FAIL trên `_minWidth`; lock `_width` + `_widthMin`/`_widthMax` (vd. 280px). |
+| **Submissions hiện "[No name]" sau khi build lại** | ID phần tử form đổi mỗi lần build (`rid()` ngẫu nhiên). | Ghim `B.pin_id(form, "<6 ký tự>")`; G1 nhắc (`bricks_rules.md` §36 A). |
+| **Thông báo lỗi do JS hiện font Roboto** | Phần tử tạo bằng JS không có ô Typography → font body. | Copy `getComputedStyle(label).fontFamily` bằng JS; kiểm `check_computed_fonts.py --trigger-forms`. |
+| **Grid bị dãn hàng (`_alignContent`)** | `_alignContent` không phải control Bricks. | Dùng flex cột + `_rowGap`; G1 FAIL trên key này. |
+| **Tag link tệp trống ở tool Sync Discord** | `get_fields()` không có tệp; snippet bị WPCode "Page URL" chặn. | `bricks_rules.md` §36 D (dùng `get_uploaded_files()` ở hook validate). |
+| **Test lỡ gửi form thật lên prod** | Script không chặn admin-ajax. | `new_wp_page()` mặc định chặn (`block_form_submit`); `allow_form_submit=True` chỉ khi Linh OK. |
 | **G4 false-PASS (≥98% sớm)** | Chỉ so full-page gestalt, bỏ qua zoom CTA/border/giá. | HARD GATE trong `rubric.md`: preflight + checklist Z1–Z5 trước DONE. |
 
 ---

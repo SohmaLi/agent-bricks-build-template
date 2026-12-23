@@ -862,3 +862,38 @@ Lý do: style đặt trong Custom CSS kèm `!important` (cỡ chữ, màu, gap, 
 3. Khi buộc dùng CSS để thắng CSS bài viết của theme: tăng specificity bằng `#brxe-ROOT #brxe-EL` (2,0,0) trước; `!important` là phương án cuối và phải ghi lý do trong plan. Ngoài block GutenBricks (template section thường) không cần `!important` cho style thường.
 4. Mỗi template ghi trong plan mục "CSS tuỳ chỉnh": liệt kê từng khối `_cssCustom` kèm lý do không dùng được ô. Không có lý do thì chuyển sang ô.
 5. G1: cảnh báo khi `_cssCustom` chứa `font-size|line-height|font-weight|letter-spacing|color|padding|margin|gap` mà không thuộc ngoại lệ ở mục 2 (việc thêm check vào `validate_template_json.py` là đề xuất, chưa làm).
+
+---
+
+## 36. Form Bricks, tệp đính kèm, tool Sync Discord & Sheets, test an toàn (bài học LDP Tư Vấn Giải Pháp, 2026-12-22, Bricks 1.12.3)
+
+Tổng hợp lỗi: nội dung đã gom ở đây (file tổng hợp đã xoá khi Cleanup).
+
+**A. ID form và tên field**
+1. Bricks Submissions gắn bản ghi theo `form_id` (= ID phần tử form) và tra tên bằng cách tìm ID đó trong dữ liệu trang. `rid()` ngẫu nhiên MỖI LẦN build → bản ghi cũ hiện "[No name]". Luôn ghim: `frm = b.pin_id(b.el("form", ...), "<6 ký tự>")` (`lib/brix.py`). G1 nhắc mỗi form.
+2. Mỗi form: `submissionFormName` bắt buộc; mọi field có `id` (6 ký tự) và `name` snake_case duy nhất trong form (`ho_ten`, `so_dien_thoai`, `email`, `tep_dinh_kem`...). Tool Sync Discord & Sheets và `$_POST` dùng `name`. G1 báo lỗi khi thiếu/trùng.
+3. Field ẩn do JS điền (thời gian gửi, dữ liệu bước trước) phải có trong danh sách `fields` của form; JS chỉ gán `value`. Thời gian: `hh:mm dd/mm/yyyy` theo giờ máy khách, gán trong handler `submit` pha capture sau khi validate hợp lệ (Bricks `form.reset()` sau khi thành công nên đọc giá trị sau đó là rỗng).
+
+**B. Test form không gửi thật**
+4. Site đích có thể là PRODUCTION: script test KHÔNG được tạo bản ghi, tin Discord/Sheet, email. `wp_login.new_wp_page()` mặc định chặn `admin-ajax.php` có `bricks_form_submit` (`block_form_submit`); chỉ truyền `allow_form_submit=True` khi Linh đã OK bằng lời. Mô phỏng thành công bằng `CustomEvent('bricks/form/submit'|'bricks/form/success', {detail:{elementId}})`. Kiểm tra kết quả: `len(page.context._blocked_form_submits)`.
+5. Muốn thử thật: một bản ghi "TEST - xoá" cho mỗi form, chỉ sau khi Linh đồng ý; nhắc Linh xoá.
+
+**C. Tệp đính kèm**
+6. `fileUploadStorage`: `attachment` (Media), `directory` (thư mục `uploads/<tên>`), không đặt = XOÁ tệp sau khi gửi. Cột tệp trong Submissions: `directory` hiện link tệp trực tiếp; `attachment` hiện "tên (ID: n)" trỏ trang sửa Media (link tệp nằm ở đó), KHÔNG phải link tệp.
+7. Bricks chỉ kiểm tra dung lượng/số lượng ở trình duyệt; đuôi tệp chỉ có `accept` (kéo thả bỏ qua) và máy chủ kiểm MIME bằng finfo. Thông báo lỗi là chuỗi tiếng Anh trong `data-error-size`/`data-error-limit` của `.file-result` (có `%s` = tên tệp) và nút "Remove". Cần: đổi các attribute, đổi chữ nút, chặn đuôi sai ở pha capture của sự kiện `change` rồi `stopImmediatePropagation()` + `input.value=''`, xoá `.file-result.danger` cũ khi chọn lại. DOCX/XLSX có thể bị finfo trả `application/zip` → cho phép `zip` cũng giúp hai loại này qua.
+8. "Làm lại" sau khi gửi thành công: dọn `.message` (thông báo Bricks tạo động ngay trong `<form>`), `.ldp-err`, `.file-result.danger`, ô đồng ý, tệp đã chọn (click `button.remove`).
+
+**D. Thứ tự hook và tool Sync Discord & Sheets (plugin `vietnix-center-plugin`)**
+9. Thứ tự trong `Form::run`: `handle_files()` → filter `bricks/form/validate` → … → `bricks/form/save-submission/form_data` → `handle_uploaded_files()`. Hàm `get_fields()` chỉ chứa `$_POST` (không có tệp); tệp lấy bằng `$handler->get_uploaded_files()` (có `url`). Tool Discord/Sheet chạy ở `bricks/form/validate` priority `PHP_INT_MAX` và đọc tag từ `$record`; tag `<tên field tệp>_link` do đoạn foreach trong `extentions/api_send_message_bot.php` (nhánh `feat/add-type-file-in-tool-sync-discord`) đưa vào `$record`.
+10. Ô Title của tool là chữ cố định (có dấu phẩy chỉ lấy đoạn đầu), không chèn được giá trị field; thông tin khách đặt ở Content ("Nhãn: tên_field"). Field trống tự bị bỏ.
+11. Đoạn code PHP chung của site dùng Code Snippets: điều kiện "Page URL" KHÔNG khớp yêu cầu gửi form (là `admin-ajax.php`) → tắt Smart Conditional Logic, giới hạn bằng mã trang trong `$_POST['postId']` trong chính code. Widget Code của Bricks không chạy PHP lúc gửi form (không dựng trang). Mọi thay đổi PHP/plugin trên site chạy thật: viết sẵn, Linh cài/commit.
+12. Cột thêm vào bản ghi Submissions: filter `bricks/form/save-submission/form_data` (không có tài liệu chính thức), mỗi khoá thêm = một cột; chỉ có từ lần gửi sau khi cài.
+
+**E. Layout/CSS**
+13. `_alignContent` KHÔNG phải control Bricks: hàng grid bị dãn khi khung cao hơn nội dung. Dùng `_display:flex` + `_direction:column` + `_rowGap` (tablet đổi `_display:tablet_portrait: grid` nếu cần). G1 báo lỗi.
+14. Thẻ chứa số dòng chữ thay đổi theo bề rộng: dùng `_heightMin`, không `_height` cố định (nội dung tràn mép dưới ở dải 992–1279px). Dải bề rộng không có breakpoint riêng cần `@media` trong `_cssCustom` (ghi lý do, §35).
+15. Phần tử do JS tạo (lỗi validate, nội dung chèn) không có ô Typography → rơi về font body (Roboto ở site này). Sao chép `getComputedStyle(label/input kề bên).fontFamily` bằng JS, KHÔNG viết `font-family` trong CSS tuỳ biến. Kiểm tra: `python3 todo/scripts/check_computed_fonts.py --page-id <id> --trigger-forms`.
+
+**F. Quy trình**
+16. Template: tạo MỘT lần. Script đẩy phải GHI map `<id>` ngay sau `create_template` (trước `set_template_content`) và lần sau chỉ `set_template_content` theo map; nếu ghi map sau, một lỗi ở bước set làm lần chạy lại tạo template trùng (nguyên nhân khả dĩ của 6 template thừa 492939–492944 ở LDP; chưa xác định chắc). Đếm lại bằng `list_templates search=<tên>` sau khi tạo.
+17. Báo cáo trung thực: chỉ nói "đã ghi/đã kiểm chứng/đã chạy thử" khi đã làm; việc chưa thử trên site thật phải nói rõ; sửa lời báo sai ngay khi phát hiện.

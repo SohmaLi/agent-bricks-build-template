@@ -11,8 +11,11 @@ Ngắn có chủ đích. Chi tiết nằm trong `AGENTS.md` (bản đồ) và `t
 ## Lệnh hay dùng (chạy từ thư mục nào cũng được, dạng `python3 todo/scripts/<tên>.py`, dùng `.venv`)
 - G1 `scripts/validate_template_json.py` · G2 `validate_css_compiled.py` · G2.5 `validate_section_structure.py`
 - G3 `screenshot_templates.py` · diff `diff_screenshots.py` · G4 `validate_g4_preflight.py`
-- Mobile `validate_mobile_overflow.py --page-id <id> --viewport 390` (bắt buộc trước DONE)
+- Mobile `validate_mobile_overflow.py --page-id <id> --viewport 390` (bắt buộc trước DONE) · Font `check_computed_fonts.py --page-id <id> --trigger-forms`
 - Kiểm tra tài liệu/script: `check_docs_links.py`, `smoke_test_scripts.py`
+
+## Form Bricks và test an toàn
+Mọi form: ghim ID bằng `B.pin_id()`, đặt `submissionFormName`, `name` snake_case duy nhất cho từng field (G1 kiểm). Script Playwright dùng `new_wp_page()` (mặc định chặn gửi form); KHÔNG gửi form thật lên prod khi Linh chưa đồng ý. Phần tử do JS tạo không đặt `font-family` trong CSS: copy computed font; kiểm bằng `check_computed_fonts.py`. Chi tiết: `bricks_rules.md` §36.
 
 ## Style: ô widget trước, CSS sau
 Thuộc tính widget có ô (chữ, màu, padding, gap, nền, viền) thì dùng ô theo breakpoint. `_cssCustom` chỉ cho thứ không có ô; ghi lý do trong plan; tránh `!important`. Xem `bricks_rules.md` §35. Template đã làm giữ nguyên.

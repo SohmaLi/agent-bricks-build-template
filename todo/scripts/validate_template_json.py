@@ -198,6 +198,40 @@ def check_hidden_br_word_gap(elements: list):
             )
 
 
+def check_forms(elements: list):
+    """Form Bricks: tên form + field có tên duy nhất (bricks_rules.md §36).
+
+    - Thiếu `submissionFormName` khi action có save-submission → danh sách Submissions chỉ hiện mã form.
+    - Field (trừ html) thiếu `name`/`id` hoặc trùng → dữ liệu gửi lên mất/đè nhau, tool Sync Discord & Sheets
+      lấy tag theo `name` sẽ trống.
+    - ID của `form` là ID ngẫu nhiên khi build: nhắc ghim bằng B.pin_id() (Submissions gắn theo form_id)."""
+    for el in elements:
+        if el.get('name') != 'form':
+            continue
+        el_id = el.get('id', '')
+        st = el.get('settings', {}) or {}
+        if 'save-submission' in (st.get('actions') or []) and not (st.get('submissionFormName') or '').strip():
+            err(f"Form '{el_id}': thiếu `submissionFormName` (action save-submission) — Submissions sẽ hiện '[No name]'.")
+        seen_id, seen_name = set(), set()
+        for f in st.get('fields') or []:
+            if f.get('type') == 'html':
+                continue
+            fid, fname = f.get('id', ''), f.get('name', '')
+            if not fid:
+                err(f"Form '{el_id}': có field thiếu `id`")
+            elif fid in seen_id:
+                err(f"Form '{el_id}': field id '{fid}' trùng")
+            seen_id.add(fid)
+            if not fname:
+                err(f"Form '{el_id}': field '{fid}' thiếu `name` (đặt snake_case, vd ho_ten) — tag của tool Sync Discord & Sheets lấy theo name.")
+            elif fname in seen_name:
+                err(f"Form '{el_id}': field name '{fname}' trùng trong cùng form")
+            seen_name.add(fname)
+            if f.get('type') == 'file' and not f.get('fileUploadStorage'):
+                warn(f"Form '{el_id}': field tệp '{fname}' chưa chọn nơi lưu (`fileUploadStorage`) — mặc định XOÁ tệp sau khi gửi.")
+        warn(f"Form '{el_id}': nhớ ghim ID form bằng B.pin_id() (build lại đổi ID → bản ghi Submissions cũ mất tên form).")
+
+
 def validate_elements(elements: list, global_classes: list, strict: bool = False):
     """Core validation cho mảng elements."""
     id_set = {}  # id -> index
@@ -296,6 +330,12 @@ def validate_elements(elements: list, global_classes: list, strict: bool = False
                     f"Element '{el_id}': key '{key}' sai tên — dùng `{correct}` "
                     f"(base.php). Key sai → mobile card co/tràn width."
                 )
+            if base == '_alignContent':
+                err(
+                    f"Element '{el_id}': key '{key}' KHÔNG phải control Bricks — không compile, hàng grid bị dãn "
+                    f"đầy chiều cao (sự cố LDP 2026-12-22, bricks_rules.md §36). Dùng `_display:flex` + `_direction:column` "
+                    f"+ `_rowGap`, hoặc `_cssCustom` có lý do."
+                )
             if base == '_gap' and el.get('name') in ('container', 'block', 'div', 'section'):
                 err(
                     f"Element '{el_id}' ({el.get('name')}): `_gap` không compile trên nestable — "
@@ -316,6 +356,7 @@ def validate_elements(elements: list, global_classes: list, strict: bool = False
     check_css_custom_root(elements)
     check_hidden_br_word_gap(elements)
     check_css_id_vs_root_selector(elements)
+    check_forms(elements)
 
     # Pass 5: Root elements check
     root_elements = [el for el in elements if el.get('parent') == '0']
